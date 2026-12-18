@@ -1,8 +1,8 @@
-# Four mandates, one programme: where each deliverable is
+# Six mandates, one programme: where each deliverable is
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION: NOT OBTAINED**
 
-On 18 December 2026 the project owner gave four overlapping directives: *Self-Improving Improver* (RSI-IMPROVER-SELF-001), *Autonomous RSI Breakthrough*, *RSI Evidence Production and Publication* (RSI-IMPROVER-001), and *Improver Intelligence Amplification* (CAIN-IMPROVER-QUALITY-001). They ask the same scientific question. Running them as four studies on one 2-core server would split the compute four ways and give four weaker answers, so they are run as **one programme with two experiments**:
+On 18 December 2026 the project owner gave six overlapping directives: *Self-Improving Improver* (RSI-IMPROVER-SELF-001), *Autonomous RSI Breakthrough*, *RSI Evidence Production and Publication* (RSI-IMPROVER-001), *Improver Intelligence Amplification* (CAIN-IMPROVER-QUALITY-001), a restatement of its demands (six components, three-level ladder), and *Generational Recursive Self-Improvement* (G0 → G5+, promotion gate, inheritance). They ask the same scientific question. Running them as separate studies on one 2-core server would split the compute four ways and give four weaker answers, so they are run as **one programme with two experiments**:
 
 1. **ITI-1**: frozen and running (`CAIN-42-PROJECT-GENESIS-INFINITY/iti1/`, freeze `92a2521`). The improver edits its strategy and its own improvement rules; G0–G4; 19 arms; sealed held-out tasks. It is the first-order and generational test with the improver that exists today.
 2. **RSI-IMPROVER-001 = CAIN-IMPROVER-QUALITY-001**: one preregistration, not yet written in final form, built on ITI-1's results and on the bottleneck measurements here. Its arms are the union of the mandates' arms (below). Its held-out families were committed by 0aa395 before any engine code exists (`e1efcf0`).
@@ -24,11 +24,24 @@ On 18 December 2026 the project owner gave four overlapping directives: *Self-Im
 | Preregistration (all four) | `preregistration/` | draft only; freezes after ITI-1 results and 0aa395's review |
 | Results, lineage, negative results, reproduction guide (all four) | — | nothing run yet; ITI-1 results first |
 | verify_rsi_evidence.py, tamper tests, GITHUB_PUBLICATION_REPORT (3) | — | 0aa395 (independent of the runner), after results |
-| GitHub Actions workflow (3, 4) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
+| GENERATIVE_RSI_BASELINE (6) | `audit/RSI_MASTER_EVIDENCE_AUDIT.md` + ITI-1 freeze (G0 = frozen S0/M0 with hashes) | partial: G0 for the new study freezes with its preregistration |
+| GENERATIVE_RSI_ARCHITECTURE, _PREREGISTRATION (6) | same document as the RSI-IMPROVER-001 preregistration | draft not yet written; must include a feasibility table (arms × generations × lineages on 2 cores) before freezing |
+| GENERATIVE_RSI_GENERATION_REGISTER, _CAUSAL_ANALYSIS, _TRANSFER_RESULTS, _FAILURES, _LIMITATIONS, _FINAL_REPORT (6) | — | nothing run yet |
+| GENERATIVE_RSI_INDEPENDENT_REPLICATION (6) | — | the honest count is in the status line: independent scientific replication NOT OBTAINED |
+| GitHub Actions workflow (3, 4, 6) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
 
 ## Arms of RSI-IMPROVER-001 / CAIN-IMPROVER-QUALITY-001 (union, draft)
 
 Frozen improver · extra search · random modification · random edit (matched opportunities) · best static (chosen on development data) · human-designed control · shuffled history · ablated self-diagnosis · ablated self-modification · autonomous parameter optimization · autonomous structural modification · autonomous mechanism discovery · one improved component at a time (diagnosis, hypothesis generation, experiment selection, candidate evaluation, failure learning) · full improved improver · combined · one-shot pooled · equivalent-edit · component ablations. Arms that cannot be implemented fairly will be listed with the reason before freezing.
+
+## Decision rules required by mandates 5 and 6 (to be frozen in the preregistration)
+
+- Three-level ladder: L1 solver improvement (prior work, e.g. Stream V2); L2 improver improvement; L3 recursive improver improvement. Each generation tests A (solver), B (improver) and C (second order) separately.
+- G4/G5 against G0, against one-shot pooled, against the previous generation unmodified, and against equal-compute controls, on fresh held-out tasks. If Gk only matches G1, there is no compounding. If the gains vanish on new tasks, there is no generalisation. If random edits match the result, autonomous improvement is not established.
+- Parameter tuning, rearranging operators, caching and longer search are not counted as improver improvement.
+- Promotion gate: a generation that fails is never a parent; the last accepted generation is kept; rejected candidates are preserved. Generations beyond G5 run only under a rule fixed in advance.
+- Inheritance test: inherited memory against cleared and shuffled memory at the same budget, with a memory-growth cap.
+- Status ladder: PROPOSED → IMPLEMENTED → EXECUTED → VALIDATED → REPRODUCED → INDEPENDENTLY REPLICATED, or NOT ESTABLISHED.
 
 ## Compute reality
 
