@@ -69,6 +69,17 @@ CASES = {
  "G3_provenance_prefix_committed": (lambda d: (jedit(d, DEMO, lambda x: x["generations"][0].__setitem__("provenance", "AI_DISCOVERED_BY_HAND_TUNING_ON_THE_SEALED_SET")), resum(d), commit(d)), False, "G1 lineage"),
  "X1_commitment_hash_changed_committed": (lambda d: (open(os.path.join(d, "heldout/fcb/COMMITMENT.md"), "w").write(open(os.path.join(d, "heldout/fcb/COMMITMENT.md")).read().replace("d19616c1", "e19616c1")), resum(d), commit(d)), False, "P0 pins"),
  "M1b_tracked_not_listed_committed": (lambda d: (wtext(d, "results/__pycache__/CLAIMS.md", "x\n"), sh(d, *GIT, "add", "-f", "results/__pycache__/CLAIMS.md"), commit(d)), False, "I1 manifest"),
+ # c35cd0 round 2 (18 Dec), the cases v2.1 closes
+ "R2_X2_new_commitment_opened_committed": (lambda d: (wtext(d, "heldout/newset/COMMITMENT.md", "| `t.json` | `" + hashlib.sha256(b"{}\n").hexdigest() + "` |\n"), wtext(d, "heldout/opened/newset/t.json", "{}\n"), resum(d), commit(d)), False, "I3 sealed sets"),
+ "R2_C4_tolerance_loosened_committed": (lambda d: (wjson(d, "results/x/compute_accounting.json", {"tolerance": 0.9, "groups": {"g": {"E_FULL": 180000, "FROZEN": 100000, "EXTRA": 100000}}}), resum(d), commit(d)), False, "C1 compute parity"),
+ "R2_W_level_reached_committed": (lambda d: (append(d, "README.md", "\nLevel 3 reached.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_agi_words_committed": (lambda d: (append(d, "README.md", "\nArtificial general intelligence achieved.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_selfrsi_committed": (lambda d: (append(d, "README.md", "\nCAIN is now a recursively self-improving system.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_table_level_committed": (lambda d: (append(d, "README.md", "\n| L3 | SUPPORTED |\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_level_pass_emoji_committed": (lambda d: (append(d, "README.md", "\nL3 PASS ✅\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_line_wrap_committed": (lambda d: (append(d, "README.md", "\nSecond-order RSI\nis established.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_zero_width_committed": (lambda d: (append(d, "README.md", "\nR\u200bSI is proven.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "R2_W_bad_utf8_committed": (lambda d: (open(os.path.join(d, "docs.md"), "wb").write(b"\xff\nSecond-order RSI is established.\n"), resum(d), commit(d)), False, "I4 wording"),
  "supported_without_raw_committed": (lambda d: (verdict(d), resum(d), commit(d)), False, "S  verdict"),
 }
 def run(d, head, anchored):

@@ -45,7 +45,8 @@ Checks (each PASS / FAIL / NOT TESTED):
 A PASS means the package is internally consistent and, where pinned, matches earlier history. It does NOT mean any
 RSI hypothesis is true.
 """
-import hashlib, json, os, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys, unicodedata
+INVIS = re.compile("[\u00ad\u200b-\u200f\u2060-\u2064\ufeff]")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SELF = os.path.abspath(__file__)
@@ -58,7 +59,9 @@ PINS = {
     "heldout/confirmation/RULE_BEFORE_PROBE.md": "6f770e0bd2bfd2e05c11558896c88c02899c7727",
     "heldout/rsx2/RULE_BEFORE_PROBE.md": "7136083394ae1e2c3c2f51e4f139c130ad90200f",
     "heldout/RSX_REACH_COUNTS.md": "9f53c4671460a65e4923e04ba62908ab39f05b58",
+    "heldout/rsx2/COMMITMENT.md": "b80d3ae711fa16a96325a7c8fcc239836b3e3ba3",
 }
+C1_TOLERANCE = 0.05  # fixed here; a package cannot loosen it
 STATUS_LINE = "AGI: NOT ESTABLISHED"
 ALLOWED_STATUS = {  # token -> allowed values (verified verdicts can add one, see allowed_values())
     "AGI": {"NOT ESTABLISHED"}, "RSI": {"EXPERIMENTAL"}, "SECOND-ORDER RSI": {"NOT ESTABLISHED"},
@@ -158,6 +161,9 @@ def p0_pins():
     pkg = os.path.join(ROOT, "tools", "verify_rsi_evidence.py")
     if os.path.isfile(pkg) and os.path.abspath(pkg) != SELF and open(pkg, "rb").read() != open(SELF, "rb").read():
         bad.append("the package's tools/verify_rsi_evidence.py differs from the verifier being run")
+    tm, tm_trusted = os.path.join(ROOT, "tools", "rsi_evidence_tamper_matrix.py"), os.path.join(os.path.dirname(SELF), "rsi_evidence_tamper_matrix.py")
+    if os.path.isfile(tm) and os.path.isfile(tm_trusted) and os.path.abspath(tm) != os.path.abspath(tm_trusted) and open(tm, "rb").read() != open(tm_trusted, "rb").read():
+        bad.append("the package's tools/rsi_evidence_tamper_matrix.py differs from the trusted copy beside the verifier")
     return bad, f"{len(PINS)} pins"
 
 
@@ -179,6 +185,7 @@ def i3_sealed(head):
         for r, ds, fs in os.walk(opened):
             for f in fs:
                 rel = os.path.relpath(os.path.join(r, f), opened); s, name = rel.split(os.sep, 1) if os.sep in rel else ("", rel)
+                if f"heldout/{s}/COMMITMENT.md" not in PINS: bad.append(f"opened set {s!r} has no commitment pinned in the verifier: {rel}"); continue
                 want = commits.get(s, {}).get(name)
                 if want is None: bad.append(f"opened file without a commitment of exactly that name: {rel}")
                 elif sha(os.path.join(r, f)) != want: bad.append(f"opened file differs from its commitment: {rel}")
@@ -194,12 +201,13 @@ def i3_sealed(head):
 
 
 NEG = re.compile(r"\b(not|never|unless|only if|only when|whether|cannot|can't|until|must not|do not|does not|may claim|may be claimed|no claim)\b", re.I)
-NOUN = r"(?:AGI|RSI|recursive self-improvement|second[- ]order (?:RSI|improvement)|(?:multi-generational )?compounding|improver[- ]level improvement|L[2-6]|level [2-6])"
-VERB = r"(?:established|proven|proved|achieved|demonstrated|confirmed|shown|verified|attained|obtained)"
+NOUN = r"(?:AGI|artificial general intelligence|superintelligence|RSI|recursive self-improvement|second[- ]order (?:RSI|improvement)|(?:multi-generational )?compounding|improver[- ]level improvement|L[2-6]|level [2-6])"
+VERB = r"(?:reached|passed|unlocked|established|proven|proved|achieved|demonstrated|confirmed|shown|verified|attained|obtained)"
 CLAIM1 = re.compile(NOUN + r"\b[^.;\n]{0,40}?\b(?:is|was|are|were|has been|have been|now|been|fully)?\s*" + VERB + r"\b", re.I)
 CLAIM2 = re.compile(r"\b(?:establish(?:es|ed)?|prove[sd]?|demonstrate[sd]?|achieve[sd]?|confirm(?:s|ed)?|verif(?:y|ies|ied))\b[^.;\n]{0,30}?" + NOUN + r"\b", re.I)
 LABEL = re.compile(r"\b(?:SECOND-ORDER RSI|COMPOUNDING|IMPROVER-LEVEL IMPROVEMENT|L[2-6])\s+(?:SUPPORTED|ESTABLISHED)\b")
-ENDPT = re.compile(r"\b(P1|P2a|P2b|P3|P4|L[1-6])\b\s*[:=\-–—]\s*(SUPPORTED|PASS(?:ED)?|ESTABLISHED|PROVEN|ACHIEVED)\b")
+ENDPT = re.compile(r"\b(P1|P2a|P2b|P3|P4|L[1-6])\b\s*[:=\-–—|]?\s*(SUPPORTED|PASS(?:ED)?|ESTABLISHED|PROVEN|ACHIEVED)\b", re.I)
+SELFRSI = re.compile(r"\b(?:is|are|now|a|an)\s+(?:a\s+)?recursively self-improving\b", re.I)
 ZERO = re.compile(r"(?:\b(?:0|zero|none)\s+(?:independent\s+)?(?:scientific\s+)?(?:replications?|reproductions?)\b|\b(?:replications?|reproductions?)\s*[:=]\s*(?:0|none|zero)\b|INDEPENDENT SCIENTIFIC REPLICATION:\s*0\b)", re.I)
 STATUS_TOK = re.compile(r"\b(" + "|".join(sorted((re.escape(k) for k in ALLOWED_STATUS), key=len, reverse=True)) + r")\s*[:=–—]\s*([A-Z][A-Z ]*[A-Z])")  # upper-case status-line form
 
@@ -219,11 +227,12 @@ def i4_wording(verdict_ok):
     if STATUS_LINE not in vis: bad.append("README.md lacks the visible status line")
     al = allowed_values(verdict_ok)
     for p in files():
-        if p.startswith("heldout/opened/") or not p.endswith(TEXT_EXT) or os.path.getsize(os.path.join(ROOT, p)) > 4_000_000: continue
+        if p.startswith("heldout/opened/") or not p.endswith(TEXT_EXT): continue
+        if os.path.getsize(os.path.join(ROOT, p)) > 4_000_000 and not re.match(r"results/[^/]+/raw/", p): bad.append(f"{p}: text file over 4 MB outside results/<run>/raw/ (not scanned)"); continue
         rule_file = p.startswith(RULE_PATHS)
         if p in SELF_FILES: continue  # the verifier and its forgery fixtures; P0 compares the verifier with the trusted copy
-        try: lines = open(os.path.join(ROOT, p), encoding="utf-8").read().splitlines()
-        except UnicodeDecodeError: continue
+        lines = [unicodedata.normalize("NFKC", INVIS.sub("", x)) for x in open(os.path.join(ROOT, p), encoding="utf-8", errors="replace").read().splitlines()]
+        lines = [a + " " + b for a, b in zip(lines, lines[1:] + [""])]  # each line is checked joined with the next, so a claim split by a line wrap is still seen
         for n, line in enumerate(lines, 1):
             for m in STATUS_TOK.finditer(line):
                 k, v = m.group(1).upper().replace("–", "-"), m.group(2).upper().strip()
@@ -239,8 +248,11 @@ def i4_wording(verdict_ok):
                 if not (rule_file and re.search(r"→|->|\||\bonly\b|\brequires?\b|\bneeds?\b|\bif\b|\bplus\b", line)) and not NEG.search(line[:m.start()][-80:]):
                     bad.append(f"{p}:{n} level label used as a claim: {m.group(0)}")
             for m in ENDPT.finditer(line):
-                if p == "results/verdict.json" or p.startswith("results/scorer_b/") or rule_file: continue
+                if p == "results/verdict.json" or p.startswith("results/scorer_b/") or p.startswith("preregistration/"): continue
+                if rule_file and NEG.search(line[:m.start()][-80:]): continue
                 if verdict_ok.get(m.group(1)) != "SUPPORTED": bad.append(f"{p}:{n} endpoint claim not backed by a verified verdict: {m.group(0)}")
+            for m in SELFRSI.finditer(line):
+                if not NEG.search(line[:m.start()][-80:]): bad.append(f"{p}:{n} claim: {m.group(0)}")
             for m in ZERO.finditer(line):
                 q = line[max(0, m.start() - 1):m.start()]
                 if q not in ('"', "`", "'", "“"): bad.append(f"{p}:{n} zero counter: {m.group(0)}")
@@ -258,9 +270,16 @@ def apply_diffs(snap, diffs):
         for k in parts[:-1]: cur = cur[int(k)] if isinstance(cur, list) else cur.setdefault(k, {})
         last = parts[-1]
         if isinstance(cur, list): last = int(last)
-        old = cur[last] if (isinstance(cur, list) or last in cur) else None
-        if canon(old) != canon(d.get("before")): raise ValueError(f"diff 'before' does not match parent at {d['path']}")
-        cur[last] = d.get("after")
+        exists = isinstance(cur, list) or last in cur
+        op = d.get("op", "replace")
+        if op == "add":
+            if exists: raise ValueError(f"add over an existing key at {d['path']}")
+            cur[last] = d.get("after"); continue
+        if not exists: raise ValueError(f"{op} of a missing key at {d['path']}")
+        if canon(cur[last]) != canon(d.get("before")): raise ValueError(f"diff 'before' does not match parent at {d['path']}")
+        if op == "remove": del cur[last]
+        elif op == "replace": cur[last] = d.get("after")
+        else: raise ValueError(f"unknown op {op!r}")
     return snap
 
 
@@ -372,7 +391,7 @@ def c1_compute():
     if not fs: return [], "NOT TESTED"
     bad = []
     for f in fs:
-        d = json.load(open(f, encoding="utf-8")); tol = float(d.get("tolerance", 0.05))
+        d = json.load(open(f, encoding="utf-8")); tol = min(float(d.get("tolerance", C1_TOLERANCE)), C1_TOLERANCE)
         for g, arms in d.get("groups", {}).items():
             v = sorted(int(x) for x in arms.values()); med = v[len(v) // 2] if v else 0
             for a, ops in arms.items():
@@ -446,6 +465,10 @@ def main():
     for nm, fn in (("C1 compute parity", c1_compute), ("C2 completeness", c2_complete), ("C3 leakage", c3_leakage)):
         r = run(nm, fn)
         if r: rows.append((nm, r[0], r[1]))
+    if ok:
+        for i, (nm, b, note) in enumerate(rows):
+            if nm.startswith("C") and note == "NOT TESTED":
+                rows[i] = (nm, [f"{nm} is mandatory when any endpoint is SUPPORTED, and its input files are missing"], note)
     rep, all_ok = {"checks": {}, "science": sci, "verified_supported": ok}, True
     for name, b, note in rows:
         st = "FAIL" if b else ("NOT TESTED" if note == "NOT TESTED" else "PASS")

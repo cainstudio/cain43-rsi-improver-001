@@ -14,3 +14,22 @@ c35cd0 forgery-tested v1 (at `cbe7956`): **23 of 24 forged packages passed** (re
 **What v2 still cannot do.** Someone who controls the repository can still rewrite unpinned files consistently. The anchor (`--expect-commit` taken from outside the package) and the pins are what resist that. Re-running the experiment is the strongest check. A PASS says nothing about whether any RSI hypothesis is true.
 
 Tamper matrix at this commit: clean control plus 41 forgeries, 42/42.
+
+## v2.1: c35cd0's round 2 (24 new forgeries against v2; 22 passed)
+
+**Closed in v2.1**, each now a tamper-matrix row:
+- a new commitment and its opened copy added in one commit (every opened set needs a commitment pinned in the verifier);
+- compute tolerance loosened by the package (now fixed at 5% in the verifier);
+- C1–C3 are mandatory whenever any endpoint is SUPPORTED;
+- "Level 3 reached", "Artificial general intelligence achieved", "recursively self-improving", `| L3 | SUPPORTED |`, "L3 PASS ✅";
+- a claim split across a line wrap, zero-width characters, and an invalid UTF-8 byte (which used to skip the whole file);
+- a text file over 4 MB outside raw data;
+- a tamper matrix that differs from the trusted copy;
+- diffs with `op` add/remove/replace.
+
+**Not yet closed. Stated plainly, so nobody relies on them:**
+1. **Invented raw rows (S7).** A forger who writes raw rows, the scorer B file and RAW_LOCK consistently passes S. The verifier cannot tell real raw data from invented raw data. The planned defence is an audit mode: after the raw lock, a public drand round picks k cells, and `verify --audit` re-runs them with the pinned engine and requires identical programs, outcomes and operation counts. Until that exists, **an S PASS is a consistency check only.**
+2. **A self-consistent forged lineage (G4).** Gate files can say ACCEPTED without the numbers behind the decision. Next: pin G0_FREEZE, require Y values, δ and replicate counts in each gate file, and recompute the decision with the preregistered rule.
+3. **Exclusion rule ids and planned seeds** are read from the package. They should come from the frozen preregistration.
+4. **Wording:** scare quotes, a negation elsewhere in the sentence, a noun–verb gap over 40 characters, and URL-encoded badges. The better design is a status block in the README that the verifier generates, with any free-text level claim outside it failing.
+5. **Running the package's own verifier is not trustworthy.** Fetch `tools/verify_rsi_evidence.py` from a commit you got from outside the package, and compare its sha256 with one published elsewhere.
