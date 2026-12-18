@@ -1,0 +1,144 @@
+{
+ "kind": "SIMULATION on measured paired noise (R1+R2); development",
+ "noise_pool_n": 192,
+ "noise_sd": 0.0865,
+ "sims_per_cell": 4000,
+ "gates": {
+  "GATE_2": {
+   "-0.06": {
+    "p_accept": 0.0752,
+    "mean_seeds": 2.0
+   },
+   "-0.03": {
+    "p_accept": 0.1525,
+    "mean_seeds": 2.0
+   },
+   "0.0": {
+    "p_accept": 0.275,
+    "mean_seeds": 2.0
+   },
+   "0.015": {
+    "p_accept": 0.3955,
+    "mean_seeds": 2.0
+   },
+   "0.03": {
+    "p_accept": 0.46,
+    "mean_seeds": 2.0
+   },
+   "0.043": {
+    "p_accept": 0.5677,
+    "mean_seeds": 2.0
+   },
+   "0.06": {
+    "p_accept": 0.6905,
+    "mean_seeds": 2.0
+   },
+   "0.1": {
+    "p_accept": 0.887,
+    "mean_seeds": 2.0
+   }
+  },
+  "FIXED_8": {
+   "-0.06": {
+    "p_accept": 0.0022,
+    "mean_seeds": 8.0
+   },
+   "-0.03": {
+    "p_accept": 0.0283,
+    "mean_seeds": 8.0
+   },
+   "0.0": {
+    "p_accept": 0.1653,
+    "mean_seeds": 8.0
+   },
+   "0.015": {
+    "p_accept": 0.2908,
+    "mean_seeds": 8.0
+   },
+   "0.03": {
+    "p_accept": 0.4738,
+    "mean_seeds": 8.0
+   },
+   "0.043": {
+    "p_accept": 0.6617,
+    "mean_seeds": 8.0
+   },
+   "0.06": {
+    "p_accept": 0.8365,
+    "mean_seeds": 8.0
+   },
+   "0.1": {
+    "p_accept": 0.9902,
+    "mean_seeds": 8.0
+   }
+  },
+  "FIXED_32": {
+   "-0.06": {
+    "p_accept": 0.0,
+    "mean_seeds": 32.0
+   },
+   "-0.03": {
+    "p_accept": 0.0,
+    "mean_seeds": 32.0
+   },
+   "0.0": {
+    "p_accept": 0.0272,
+    "mean_seeds": 32.0
+   },
+   "0.015": {
+    "p_accept": 0.1695,
+    "mean_seeds": 32.0
+   },
+   "0.03": {
+    "p_accept": 0.4988,
+    "mean_seeds": 32.0
+   },
+   "0.043": {
+    "p_accept": 0.8153,
+    "mean_seeds": 32.0
+   },
+   "0.06": {
+    "p_accept": 0.9765,
+    "mean_seeds": 32.0
+   },
+   "0.1": {
+    "p_accept": 1.0,
+    "mean_seeds": 32.0
+   }
+  },
+  "SEQ_8_16_32": {
+   "-0.06": {
+    "p_accept": 0.0,
+    "mean_seeds": 11.13
+   },
+   "-0.03": {
+    "p_accept": 0.001,
+    "mean_seeds": 16.72
+   },
+   "0.0": {
+    "p_accept": 0.032,
+    "mean_seeds": 24.95
+   },
+   "0.015": {
+    "p_accept": 0.1445,
+    "mean_seeds": 27.02
+   },
+   "0.03": {
+    "p_accept": 0.443,
+    "mean_seeds": 25.93
+   },
+   "0.043": {
+    "p_accept": 0.7578,
+    "mean_seeds": 22.09
+   },
+   "0.06": {
+    "p_accept": 0.9585,
+    "mean_seeds": 16.55
+   },
+   "0.1": {
+    "p_accept": 1.0,
+    "mean_seeds": 9.3
+   }
+  }
+ }
+}
