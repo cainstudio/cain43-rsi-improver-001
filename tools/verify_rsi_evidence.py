@@ -61,6 +61,8 @@ PINS = {
     "heldout/rsx2/RULE_BEFORE_PROBE.md": "7136083394ae1e2c3c2f51e4f139c130ad90200f",
     "heldout/RSX_REACH_COUNTS.md": "9f53c4671460a65e4923e04ba62908ab39f05b58",
     "heldout/rsx2/COMMITMENT.md": "b80d3ae711fa16a96325a7c8fcc239836b3e3ba3",
+    "heldout/rsx2/GATE_RULE_BEFORE_PROBE_A2.md": "94fc2aa093206dfb274370b1622964bddb8faa07",
+    "heldout/rsx2/GATE_COMMITMENT_A2.md": "77e2b5553c57d84ada5c2cadde19dae5b84e6230",
 }
 C1_TOLERANCE = 0.05  # fixed here; a package cannot loosen it
 STATUS_LINE = "AGI: NOT ESTABLISHED"
