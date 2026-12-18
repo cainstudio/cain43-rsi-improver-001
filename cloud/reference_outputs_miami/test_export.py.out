@@ -1,0 +1,11 @@
+PASS register = {'generations': [...]} with required fields
+PASS G0_FREEZE.improver_hash = gen-1 improver_before = id of G0+
+PASS every snapshot file name = sha256(canonical JSON)[:16] of its content
+PASS a snapshot exists for every improver id in the register
+PASS parent snapshot + diff = child snapshot, every row (incl. rejected, add, remove, None->value)
+PASS diff ops cover replace, add, remove
+PASS improver_before = last ACCEPTED improver_after (rollback after REJECTED)
+PASS gates/G<k>.json decision equals the register's, for every generation
+PASS decisions as planned
+PASS register rows carry no full genomes (those live in snapshots/)
+ALL PASS

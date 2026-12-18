@@ -1,0 +1,4 @@
+PASS L21 crn=True inert edit ties and is rejected [(['toggle_greedy'], 1.04375, 1.04375, False)]
+PASS L22 crn=True inert edit ties and is rejected [(['set_extra', 40], -0.00012499999999998623, -0.00012499999999998623, False)]
+PASS L23 crn=True inert edit ties and is rejected [(['toggle_greedy'], -8.333333333332416e-05, -8.333333333332416e-05, False)]
+ALL PASS
