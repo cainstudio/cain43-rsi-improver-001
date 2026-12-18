@@ -1,0 +1,9 @@
+PASS G0 has no diagnosis rules, X off, F off, SM params
+PASS all 9 structural edit types reachable
+PASS self-modification can edit its own space and candidate count
+PASS diagnosis boosts both rules
+PASS diagnosis silent when no rule fires
+PASS failure memory capped
+PASS diagnosis boost shifts proposals (toggle_emit majority)
+PASS failure memory steers away from rejected types
+ALL PASS

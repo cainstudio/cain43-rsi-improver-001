@@ -27,3 +27,11 @@ Run both with `python3 -I -B tests/<test>.py ENGINE_DIR ITI1_CODE_DIR`. They nee
 - Every component, rule primitive and edit type is HUMAN_AUTHORED. Whatever self-modification selects is AI_DISCOVERED_RECOMBINATION of those primitives, not autonomous invention.
 - Pure G0 can only edit ITI-1's parameters, so it can never reach its own structure. The study starts from **G0+**, which is G0 with the structural space opened. That opening is a human decision and is recorded as such.
 - Candidate improvers are judged, as in ITI-1, by one improvement run on a small judging set. Whether that judgement is reliable enough is exactly what the preregistration's false-promotion analysis (§9) must settle before any claim.
+
+## Campaign runner (`campaign.py`)
+Runs generations with an **automatic promotion gate** and **rollback**, and writes the generation register. The gate decides from yield measured on gate data, never from the improver's own judgement score. A rejected successor is never a parent; it stays in the register with its diff. `tests/test_campaign.py`: 25/25 PASS. It forces accept-all, reject-all and alternating gates and checks:
+- `improver_before` always equals the last ACCEPTED `improver_after`;
+- the final genome contains exactly the accepted successors (real inheritance, not relabelling);
+- the gate is consulted only when there is a successor;
+- ops > 0 in every row;
+- the yield gate accepts only gains ≥ δ.

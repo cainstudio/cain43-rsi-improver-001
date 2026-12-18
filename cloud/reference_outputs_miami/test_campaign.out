@@ -1,0 +1,41 @@
+PASS accept-all: per-generation improver and gate logs kept, hashes match the files
+PASS accept-all: gate records never mixed into the improver's own log
+PASS accept-all: improver metrics recomputed from the kept log equal the register's
+PASS accept-all: the improver's log is real (proposals > 0 every generation)
+PASS accept-all: improver_before always = last ACCEPTED improver_after
+PASS accept-all: ops > 0 every generation
+PASS accept-all: decisions follow the gate
+PASS accept-all: final improver = G0+ plus exactly the accepted successors (4)
+PASS accept-all: rejected candidates kept in register with their diff
+PASS accept-all: provenance class first
+PASS accept-all: gate called once per generation with a successor
+PASS reject-all: per-generation improver and gate logs kept, hashes match the files
+PASS reject-all: gate records never mixed into the improver's own log
+PASS reject-all: improver metrics recomputed from the kept log equal the register's
+PASS reject-all: the improver's log is real (proposals > 0 every generation)
+PASS reject-all: improver_before always = last ACCEPTED improver_after
+PASS reject-all: ops > 0 every generation
+PASS reject-all: decisions follow the gate
+PASS reject-all: final improver = G0+ plus exactly the accepted successors (0)
+PASS reject-all: rejected candidates kept in register with their diff
+PASS reject-all: provenance class first
+PASS reject-all: gate called once per generation with a successor
+PASS alternate: per-generation improver and gate logs kept, hashes match the files
+PASS alternate: gate records never mixed into the improver's own log
+PASS alternate: improver metrics recomputed from the kept log equal the register's
+PASS alternate: the improver's log is real (proposals > 0 every generation)
+PASS alternate: improver_before always = last ACCEPTED improver_after
+PASS alternate: ops > 0 every generation
+PASS alternate: decisions follow the gate
+PASS alternate: final improver = G0+ plus exactly the accepted successors (2)
+PASS alternate: rejected candidates kept in register with their diff
+PASS alternate: provenance class first
+PASS alternate: gate called once per generation with a successor
+PASS NO_CHANGE rows when no successor; gate not consulted for them
+PASS yield gate accepts a real gain >= delta
+PASS yield gate rejects a gain < delta
+PASS yield gate rejects a loss
+PASS memoised gate gives identical decisions and evidence
+PASS memoised gate re-evaluates nothing already measured (shared parent)
+PASS memo is keyed by batch: a new batch is evaluated fresh
+ALL PASS
