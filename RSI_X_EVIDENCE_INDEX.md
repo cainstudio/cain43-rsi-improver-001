@@ -38,7 +38,7 @@ Kinds of evidence, kept apart: **engineering** (code and tests, which exist now)
 
 Rerun by sessions 0aa395 and c35cd0 independently. These are our own checks, not outside ones. They show that the machinery behaves as specified. **They are not evidence for any RSI hypothesis.**
 
-Known defect: `test_export.py` and `test_split_gate.py` leave temporary folders in the repository root unless `TEST_TMP` is set. The evidence verifier then fails on those leftovers. Run the verifier on a fresh clone, or set `TEST_TMP` to a folder outside the repository.
+Fixed defect: `test_export.py` and `test_split_gate.py` used to leave temporary folders in the repository root, which made the verifier fail. They now default to the system temp folder. One such folder was committed by mistake in 06c323c and removed in the next commit.
 
 ## Generation records: what a researcher will be able to check
 

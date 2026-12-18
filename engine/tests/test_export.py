@@ -24,7 +24,7 @@ for g, (C, ok) in enumerate(plan, 1):
     row["genome_after_decision"] = copy.deepcopy(acc)
     reg.append(row)
 
-out = tempfile.mkdtemp(dir=os.environ.get("TEST_TMP", "."))
+out = tempfile.mkdtemp(dir=os.environ.get("TEST_TMP"))  # default: the system temp dir, never the repository
 ids = CP.export_run(out, I0, reg)
 R = json.load(open(os.path.join(out, "generation_register.json")))["generations"]
 canon = lambda x: hashlib.sha256(json.dumps(x, sort_keys=True, separators=(",", ":")).encode()).hexdigest()[:16]

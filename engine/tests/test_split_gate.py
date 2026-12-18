@@ -16,7 +16,7 @@ DELTA, REPS = 0.05, 3
 P, C_good, C_bad, C_tie = {"k": 1}, {"k": 2}, {"k": 0}, {"k": 1, "inert": 1}
 ref = CP.make_yield_gate(lambda I, g, r: solve(produce(I, stream(g, r))[0], g, r) - solve(S0, g, r), DELTA, REPS)
 
-root = tempfile.mkdtemp(dir=os.environ.get("TEST_TMP", "."))
+root = tempfile.mkdtemp(dir=os.environ.get("TEST_TMP"))  # default: the system temp dir, never the repository
 gate = SG.make_split_gate(root, REPS, stream, produce, poll_s=0.05, timeout_s=20)
 
 def operator(g):                                     # origin-server side, run when the request appears
