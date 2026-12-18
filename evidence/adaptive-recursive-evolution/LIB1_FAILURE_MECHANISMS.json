@@ -1,0 +1,116 @@
+{
+ "n_worlds": 32,
+ "source": "la-lib1-90ab58 @ d5005f4 confirm/world_*.json",
+ "kind": "DESCRIPTIVE (observational on published raw; not a controlled experiment)",
+ "M1_gate": {
+  "candidates_logged": 210,
+  "promoted": 201,
+  "promoted_with_zero_dev2_gain": 118,
+  "promoted_with_positive_gain": 83,
+  "rejected": 9,
+  "gate_rule": "promote_batch: top-3 added together, kept iff dev2 solves do not drop (s >= base); dev2 = motif tasks only; no cost or unfamiliar-task term"
+ },
+ "M2_unfamiliar_budget_exhaustion": {
+  "test_unseen": {
+   "tasks_BASE_solves_LIB_fails": 105,
+   "of_which_LIB_hit_budget": 105,
+   "tasks_LIB_solves_BASE_fails": 48,
+   "median_ops_ratio_LIB_over_BASE_when_both_solve": 1.06,
+   "share_both_solved_where_LIB_costs_more": 0.571,
+   "per_generation": [
+    {
+     "gen": 0,
+     "lost_vs_BASE": 16,
+     "gained_vs_BASE": 5
+    },
+    {
+     "gen": 1,
+     "lost_vs_BASE": 21,
+     "gained_vs_BASE": 11
+    },
+    {
+     "gen": 2,
+     "lost_vs_BASE": 34,
+     "gained_vs_BASE": 15
+    },
+    {
+     "gen": 3,
+     "lost_vs_BASE": 34,
+     "gained_vs_BASE": 17
+    }
+   ]
+  },
+  "test_struct": {
+   "tasks_BASE_solves_LIB_fails": 190,
+   "of_which_LIB_hit_budget": 190,
+   "tasks_LIB_solves_BASE_fails": 64,
+   "median_ops_ratio_LIB_over_BASE_when_both_solve": 1.327,
+   "share_both_solved_where_LIB_costs_more": 0.829,
+   "per_generation": [
+    {
+     "gen": 0,
+     "lost_vs_BASE": 33,
+     "gained_vs_BASE": 11
+    },
+    {
+     "gen": 1,
+     "lost_vs_BASE": 44,
+     "gained_vs_BASE": 15
+    },
+    {
+     "gen": 2,
+     "lost_vs_BASE": 54,
+     "gained_vs_BASE": 18
+    },
+    {
+     "gen": 3,
+     "lost_vs_BASE": 59,
+     "gained_vs_BASE": 20
+    }
+   ]
+  },
+  "test_motif": {
+   "tasks_BASE_solves_LIB_fails": 51,
+   "of_which_LIB_hit_budget": 51,
+   "tasks_LIB_solves_BASE_fails": 704,
+   "median_ops_ratio_LIB_over_BASE_when_both_solve": 0.93,
+   "share_both_solved_where_LIB_costs_more": 0.201,
+   "per_generation": [
+    {
+     "gen": 0,
+     "lost_vs_BASE": 12,
+     "gained_vs_BASE": 137
+    },
+    {
+     "gen": 1,
+     "lost_vs_BASE": 13,
+     "gained_vs_BASE": 172
+    },
+    {
+     "gen": 2,
+     "lost_vs_BASE": 13,
+     "gained_vs_BASE": 197
+    },
+    {
+     "gen": 3,
+     "lost_vs_BASE": 13,
+     "gained_vs_BASE": 198
+    }
+   ]
+  }
+ },
+ "M3_library": {
+  "mean_size_per_gen": [
+   2.28,
+   4.28,
+   5.75,
+   6.28
+  ],
+  "dev_solve_rate_E_per_gen": [
+   0.65,
+   0.389,
+   0.319,
+   0.206
+  ]
+ }
+}

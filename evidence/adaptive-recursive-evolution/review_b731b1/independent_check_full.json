@@ -1,0 +1,143 @@
+{
+ "manifest_mismatches": [],
+ "prereg_sha256": "90eef4bb89e6b7d4bc746f04bc6dd41e8d34a1f962b925ca06c8ab619a257990",
+ "drand_fetched_now": {
+  "https://api.drand.sh": "105861ff98e698a80a6ce55b14fb09d19c87945ff357f4f3516ea4a997c1bdc0",
+  "https://api2.drand.sh": "105861ff98e698a80a6ce55b14fb09d19c87945ff357f4f3516ea4a997c1bdc0",
+  "https://api3.drand.sh": "105861ff98e698a80a6ce55b14fb09d19c87945ff357f4f3516ea4a997c1bdc0",
+  "https://drand.cloudflare.com": "105861ff98e698a80a6ce55b14fb09d19c87945ff357f4f3516ea4a997c1bdc0"
+ },
+ "round_time_utc": "2026-12-18T21:27:00Z",
+ "n_worlds": 32,
+ "n_unique_seeds": 32,
+ "independent_contrasts": {
+  "H1 LIB_INHERIT-MATCHED motif d>=4 G3": {
+   "mean": -0.0203,
+   "pct95": [
+    -0.0906,
+    0.0563
+   ],
+   "t95": [
+    -0.098,
+    0.0574
+   ],
+   "wins": 15,
+   "n": 32
+  },
+  "H2 LIB_INHERIT-LIB_RANDOM": {
+   "mean": 0.2328,
+   "pct95": [
+    0.1703,
+    0.3016
+   ],
+   "t95": [
+    0.1636,
+    0.302
+   ],
+   "wins": 28,
+   "n": 32
+  },
+  "H3 LIB_INHERIT-FRAGMENT_CACHE": {
+   "mean": -0.0266,
+   "pct95": [
+    -0.0703,
+    0.0125
+   ],
+   "t95": [
+    -0.0705,
+    0.0174
+   ],
+   "wins": 7,
+   "n": 32
+  },
+  "H4 LIB_INHERIT-FRESH_LINEAGE": {
+   "mean": 0.1719,
+   "pct95": [
+    0.1188,
+    0.2313
+   ],
+   "t95": [
+    0.1132,
+    0.2305
+   ],
+   "wins": 26,
+   "n": 32
+  },
+  "H5 gap(G3)-gap(G1)": {
+   "mean": -0.0609,
+   "pct95": [
+    -0.1,
+    -0.0234
+   ],
+   "t95": [
+    -0.1016,
+    -0.0203
+   ],
+   "wins": 5,
+   "n": 32
+  },
+  "H6 unseen d>=4 LIB_INHERIT-MATCHED": {
+   "mean": -0.2,
+   "pct95": [
+    -0.2625,
+    -0.1406
+   ],
+   "t95": [
+    -0.2654,
+    -0.1346
+   ],
+   "wins": 1,
+   "n": 32
+  },
+  "H7 struct LIB_INHERIT-BASE": {
+   "mean": -0.0609,
+   "pct95": [
+    -0.0922,
+    -0.0312
+   ],
+   "t95": [
+    -0.0929,
+    -0.029
+   ],
+   "wins": 4,
+   "n": 32
+  }
+ },
+ "author_means": {
+  "H1_inherit_vs_matched": -0.0203,
+  "H2_inherit_vs_random_lib": 0.2328,
+  "H3_inherit_vs_fragment_cache": -0.0266,
+  "H4_inherit_vs_fresh_lineage": 0.1719,
+  "H6_unseen_motif_transfer": -0.2,
+  "H7_struct_noninferiority": -0.0609,
+  "H5_gap_growth_g1_to_final": -0.0609
+ },
+ "promotions_mean_per_gen": [
+  2.281,
+  2.0,
+  1.469,
+  0.531
+ ],
+ "library_size_mean_per_gen": [
+  2.28,
+  4.28,
+  5.75,
+  6.28
+ ],
+ "unseen_all_depth_LIB_minus_BASE_per_gen": [
+  -0.0172,
+  -0.0156,
+  -0.0297,
+  -0.0266
+ ],
+ "corr_library_size_vs_unseen_harm": -0.1735,
+ "test_motif_ops_mean_all_gens": {
+  "BASE": 114628,
+  "MATCHED": 188103,
+  "LIB_INHERIT": 91498
+ },
+ "invention_ops_E_cum_final_mean": 119471,
+ "rerun_identical": 32,
+ "rerun_total": 32,
+ "problems": []
+}
