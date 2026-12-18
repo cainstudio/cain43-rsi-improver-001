@@ -1,0 +1,1 @@
+author self-check (partial, stopped for CPU): 9 identical, 0 different, of 9 completed

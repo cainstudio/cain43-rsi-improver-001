@@ -1,0 +1,38 @@
+{
+ "B": 1000,
+ "DEV_DEPTHS": [
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ]
+ ],
+ "K_CANDS": 6,
+ "LIB_CAP": 12,
+ "N_DEV": 24,
+ "N_DEV2": 16,
+ "N_META": 12,
+ "N_MOTIFS": 6,
+ "N_PROBE": 12,
+ "N_TEST": 40,
+ "N_TEST_STRUCT": 20,
+ "N_TEST_UNSEEN": 20,
+ "PROMOTE": "batch",
+ "TEST_DEPTHS": [
+  2,
+  3,
+  4,
+  6
+ ]
+}
