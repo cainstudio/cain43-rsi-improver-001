@@ -9,12 +9,12 @@ def check(n, ok):
 S0 = {"phases": ["base"], "q": 0}
 def produce(I, stream):                              # deterministic fake improver: quality from genome + stream
     return {"phases": ["base"], "q": I["k"] * 10 + stream % 3}, 1000
-def solve(S, r):                                     # fake sealed evaluation, rep r
-    return min(1.0, S["q"] / 100 + 0.01 * r)
+def solve(S, batch, r, cat=None):                    # fake sealed evaluation: batch, rep, category
+    return min(1.0, S["q"] / 100 + 0.01 * r + (0.0 if cat is None else -0.005))
 stream = lambda g, r: 1000 * g + r
 DELTA, REPS = 0.05, 3
 P, C_good, C_bad, C_tie = {"k": 1}, {"k": 2}, {"k": 0}, {"k": 1, "inert": 1}
-ref = CP.make_yield_gate(lambda I, g, r: solve(produce(I, stream(g, r))[0], r) - solve(S0, r), DELTA, REPS)
+ref = CP.make_yield_gate(lambda I, g, r: solve(produce(I, stream(g, r))[0], g, r) - solve(S0, g, r), DELTA, REPS)
 
 root = tempfile.mkdtemp(dir=os.environ.get("TEST_TMP", "."))
 gate = SG.make_split_gate(root, REPS, stream, produce, poll_s=0.05, timeout_s=20)
@@ -68,4 +68,31 @@ try:
 except TimeoutError:
     ok = True
 check("run host does not proceed without a decision", ok)
+
+# full prereg §6 gate: every condition can block on its own
+base = {"integrity_ok": True, "y_candidate": [0.30, 0.32], "y_parent": [0.20, 0.22], "y_random_sm": [0.25, 0.25],
+        "y_extra_search": [0.26, 0.24], "retention": {"1": [[0.4], [0.41]], "2": [[0.5], [0.5]]}, "catC": [[0.10], [0.11]]}
+check("full gate: all five conditions met -> accept", SG.decide_full(base, 0.05)["accept"])
+breaks = {"1_integrity": {"integrity_ok": False},
+          "2_B_k_ge_delta": {"y_candidate": [0.255, 0.255]},
+          "3_beats_random_sm": {"y_random_sm": [0.40, 0.40]},
+          "3_beats_extra_search": {"y_extra_search": [0.40, 0.40]},
+          "4_retention": {"retention": {"1": [[0.30], [0.41]]}},
+          "5_category_C": {"catC": [[0.05], [0.11]]}}
+for name, patch in breaks.items():
+    d = SG.decide_full({**base, **patch}, 0.05)
+    check(f"full gate: breaking {name} alone -> reject, and only that condition fails",
+          not d["accept"] and [k for k, v in d["conditions"].items() if not v] == [name])
+check("full gate: retention drop exactly at tolerance is allowed", SG.decide_full({**base, "retention": {"1": [[0.38], [0.41]]}}, 0.05)["accept"])
+# evaluator with all four roles writes the verifier's fields
+g = 7
+roles = {r: [produce(I, stream(g, k))[0] for k in range(REPS)] for r, I in
+         (("parent", P), ("candidate", C_good), ("random_sm", C_bad), ("extra_search", {"k": 1, "x": 1}))}
+SG.write_request(root, g, P, C_good, roles)
+out = SG.evaluate_request(root, g, solve, DELTA, S0, earlier_batches=(5, 6))
+ev = out["evidence"]
+check("full evaluator: carries integrity_ok, y_candidate, y_parent, delta_B, y_random_sm, y_extra_search, retention, catC",
+      {"integrity_ok", "y_candidate", "y_parent", "delta_B", "y_random_sm", "y_extra_search", "retention", "catC"} <= set(ev))
+check("full evaluator: decision recomputes from its own numbers", SG.decide_full(ev, DELTA)["accept"] == out["accept"] and out["rule"] == "prereg §6 full")
+check("full evaluator: retention covers exactly the earlier batches", sorted(ev["retention"]) == ["5", "6"])
 print("ALL PASS" if not fails else f"{fails} FAIL"); sys.exit(1 if fails else 0)

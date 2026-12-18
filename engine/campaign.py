@@ -119,8 +119,9 @@ def run_lineage(ctx, S0, I0, gens, gate, R, MT, ST, rng, log_extra=None, log_dir
     return reg, S_acc, I_acc
 
 
-def make_yield_gate(yield_fn, delta, reps, memo=None):
-    """Gate from yield: accept C only if mean over reps of Y(C) - Y(parent) >= delta and every rep is >= 0.
+def make_yield_gate(yield_fn, delta, reps, memo=None, no_loss_rep=False):
+    """Gate from yield (prereg §6.2 only): accept C only if mean over reps of Y(C) - Y(parent) >= delta.
+    no_loss_rep=True adds "no rep with a loss", which is NOT in the preregistration (off by default).
     yield_fn(I, g, rep) -> float measured on gate data of generation g (common streams per rep).
     memo: optional dict shared across arms of one lineage. Under common random numbers Y is a deterministic
     function of (genome, batch g, rep), so a repeated (genome, g, rep) is looked up, not recomputed
@@ -139,8 +140,9 @@ def make_yield_gate(yield_fn, delta, reps, memo=None):
         dp = [Y(P, g, r) for r in range(reps)]
         diffs = [a - b for a, b in zip(dc, dp)]
         m = sum(diffs) / len(diffs)
-        ok = m >= delta and min(diffs) >= 0
-        return {"accept": ok, "evidence": {"Y_candidate": dc, "Y_parent": dp, "mean_diff": m, "delta": delta, "reps": reps}}
+        ok = m >= delta and (min(diffs) >= 0 if no_loss_rep else True)    # prereg §6.2: mean B_k >= delta only
+        return {"accept": ok, "evidence": {"Y_candidate": dc, "Y_parent": dp, "mean_diff": m, "delta": delta, "reps": reps,
+                                           "rule": "prereg 6.2 mean" + (" + no_loss_rep" if no_loss_rep else "")}}
     return gate
 
 
