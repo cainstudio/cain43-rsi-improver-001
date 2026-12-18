@@ -10,6 +10,7 @@ Every scenario below is a SYNTHETIC package built in a temporary clone. Nothing 
 The stub re-executor is a toy function, not the RSI-X engine.
     python3 -I tools/test_verifier_v23.py"""
 import hashlib, importlib.util, json, os, subprocess, sys, tempfile
+sys.dont_write_bytecode = True  # importing the verifier must not leave __pycache__ in the repository
 
 A = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GIT = ["git", "-c", "user.name=t", "-c", "user.email=t@invalid", "-c", "commit.gpgsign=false"]
