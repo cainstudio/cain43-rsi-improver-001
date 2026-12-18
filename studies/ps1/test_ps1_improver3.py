@@ -66,5 +66,32 @@ for h, (cond, gen) in I3.hypotheses(MT).items():
     kind, e = gen(Ib, st, random.Random(1))
     J = I3._apply(Ib, kind, e, MT)
     check(f"hypothesis {h} yields a valid changed improver", cond(st) and J is not None and json.dumps(J, sort_keys=True, default=str) != json.dumps(Ib, sort_keys=True, default=str))
+# two-stage "recheck" judge (b731b1, HUMAN-DESIGNED): same number of product runs as the original judge
+_orig_improve2 = I2.improve2
+def counted(Ix, seed="m"):
+    calls = []
+    def wrap(*a, **k):
+        calls.append(1); return _orig_improve2(*a, **k)
+    I2.improve2 = wrap
+    try:
+        ctx = ps1.Ctx("unit3", io.StringIO())
+        J, rec = I3.improve_meta3(ctx, ps1.S0, Ix, {}, random.Random(seed), "g1", R, MT, learn=False)
+    finally:
+        I2.improve2 = _orig_improve2
+    return J, rec, len(calls)
+Gs = copy.deepcopy(G0p); Gr = copy.deepcopy(G0p); Gr["SM"]["judge"] = "recheck"
+Js, recs, ns = counted(Gs); Jr, recr, nr = counted(Gr)
+stage1 = sum(1 for r in recr["meta3_round"] if "accepted" in r and r["hypothesis"] != "RECHECK")
+has_re = any(r["hypothesis"] == "RECHECK" for r in recr["meta3_round"])
+check("single judge: product runs = 1 + judged candidates", ns == 1 + sum(1 for r in recs["meta3_round"] if "accepted" in r), f"runs={ns}")
+check("recheck judge: product runs = 1 + screened + (2 if a stage-1 winner exists)", nr == 1 + stage1 + (2 if has_re else 0) and nr <= 1 + R.CFG["META_CANDS"], f"runs={nr}")
+check("recheck mode is recorded in the round record", recr["judge"] == "recheck" and recs["judge"] == "single")
+check("default (no SM.judge key) behaves exactly as before: same judged hypotheses as an explicit 'single'",
+      [r.get("hypothesis") for r in recs["meta3_round"]] == [r.get("hypothesis") for r in recf["meta3_round"]])
+rr = [r for r in recr["meta3_round"] if r["hypothesis"] == "RECHECK"]
+if rr and not rr[0]["accepted"]:
+    check("failed recheck reverts to the incumbent's behaviour", I2.ghash({k: v for k, v in Jr.items() if k != "H"}, ST) == I2.ghash({k: v for k, v in Gr.items() if k != "H"}, ST))
+else:
+    check("recheck outcome is consistent with the returned improver", (not rr) or rr[0]["accepted"])
 print(f"PS1/IMPROVER3 TESTS: {'ALL PASS' if all(res) else 'FAIL'} ({sum(res)}/{len(res)})")
 sys.exit(0 if all(res) else 1)

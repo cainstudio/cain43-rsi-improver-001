@@ -109,19 +109,21 @@ def improve_meta3(ctx, S, I, hist, rng, tag, R, MT, learn=False):
     I = copy.deepcopy(I)
     I.setdefault("H", H0(MT))
     judge = ctx.instances(f"judge:{tag}", CFG["N_JUDGE"])
+    jmode = I["SM"].get("judge", "single")             # "single" = original; "recheck" = two-stage (b731b1, HUMAN-DESIGNED)
+    judge2 = ctx.instances(f"judge2:{tag}", CFG["N_JUDGE"]) if jmode == "recheck" else None
     base_ctr = ctx.ctr
 
-    def product(Ix, k, capture=False):
+    def product(Ix, k, capture=False, second=False):
         ctx.ctr = base_ctr
         real = ctx.log
         if capture: ctx.log = io.StringIO()
         try:
-            out, _, _ = I2.improve2(ctx, S, copy.deepcopy(Ix), copy.deepcopy(hist), random.Random(f"{tag}|crn"),
-                                    CFG["META_ROUND_CAP"], f"{tag}:m{k}", R, MT, itag=f"{tag}:crn")
+            out, _, _ = I2.improve2(ctx, S, copy.deepcopy(Ix), copy.deepcopy(hist), random.Random(f"{tag}|crn" + ("2" if second else "")),
+                                    CFG["META_ROUND_CAP"], f"{tag}:m{k}", R, MT, itag=f"{tag}:crn" + ("2" if second else ""))
         finally:
             if capture:
                 buf = ctx.log.getvalue(); ctx.log = real; real.write(buf)
-        sc = I2.run_seq2(ctx, out, judge, CFG["B_DEV"])
+        sc = I2.run_seq2(ctx, out, judge2 if second else judge, CFG["B_DEV"])
         return sc["score"], (buf if capture else ""), sc
 
     best, logtxt, sc0 = product(I, 0, capture=True)
@@ -130,6 +132,8 @@ def improve_meta3(ctx, S, I, hist, rng, tag, R, MT, learn=False):
     H = hypotheses(MT)
     applicable = [h for h, (cond, _) in H.items() if cond(stats)]
     n = I["SM"]["n_cands"] or CFG["META_CANDS"]
+    if jmode == "recheck":                              # same product-run budget: 1 + n_screen + 2 rechecks == 1 + META_CANDS
+        n = max(1, n - 2)
     order, pool = [], list(applicable)
     while pool and len(order) < n:                      # weighted sampling without replacement, by the inherited weights
         ws = [I["H"][h]["w"] for h in pool]
@@ -159,6 +163,14 @@ def improve_meta3(ctx, S, I, hist, rng, tag, R, MT, learn=False):
         ok = sc > best
         log.append({"hypothesis": "RANDOM_FILL", "edit": [kind, e], "score": sc, "vs": best, "accepted": ok})
         if ok: best_I, best = Ic, sc
+    if jmode == "recheck" and best_I is not I:          # stage 2: the screened winner must beat the incumbent again on a fresh seed and fresh instances
+        sc_c, _, _ = product(best_I, 98, second=True); sc_i, _, _ = product(I, 99, second=True)
+        ok2 = sc_c > sc_i
+        log.append({"hypothesis": "RECHECK", "edit": None, "score": sc_c, "vs": sc_i, "accepted": ok2})
+        if not ok2:
+            for r in log:                               # the stage-1 win did not replicate: credit it as a loss
+                if r.get("accepted") and r["hypothesis"] not in ("RECHECK",): r["accepted"] = False; r["recheck_failed"] = True
+            best_I = I
     best_I = copy.deepcopy(best_I); best_I["H"] = copy.deepcopy(I["H"])
     for r in log:                                       # bookkeeping always; reweighting only when learn=True
         h = r["hypothesis"]
@@ -168,6 +180,6 @@ def improve_meta3(ctx, S, I, hist, rng, tag, R, MT, learn=False):
             w = best_I["H"][h]["w"] * math.exp(ETA if r["accepted"] else -ETA / 2)
             best_I["H"][h]["w"] = round(min(W_MAX, max(W_MIN, w)), 6)
     ctx.ctr = base_ctr + 1000
-    rec = {"tag": tag, "lineage": ctx.L, "meta3_round": log, "stats": stats, "applicable": applicable, "learn": learn}
+    rec = {"tag": tag, "lineage": ctx.L, "meta3_round": log, "stats": stats, "applicable": applicable, "learn": learn, "judge": jmode}
     ctx.log.write(json.dumps({**rec, "I_out_hash": I2.ghash(best_I, MT.ST)}, default=str) + "\n"); ctx.log.flush()
     return best_I, rec
