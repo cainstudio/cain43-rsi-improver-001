@@ -97,6 +97,8 @@ fc3ffbd5ba1e221dfeaec0b57c8db4718c9e15954c8dee6378d6eea879d10000  ./rsi-x/RSI_X_
 0e840a15c66fff962dffa849bd7a56d3c385789de98291b62da8be937d51949a  ./rsi-x/budget/b_120000.json
 eb743b939129afd4116c7eb166051c35cc3af6433f04b8a3740af261fde942bb  ./rsi-x/budget/b_30000.json
 bb6216368d79cdc0c17046ffe9d6ba8854db369df03b0139c3daa319777f23c0  ./rsi-x/budget/budget.py
+0092cfb6064d54a484fa735add95240a1b46bc4dc567cb66c6393f0d5c09fb85  ./rsi-x/gate_null_sim.py
+008b4383bf459e39c9d117ba1bbda74c3190ecb00d74705db854d83a9c3f9ea9  ./rsi-x/gate_null_sim_LA_b731b1.json
 d168024e131b1a70beaa5daa065d0297580d8c5a1b6c1afa111a65975791a287  ./tools/DEV_EQUIV_FREEZE.md
 7ce8752b943a404210f52bb083d4956d35daccd1aa6f1109a2a5542bc18b4ef0  ./tools/EVAL_W_FREEZE.md
 54769679ce8b98bdaddb797a92b35b041798e7841449632665f52dec480fe32b  ./tools/REACH_FREEZE.md
