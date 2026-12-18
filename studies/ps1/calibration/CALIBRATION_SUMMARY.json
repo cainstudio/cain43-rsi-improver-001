@@ -1,0 +1,26 @@
+{
+ "lineages_post_fix": 2,
+ "gate_decisions": {
+  "HYP_FROZEN:NO_CHANGE": 1,
+  "HYP_FROZEN:REJECTED": 5,
+  "HYP_LEARN:NO_CHANGE": 1,
+  "HYP_LEARN:REJECTED": 5,
+  "RAND:NO_CHANGE": 4,
+  "RAND:REJECTED": 2
+ },
+ "meta3_inner_candidates": 48,
+ "meta3_inner_accepted": 11,
+ "runtime": [
+  [
+   "calibration/calib2-0.json",
+   1322.3,
+   528.5
+  ],
+  [
+   "calibration/calib2-1.json",
+   1657.3,
+   739.9
+  ]
+ ],
+ "kind": "CALIBRATION (development; ids calib*, never confirmatory)"
+}
