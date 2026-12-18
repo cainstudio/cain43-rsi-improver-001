@@ -1,4 +1,4 @@
-# Seven mandates, one programme: where each deliverable is
+# Eight mandates, one programme: where each deliverable is
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION: NOT OBTAINED**
 
@@ -32,7 +32,11 @@ On 18 December 2026 the project owner gave six overlapping directives: *Self-Imp
 | RECURSIVE_IMPROVER_PREREGISTRATION (7) | `preregistration/GENERATIVE_RSI_PREREGISTRATION_DRAFT_v1.md` | draft; freezes after the development pilot (§9) |
 | RECURSIVE_IMPROVER_GENERATIONS, _SOURCE_DIFFS (7) | `engine/demo/` (engineering demo only) | genome diffs per generation recorded; no experiment yet |
 | RECURSIVE_IMPROVER_CAUSAL_RESULTS, _TRANSFER, _FAILURES, _LIMITATIONS, _REPRODUCTION, _FINAL_REPORT (7) | — | after the confirmatory run |
-| GitHub Actions workflow (3, 4, 6, 7) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
+| RSI_X_BASELINE_AUDIT, _ARCHITECTURE (8) | `GENERATIVE_RSI_BASELINE.md`, `engine/README.md` | done / implemented |
+| RSI_X_PREREGISTRATION (8) | preregistration draft v1, with §8d (six-level ladder) and §8e (compute accounting) | draft |
+| RSI_X_GENERATION_REGISTER, _MODIFICATION_PROVENANCE (8) | `results/<run>/generation_register.json` (the format 0aa395's verifier checks) | after the confirmatory run; demo only so far |
+| RSI_X_DISCOVERY_RESULTS, _CAUSAL_ANALYSIS, _TRANSFER_RESULTS, _SECOND_ORDER_ANALYSIS, _FAILURES, _LIMITATIONS, _REPRODUCTION_GUIDE, _FINAL_REPORT (8) | — | after the confirmatory run; failures so far are in `diagnostics/B1_RESULT_AND_CORRECTION.md`, `engine/demo/README.md`, `results/pilot_dev/README.md` |
+| GitHub Actions workflow (3, 4, 6, 7, 8) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
 
 ## Arms of RSI-IMPROVER-001 / CAIN-IMPROVER-QUALITY-001 (union, draft)
 

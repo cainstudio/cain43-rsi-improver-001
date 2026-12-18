@@ -140,6 +140,24 @@ Arms the feasibility table cannot afford are cut **before** freezing, with the r
 P2b is appended to whichever row applies: "… exceeds the human-designed improver" or "… does not exceed the human-designed improver".
 Any compounding claim (P4) without P1 and P2a is not made; the row is INCONCLUSIVE.
 
+
+## 8d. Six-level ladder (mandate 8, RSI-X); no level is claimed from lower-level evidence
+
+| Level | Name | Required evidence in this study |
+|---|---|---|
+| L1 | solver improvement | outcome A (§3); never evidence for L2+ |
+| L2 | improver improvement | P1 and P2a |
+| L3 | second-order improvement | L2 and P3 |
+| L4 | recursive generational improvement | L2, and outcome B holds in at least 2 consecutive promoted generations |
+| L5 | compounding improvement | L4 and P4 (beats ONE_SHOT_POOLED, PREV_GEN_UNMODIFIED and G0_CUMULATIVE) |
+| L6 | transferable recursive improvement | L4, and the per-family yield advantage holds on RSX category B (new families) |
+
+Every verdict in §8c names the highest level whose requirements are all met; it never names a higher one.
+
+## 8e. Compute accounting (mandate 8)
+
+Every generation record reports, next to Y: operations spent on improvement, on self-modification and on judging, wall time, and peak memory. Arms are compared at equal operation budgets (§5). A generation whose Y rises only with a higher operation count than its comparator is not counted as better. The retention gate (§6.4) prevents a gain bought by losing an earlier capability.
+
 ## 9. Feasibility (TO BE FILLED FROM MEASUREMENT)
 
 Also to be filled from the pilot (R3, R4, R6):
