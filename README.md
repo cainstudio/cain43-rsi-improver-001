@@ -1,3 +1,13 @@
+# CAIN-42 | RSI-X RECURSIVE SELF-IMPROVEMENT RESEARCH
+
+**RSI-X IS THE HEART OF CAIN-42.** Building an increasingly capable engine for discovering, evaluating, selecting, and
+recursively improving improvements. `DISCOVER → EVALUATE → SELECT → IMPROVE THE IMPROVER → INHERIT → REPEAT`
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.** Current evidence, including negative results: **[docs/RSI-X →](docs/RSI-X/README.md)**
+· capability status as data: [RSIX_STATUS.json](docs/RSI-X/RSIX_STATUS.json)
+
+---
+
 # CAIN-43 RSI-IMPROVER-001
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION: NOT OBTAINED**
