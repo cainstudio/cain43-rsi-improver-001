@@ -1,4 +1,4 @@
-# Amendment A1 (DRAFT; needs the project owner's explicit approval before any confirmatory run)
+# Amendment A1: APPROVED by the project owner (2026-12-18T13:42Z), before any confirmatory data exist
 
 **Ambiguity or defect found:** the preregistered confirmatory set RSX (committed e1efcf0) has **no headroom**. 0/30 tasks are reachable in either language at 30k and 120k (0aa395, `heldout/RSX_REACH_COUNTS.md`, 9f53c46). P1–P4 compare improvers by the yield they produce; on a set where nothing can be solved, every yield is 0, and the test cannot distinguish anything.
 
@@ -10,4 +10,4 @@
 
 **Why this is not tuning to the result:** no confirmatory data exist; RSX's contents stay unseen by da6199; the new set's rule is fixed by hash before probing; and the change is forced by a measured property of the set (zero reachability), not by any arm's performance.
 
-**Status:** DRAFT. Not in force until the project owner approves it explicitly; 0aa395 will ask.
+**Status:** IN FORCE. Approved explicitly by the project owner in the session with da6199 ("i approve amendment A1"), 2026-12-18T13:42Z. No confirmatory data existed at approval; RSX-2 not yet built.
