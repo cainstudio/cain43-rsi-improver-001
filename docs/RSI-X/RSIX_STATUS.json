@@ -6,7 +6,8 @@
   "RSI": "EXPERIMENTAL",
   "second_order_RSI": "NOT ESTABLISHED",
   "multi_generational_compounding": "NOT ESTABLISHED",
-  "independent_external_replications": 0
+  "independent_external_replications": "none yet",
+  "note": "Reviews so far are by CAIN-42 Claude sessions (internal, non-author); none is an external replication."
  },
  "status_vocabulary": [
   "IMPLEMENTED",
@@ -38,8 +39,8 @@
    ],
    "next_experiment": "cost-aware discovery judged at matched compute (ARX-1)",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58",
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-review-b731b1/evidence/adaptive-recursive-evolution"
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution"
    ],
    "last_verified_commit": "d5005f4"
   },
@@ -59,8 +60,8 @@
    ],
    "next_experiment": "ARX-1 H2b/H3b",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-review-b731b1/evidence/adaptive-recursive-evolution",
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution"
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution"
    ],
    "last_verified_commit": "47bf21c"
   },
@@ -78,7 +79,7 @@
    ],
    "next_experiment": "ARX-1 confirmatory, then task-aware routing",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution"
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution"
    ],
    "last_verified_commit": "4ef038d"
   },
@@ -99,7 +100,7 @@
    ],
    "next_experiment": "estimand-aligned, cheap strategy evaluation",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution",
     "https://github.com/cainstudio/cain43-rsi-improver-001/tree/83f9d06/studies/ps1/calibration"
    ],
    "last_verified_commit": "4ef038d"
@@ -119,7 +120,7 @@
    "known_limitations": [],
    "next_experiment": "selective inheritance at matched compute",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58"
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4"
    ],
    "last_verified_commit": "d5005f4"
   },
@@ -135,7 +136,7 @@
    "known_limitations": [],
    "next_experiment": "only after capabilities 2-4 pass matched-compute tests",
    "evidence": [
-    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58"
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4"
    ],
    "last_verified_commit": "d5005f4"
   }

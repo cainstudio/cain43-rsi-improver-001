@@ -2,7 +2,7 @@
 
 | Generation | Content | Status |
 |---|---|---|
-| G0 | LIB-1 baseline (frozen, [`d5005f4`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58)) | Done; weaknesses measured |
+| G0 | LIB-1 baseline (frozen, [`d5005f4`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4)) | Done; weaknesses measured |
 | G1 | Adaptive capability management (cost gate, retirement, fallback) | ARX-1 ADAPT_FIXED arm; confirmatory run in progress |
 | G2 | Improved promotion intelligence (strategy selection) | ARX-1 META arm; dev pilots negative |
 | G3 | Improvement of the process that finds promotion strategies | Not started; needs a positive G2 first |

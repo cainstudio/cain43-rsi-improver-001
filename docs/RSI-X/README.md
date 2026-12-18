@@ -27,11 +27,11 @@ here unchanged because they decide what to build next.
 
 | Capability | Implementation | Experimental status | Evidence |
 |---|---|---|---|
-| 1 DISCOVER | IMPLEMENTED (LIB-1 compression library) | EXPERIMENTAL: beats random library (+0.23) and re-invention (+0.17); **not** plain search at equal compute | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58) |
-| 2 EVALUATE | IMPLEMENTED (LIB-1 gate); cost-aware gate IMPLEMENTED in ARX-1 | LIB-1 gate too permissive: 9/210 candidates rejected, 59% of promotions had zero measured gain | [review](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-review-b731b1/evidence/adaptive-recursive-evolution) |
-| 3 SELECT | UNDER DEVELOPMENT (ARX-1: retirement, fallback-first activation) | NOT ESTABLISHED; LIB-1 applied every shortcut to every task | [ARX-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution) |
-| 4 IMPROVE THE IMPROVER | EXPERIMENTAL (ARX-1 strategy-selecting meta-improver; PS1 meta-improver) | NOT ESTABLISHED at matched compute; dev pilots negative | [ARX-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution) · [PS1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/83f9d06/studies/ps1/calibration) |
-| 5 INHERIT | IMPLEMENTED (LIB-1 generational library) | Causal vs re-invention; advantage over compute **shrinks** across generations (−0.06) | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58) |
+| 1 DISCOVER | IMPLEMENTED (LIB-1 compression library) | EXPERIMENTAL: beats random library (+0.23) and re-invention (+0.17); **not** plain search at equal compute | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4) |
+| 2 EVALUATE | IMPLEMENTED (LIB-1 gate); cost-aware gate IMPLEMENTED in ARX-1 | LIB-1 gate too permissive: 9/210 candidates rejected, 59% of promotions had zero measured gain | [review](https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution) |
+| 3 SELECT | UNDER DEVELOPMENT (ARX-1: retirement, fallback-first activation) | NOT ESTABLISHED; LIB-1 applied every shortcut to every task | [ARX-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution) |
+| 4 IMPROVE THE IMPROVER | EXPERIMENTAL (ARX-1 strategy-selecting meta-improver; PS1 meta-improver) | NOT ESTABLISHED at matched compute; dev pilots negative | [ARX-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution) · [PS1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/83f9d06/studies/ps1/calibration) |
+| 5 INHERIT | IMPLEMENTED (LIB-1 generational library) | Causal vs re-invention; advantage over compute **shrinks** across generations (−0.06) | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4) |
 | 6 REPEAT / COMPOUND | NOT IMPLEMENTED as a validated mechanism | NOT ESTABLISHED | — |
 
 Full table with negative evidence, limits and next experiments: [RSIX_CAPABILITY_STATUS.md](RSIX_CAPABILITY_STATUS.md) ·

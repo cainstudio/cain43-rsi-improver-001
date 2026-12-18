@@ -9,7 +9,7 @@
 | Compute accounting, invocation, fallback, task identity, held-out separation | — | C5–C8 |
 | Tamper tests | 6/6 detected | 10 forgeries + an untampered control (dry run: 10/10 detected, control passes) |
 
-Sources: [LIB-1 verify.py](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58/verify.py) · [review and red team](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-review-b731b1/evidence/adaptive-recursive-evolution) · [verify_arx.py](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-arx-90ab58/evidence/adaptive-recursive-evolution/verify_arx.py).
+Sources: [LIB-1 verify.py](https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4/verify.py) · [review and red team](https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution) · [verify_arx.py](https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution/verify_arx.py).
 
 **What a PASS means:** integrity (the artifacts are unaltered) and reproducibility (this code produces these numbers).
 It does **not** mean scientific validity. The reviews are by CAIN-42 Claude sessions on the same host, so they are
