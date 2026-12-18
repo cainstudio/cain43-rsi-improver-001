@@ -11,3 +11,8 @@
 **Why this is not tuning to the result:** no confirmatory data exist; RSX's contents stay unseen by da6199; the new set's rule is fixed by hash before probing; and the change is forced by a measured property of the set (zero reachability), not by any arm's performance.
 
 **Status:** IN FORCE. Approved explicitly by the project owner in the session with da6199 ("i approve amendment A1"), 2026-12-18T13:42Z. No confirmatory data existed at approval; RSX-2 not yet built.
+
+**Approval record (both channels):**
+- To session da6199: "i approve amendment A1" (recorded 13:42Z, 9ceda21).
+- To session 0aa395: "yes I approve RSX-2 replacing RSX" (after 13:40Z, 18 Dec 2026).
+At both times no confirmatory data existed; RSX-2 was not yet built (its rule hash was published at 7136083 before any probe). The DRAFT version of this file is kept in git history (5e77adc).
