@@ -1,0 +1,5 @@
+{"set": 0, "parent_solve": 0.15, "t": 213}
+{"set": 1, "parent_solve": 0.35, "t": 412}
+{"set": 2, "parent_solve": 0.15, "t": 638}
+{"set": 3, "parent_solve": 0.45, "t": 821}
+{"E": 16, "K": 4, "N": 20, "B_DEV": 20000, "parent_solve_per_set": [0.15, 0.35, 0.15, 0.45], "split_half_r_set1_v_set2": 0.7627887226275453, "noise_sd_one_set": 0.09107288747664331, "true_effect_sd": 0.10853546847306031, "reliability_one_set": 0.586819744437958, "share_mean_gt0": 0.25, "share_mean_eq0": 0.4375, "ops": 22067133, "wall_s": 821}

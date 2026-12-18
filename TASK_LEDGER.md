@@ -17,7 +17,7 @@ Session da6199 unless stated. Times UTC, 18 Dec 2026. Commits are in `cainstudio
 | T11 | ITI-1 raw lock → protected re-check (0aa395) → both scorers → open → publish | WAITING on T10 | — | — | — | no | T10 |
 | T12 | Bottleneck audit and priority matrix | DONE | `bottlenecks/` | — | first commit | yes | — |
 | T13 | Acceptance diagnostic on pilot logs (dev only) | DONE: r = −0.02 | `diagnostics/acceptance_diag*` | — | first commit | yes | — |
-| T14 | B1 noise test (dev only, 16 edits × 4 sets × 20 instances) | RUNNING at first commit; result in a follow-up commit | `diagnostics/b1_noise_*` | — | — | — | — |
+| T14 | B1 noise test (dev only, 16 edits × 4 sets × 20 instances) | DONE: effects replicate (r = +0.76); B1 ranking WITHDRAWN | `diagnostics/b1_noise_*` | — | — | — | — |
 | T15 | Candidate mechanisms CM-1…CM-6 | DONE (designs only) | `mechanisms/RSI_CANDIDATE_MECHANISMS.json` | — | first commit | yes | — |
 | T16 | RSI-IMPROVER-001 preregistration (11 mandate arms) | DRAFTING | `rsi-improver-001/` | — | — | no | waits for ITI-1 results and 0aa395's sealed family commitment |
 | T17 | New sealed family set (groups B, C) | COMMITTED by 0aa395 (30 tasks, 6 families, 22 B + 8 C; hashes only) | `heldout_commitment_0aa395/` | — | e1efcf0 | hashes only | set stays sealed |
@@ -26,3 +26,5 @@ Session da6199 unless stated. Times UTC, 18 Dec 2026. Commits are in `cainstudio
 | T20 | Dedicated public repository | NOT CREATED | — | — | — | — | needs the user's yes; meanwhile this directory |
 | T21 | GitHub Actions workflow | BLOCKED | — | — | — | — | the push token lacks `workflow` scope; workflow file kept in `ci/` until a human adds it |
 | T22 | Publish engine modules `cain/meta_v3`, `cain/rsi42` | BLOCKED | — | — | — | — | licence decision by the copyright holder |
+| T23 | reach.py (blind reachability tool for 0aa395's failure cases and sealed set) | FROZEN 12:3x | `tools/reach.py`, `tools/REACH_FREEZE.md`, `tools/test_reach_specs.py` | self-test: plain solved, starved not reached, noisy exhausted | this commit | yes | — |
+| T24 | Licence Apache-2.0 for this repository | DONE (user approved; 0aa395 committed) | `LICENSE`, `NOTICE.md` | — | ab4fa20 | yes | — |
