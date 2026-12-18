@@ -24,7 +24,7 @@ On 18 December 2026 the project owner gave six overlapping directives: *Self-Imp
 | Preregistration (all four) | `preregistration/` | draft only; freezes after ITI-1 results and 0aa395's review |
 | Results, lineage, negative results, reproduction guide (all four) | — | nothing run yet; ITI-1 results first |
 | verify_rsi_evidence.py, tamper tests, GITHUB_PUBLICATION_REPORT (3) | — | 0aa395 (independent of the runner), after results |
-| GENERATIVE_RSI_BASELINE (6) | `audit/RSI_MASTER_EVIDENCE_AUDIT.md` + ITI-1 freeze (G0 = frozen S0/M0 with hashes) | partial: G0 for the new study freezes with its preregistration |
+| GENERATIVE_RSI_BASELINE (6) | `GENERATIVE_RSI_BASELINE.md` | done: G0 = ITI-1 improver at 92a2521, stage-by-stage audit, human-knowledge inventory |
 | GENERATIVE_RSI_ARCHITECTURE, _PREREGISTRATION (6) | same document as the RSI-IMPROVER-001 preregistration | draft not yet written; must include a feasibility table (arms × generations × lineages on 2 cores) before freezing |
 | GENERATIVE_RSI_GENERATION_REGISTER, _CAUSAL_ANALYSIS, _TRANSFER_RESULTS, _FAILURES, _LIMITATIONS, _FINAL_REPORT (6) | — | nothing run yet |
 | GENERATIVE_RSI_INDEPENDENT_REPLICATION (6) | — | the honest count is in the status line: independent scientific replication NOT OBTAINED |
