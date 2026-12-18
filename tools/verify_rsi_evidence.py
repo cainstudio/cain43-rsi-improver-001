@@ -46,7 +46,7 @@ Checks (each PASS / FAIL / NOT TESTED):
 A PASS means the package is internally consistent and, where pinned, matches earlier history. It does NOT mean any
 RSI hypothesis is true.
 """
-import hashlib, json, os, re, subprocess, sys, unicodedata
+import math, shlex, hashlib, json, os, re, subprocess, sys, unicodedata
 INVIS = re.compile("[\u00ad\u200b-\u200f\u2060-\u2064\ufeff]")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,7 +105,7 @@ def files():
         ds[:] = [d for d in ds if d != ".git"]
         for f in fs:
             p = os.path.relpath(os.path.join(r, f), ROOT)
-            if p != "SHA256SUMS.txt": out.append(p)
+            if p not in ("SHA256SUMS.txt", ".git"): out.append(p)  # v2.3: in a git worktree .git is a file
     return sorted(out)
 
 
@@ -289,6 +289,163 @@ def apply_diffs(snap, diffs):
 DEV_RUNS = set()
 RET_TOL = 0.03  # prereg §6 conditions 4 and 5
 
+# ---- v2.3 (b731b1, LA, 18 Dec 2026; DEVELOPMENT BRANCH la-dev-b731b1, not yet reviewed by 0aa395) ----
+# F0: confirmatory thresholds, exclusion rules and planned trials come from the frozen preregistration
+# (preregistration/FROZEN_PARAMS.json), never from the package's own result files.
+# A1: post-lock re-execution audit. A public drand round fixed in FROZEN_PARAMS selects locked raw cells;
+# an auditor-supplied re-executor must reproduce them exactly.
+FROZEN = "preregistration/FROZEN_PARAMS.json"
+FROZEN_INFO = {}  # loaded by f0_load(); {} when absent or invalid
+FROZEN_NEED = ("prereg_path", "prereg_sha256", "delta_B", "exclusion_rules", "planned", "audit")
+AUDIT_NEED = ("drand_chain_hash", "drand_genesis", "drand_period", "drand_round", "k_min", "k_frac", "compare")
+
+
+def _first_add(path):
+    rc, out = git("log", "--format=%H", "--diff-filter=A", "--", path)
+    hs = [x for x in out.split() if x] if rc == 0 else []
+    return hs[-1] if hs else ""
+
+
+def f0_load():
+    """Load FROZEN_PARAMS from the commit that froze it. Returns problems; fills FROZEN_INFO."""
+    FROZEN_INFO.clear()
+    fp = os.path.join(ROOT, FROZEN)
+    if not os.path.isfile(fp): return []
+    if not HAS_GIT: return ["FROZEN_PARAMS present but no git metadata: freezing order cannot be checked"]
+    pinned = PINS.get(FROZEN)
+    c = pinned or _first_add(FROZEN)
+    if not c: return ["FROZEN_PARAMS is not committed"]
+    rc, old = git("show", f"{c}:{FROZEN}", text=False)
+    if rc != 0: return [f"FROZEN_PARAMS not present at its freezing commit {c[:12]}"]
+    if open(fp, "rb").read() != old: return [f"FROZEN_PARAMS changed after freezing at {c[:12]}"]
+    try: d = json.loads(old.decode("utf-8"))
+    except Exception: return ["FROZEN_PARAMS does not parse"]
+    bad = [f"FROZEN_PARAMS lacks {k}" for k in FROZEN_NEED if k not in d]
+    bad += [f"FROZEN_PARAMS audit lacks {k}" for k in AUDIT_NEED if k not in (d.get("audit") or {})]
+    if bad: return bad
+    rc, pr = git("show", f"{c}:{d['prereg_path']}", text=False)
+    if rc != 0 or hashlib.sha256(pr).hexdigest() != d["prereg_sha256"]: bad.append("FROZEN_PARAMS prereg_sha256 does not match the preregistration at the freezing commit")
+    try:
+        if float(d["delta_B"]) <= 0: bad.append("FROZEN_PARAMS delta_B must be positive")
+    except Exception: bad.append("FROZEN_PARAMS delta_B is not a number")
+    if bad: return bad
+    FROZEN_INFO.update(d, _commit=c, _pinned=bool(pinned))
+    return []
+
+
+def _confirmatory_runs():
+    runs = set()
+    for p in files():
+        m = re.fullmatch(r"results/([^/]+)/(?:generation_register\.json|seed_manifest\.json|gates/G\d+\.json|raw/.+)", p)
+        if m and not m.group(1).startswith(("pilot", "dev")) and m.group(1) != "scorer_b": runs.add("results/" + m.group(1))
+    return sorted(runs - DEV_RUNS)
+
+
+def f0_frozen(load_bad):
+    """Runs after G1 (so DEVELOPMENT runs are known). Confirmatory data need a frozen preregistration committed strictly before them."""
+    bad = list(load_bad)
+    runs = _confirmatory_runs()
+    if not FROZEN_INFO:
+        if runs and not load_bad: bad.append(f"confirmatory run(s) {runs} exist but preregistration/FROZEN_PARAMS.json does not")
+        return bad, ("NOT FROZEN" if not os.path.isfile(os.path.join(ROOT, FROZEN)) else "")
+    c = FROZEN_INFO["_commit"]
+    for run in runs:
+        first = _first_add(run)
+        if not first: bad.append(f"{run}: not committed"); continue
+        if first == c or git("merge-base", "--is-ancestor", c, first)[0] != 0:
+            bad.append(f"{run}: first committed at {first[:12]}, not strictly after the freeze {c[:12]}")
+    how = "pinned in the verifier" if FROZEN_INFO["_pinned"] else "first-add commit, NOT pinned in a trusted verifier copy (weak)"
+    return bad, f"frozen at {c[:12]} ({how}); {len(runs)} confirmatory run(s)"
+
+
+def _drand_time(a, rnd):
+    return int(a["drand_genesis"]) + (int(rnd) - 1) * int(a["drand_period"])
+
+
+def _audit_cells(lock):
+    cells, bad = {}, []
+    for raw in sorted(lock):
+        if not raw.endswith(".jsonl") or "/raw/" not in raw: continue
+        fp = os.path.join(ROOT, raw)
+        if not os.path.isfile(fp) or sha(fp) != lock[raw]: bad.append(f"{raw}: missing or differs from RAW_LOCK"); continue
+        for n, line in enumerate(open(fp, encoding="utf-8"), 1):
+            if not line.strip(): continue
+            try: row = json.loads(line)
+            except Exception: bad.append(f"{raw}:{n} does not parse"); continue
+            cid = row.get("cell_id") if isinstance(row, dict) else None
+            if not isinstance(cid, str) or not cid or not isinstance(row.get("input"), dict): bad.append(f"{raw}:{n} lacks cell_id or input"); continue
+            if cid in cells: bad.append(f"{raw}:{n} duplicate cell_id {cid}"); continue
+            cells[cid] = row
+    return cells, bad
+
+
+def audit_sample(randomness_hex, lock_sha, cell_ids, k):
+    """Deterministic, portable selection: rank cells by sha256(seed || cell_id); take the k smallest."""
+    seed = hashlib.sha256(bytes.fromhex(randomness_hex) + lock_sha.encode()).digest()
+    return sorted(sorted(cell_ids), key=lambda c: hashlib.sha256(seed + c.encode("utf-8")).hexdigest())[:k]
+
+
+def _miss_prob(n, k, f):
+    """P(no forged cell is sampled) when f of n cells are forged and k are sampled."""
+    if f <= 0: return 1.0
+    p = 1.0
+    for i in range(k): p *= max(0.0, (n - f - i) / (n - i)) if n - i > 0 else 0.0
+    return p
+
+
+def a1_audit(beacon_path, reexec, timeout):
+    if not beacon_path and not reexec: return [], "NOT TESTED", {}
+    if not (beacon_path and reexec): return ["--audit-beacon and --audit-reexec must be given together"], "", {}
+    if not FROZEN_INFO: return ["audit needs a valid preregistration/FROZEN_PARAMS.json (see F0)"], "", {}
+    a = FROZEN_INFO["audit"]
+    lp = os.path.join(ROOT, "results", "RAW_LOCK.json")
+    if not os.path.isfile(lp): return ["audit needs results/RAW_LOCK.json"], "", {}
+    lock_sha = sha(lp)
+    try: lock = json.load(open(lp, encoding="utf-8")).get("files", {})
+    except Exception: return ["RAW_LOCK.json unreadable"], "", {}
+    try: b = json.load(open(beacon_path, encoding="utf-8"))
+    except Exception: return ["auditor beacon file unreadable"], "", {}
+    bad = []
+    if int(b.get("round", -1)) != int(a["drand_round"]): bad.append(f"beacon round {b.get('round')} != frozen round {a['drand_round']}")
+    if str(b.get("chain_hash", "")).lower() != str(a["drand_chain_hash"]).lower(): bad.append("beacon chain differs from the frozen drand chain")
+    rnd = str(b.get("randomness", ""))
+    if not re.fullmatch(r"[0-9a-f]{64}", rnd): bad.append("beacon randomness is not 32 bytes of hex")
+    sig = str(b.get("signature", ""))
+    if sig and re.fullmatch(r"[0-9a-f]+", sig) and hashlib.sha256(bytes.fromhex(sig)).hexdigest() != rnd: bad.append("beacon randomness != sha256(signature)")
+    pb = os.path.join(ROOT, "results", "AUDIT_BEACON.json")
+    if os.path.isfile(pb):
+        try:
+            q = json.load(open(pb, encoding="utf-8"))
+            if (int(q.get("round", -1)), str(q.get("randomness", ""))) != (int(b.get("round", -2)), rnd): bad.append("the package's results/AUDIT_BEACON.json differs from the auditor's beacon")
+        except Exception: bad.append("the package's results/AUDIT_BEACON.json is unreadable")
+    lc = _first_add("results/RAW_LOCK.json") if HAS_GIT else ""
+    if not lc: bad.append("RAW_LOCK.json is not committed")
+    else:
+        t_lock = int(git("show", "-s", "--format=%ct", lc)[1].strip() or 0)
+        if t_lock >= _drand_time(a, a["drand_round"]): bad.append("RAW_LOCK was committed at or after the beacon round was published (data could be chosen knowing the sample)")
+        if git("merge-base", "--is-ancestor", FROZEN_INFO["_commit"], lc)[0] != 0 or lc == FROZEN_INFO["_commit"]: bad.append("RAW_LOCK is not committed strictly after the freeze")
+    if bad: return bad, "", {}
+    cells, cb = _audit_cells(lock)
+    bad += cb
+    n = len(cells)
+    if n == 0: return bad + ["no auditable cells (raw/*.jsonl rows with cell_id and input) under RAW_LOCK"], "", {}
+    k = min(n, max(int(a["k_min"]), math.ceil(float(a["k_frac"]) * n)))
+    pick = audit_sample(rnd, lock_sha, list(cells), k)
+    cmd = shlex.split(reexec)
+    for cid in pick:
+        row = cells[cid]
+        try:
+            pr = subprocess.run(cmd, input=canon(row["input"]), capture_output=True, text=True, timeout=timeout)
+            got = json.loads([l for l in pr.stdout.splitlines() if l.strip()][-1])
+        except Exception as e:
+            bad.append(f"cell {cid}: re-execution failed ({type(e).__name__})"); continue
+        for f in a["compare"]:
+            if f not in row: bad.append(f"cell {cid}: locked row lacks {f}")
+            elif canon(got.get(f)) != canon(row[f]): bad.append(f"cell {cid}: re-executed {f} differs from the locked row")
+    f1 = max(1, math.ceil(0.01 * n))
+    info = {"n_cells": n, "k": k, "sampled": pick, "p_detect_1_forged": round(1 - _miss_prob(n, k, 1), 4), f"p_detect_{f1}_forged": round(1 - _miss_prob(n, k, f1), 4)}
+    return bad, f"{k} of {n} cells re-executed; P(detect 1 forged cell)={info['p_detect_1_forged']}, P(detect {f1})={info[f'p_detect_{f1}_forged']}", info
+
 
 def gate_recompute(g, dec):
     """Recompute a confirmatory gate decision from its numbers (prereg §6). Returns a reason string, or '' if consistent."""
@@ -314,6 +471,8 @@ def gate_recompute(g, dec):
     except Exception as e:
         return f"unreadable gate numbers ({type(e).__name__})"
     if float(g["delta_B"]) <= 0: return "delta_B must be positive"
+    if not FROZEN_INFO: return "no frozen preregistration parameters (preregistration/FROZEN_PARAMS.json); delta_B cannot be trusted from the gate file"
+    if abs(float(g["delta_B"]) - float(FROZEN_INFO["delta_B"])) > 1e-12: return f"delta_B {g['delta_B']} != frozen delta_B {FROZEN_INFO['delta_B']}"
     want = "ACCEPTED" if (c1 and c2 and c3 and c4 and c5) else ("REJECTED" if dec != "NO_CHANGE" else "NO_CHANGE")
     if dec == "ACCEPTED" and want != "ACCEPTED": return f"conditions {[c1, c2, c3, c4, c5]} do not all hold"
     if dec != "ACCEPTED" and want == "ACCEPTED": return "all five conditions hold but the candidate was not promoted"
@@ -451,6 +610,13 @@ def c2_complete():
     for f in fs:
         base = os.path.dirname(f)
         planned = {tuple(map(str, x)) for x in json.load(open(f, encoding="utf-8")).get("planned", [])}
+        run = os.path.relpath(base, ROOT).replace(os.sep, "/")
+        confirm = run in _confirmatory_runs()
+        if confirm:
+            fpl = (FROZEN_INFO.get("planned") or {}).get(run)
+            if fpl is None: bad.append(f"{run}: planned trials not fixed in the frozen preregistration")
+            elif {tuple(map(str, x)) for x in fpl} != planned: bad.append(f"{run}: seed_manifest planned trials differ from the frozen preregistration")
+            else: planned = {tuple(map(str, x)) for x in fpl}
         seen = set()
         for r, ds, fl in os.walk(os.path.join(base, "raw")):
             for x in fl:
@@ -461,6 +627,7 @@ def c2_complete():
         if os.path.isfile(ef):
             for e in json.load(open(ef, encoding="utf-8")):
                 if not e.get("reason") or not e.get("rule"): bad.append(f"{os.path.relpath(ef, ROOT)}: exclusion without reason/rule")
+                elif confirm and e.get("rule") not in (FROZEN_INFO.get("exclusion_rules") or []): bad.append(f"{os.path.relpath(ef, ROOT)}: exclusion rule {e.get('rule')!r} is not in the frozen preregistration")
                 exc.add((str(e.get("arm")), str(e.get("seed"))))
         for m in sorted(planned - seen - exc): bad.append(f"{os.path.relpath(base, ROOT)}: planned trial {m} has no raw rows and no recorded exclusion")
     return bad, f"{len(fs)} seed manifest(s)"
@@ -491,6 +658,9 @@ def main():
     if "--root" in a:
         ROOT = os.path.abspath(a[a.index("--root") + 1]); HAS_GIT = os.path.exists(os.path.join(ROOT, ".git"))
     expect = a[a.index("--expect-commit") + 1] if "--expect-commit" in a else ""
+    beacon = a[a.index("--audit-beacon") + 1] if "--audit-beacon" in a else ""
+    reexec = a[a.index("--audit-reexec") + 1] if "--audit-reexec" in a else ""
+    atimeout = float(a[a.index("--audit-timeout") + 1]) if "--audit-timeout" in a else 3600.0
     jout = a[a.index("--json") + 1] if "--json" in a else ""
     rows = []
     def run(name, fn):
@@ -504,8 +674,11 @@ def main():
     if r: rows.append(("P0 pins", r[0], r[1]))
     r = run("I3 sealed sets", lambda: i3_sealed(head))
     if r: rows.append(("I3 sealed sets", r[0], r[1]))
+    fload = run("F0 frozen prereg", f0_load) or []
     r = run("G1 lineage", g1_lineage)
     if r: rows.append(("G1 lineage", r[0], r[1]))
+    r = run("F0 frozen prereg", lambda: f0_frozen(fload))
+    if r: rows.append(("F0 frozen prereg", r[0], r[1]))
     r = run("S  verdict", lambda: s_verdict(listed)); sci, ok = {e: "NOT TESTED" for e in ENDPOINTS}, {}
     if r: b, sci, ok = r; rows.append(("S  verdict", b, ""))
     r = run("I4 wording", lambda: i4_wording(ok))
@@ -514,13 +687,15 @@ def main():
     for nm, fn in (("C1 compute parity", c1_compute), ("C2 completeness", c2_complete), ("C3 leakage", c3_leakage)):
         r = run(nm, fn)
         if r: rows.append((nm, r[0], r[1]))
+    r = run("A1 audit", lambda: a1_audit(beacon, reexec, atimeout)); audit_info = {}
+    if r: rows.append(("A1 audit", r[0], r[1])); audit_info = r[2]
     if ok:
         for i, (nm, b, note) in enumerate(rows):
-            if nm.startswith("C") and note == "NOT TESTED":
+            if (nm.startswith("C") or nm.startswith("A1") or nm.startswith("F0")) and note in ("NOT TESTED", "NOT FROZEN"):
                 rows[i] = (nm, [f"{nm} is mandatory when any endpoint is SUPPORTED, and its input files are missing"], note)
-    rep, all_ok = {"checks": {}, "science": sci, "verified_supported": ok}, True
+    rep, all_ok = {"checks": {}, "science": sci, "verified_supported": ok, "audit": audit_info}, True
     for name, b, note in rows:
-        st = "FAIL" if b else ("NOT TESTED" if note == "NOT TESTED" else "PASS")
+        st = "FAIL" if b else ("NOT TESTED" if note in ("NOT TESTED", "NOT FROZEN") else "PASS")
         all_ok &= not b
         rep["checks"][name] = {"status": st, "problems": b, "note": note}
         print(f"{st:10} {name}  {note}")
