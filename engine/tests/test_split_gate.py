@@ -95,4 +95,14 @@ check("full evaluator: carries integrity_ok, y_candidate, y_parent, delta_B, y_r
       {"integrity_ok", "y_candidate", "y_parent", "delta_B", "y_random_sm", "y_extra_search", "retention", "catC"} <= set(ev))
 check("full evaluator: decision recomputes from its own numbers", SG.decide_full(ev, DELTA)["accept"] == out["accept"] and out["rule"] == "prereg §6 full")
 check("full evaluator: retention covers exactly the earlier batches", sorted(ev["retention"]) == ["5", "6"])
+# Amendment A4: condition 5 untestable is explicit, never silent
+un = {**base, "catC": [], "catC_status": SG.CATC_UNTESTABLE}
+check("A4: catC untestable, recorded -> condition 5 does not block", SG.decide_full(un, 0.05)["accept"])
+try: SG.decide_full({**base, "catC": []}, 0.05); silent = True
+except ValueError: silent = False
+check("A4: empty catC WITHOUT the untestable record is an error, not a pass", not silent)
+g = 8
+SG.write_request(root, g, P, C_good, roles)
+out = SG.evaluate_request(root, g, solve, DELTA, S0, earlier_batches=(5,), catC_untestable=True)
+check("A4: evaluator with catC_untestable writes the record and no catC values", out["evidence"]["catC"] == [] and out["evidence"]["catC_status"] == SG.CATC_UNTESTABLE)
 print("ALL PASS" if not fails else f"{fails} FAIL"); sys.exit(1 if fails else 0)

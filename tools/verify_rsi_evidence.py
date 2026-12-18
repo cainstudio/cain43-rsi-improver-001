@@ -307,7 +307,10 @@ def gate_recompute(g, dec):
         c2 = yc - m(g["y_parent"]) >= float(g["delta_B"]) - 1e-12
         c3 = yc > m(g["y_random_sm"]) and yc > m(g["y_extra_search"])  # "beats" = strictly higher mean Y on batch k
         c4 = all(m(v[0]) >= m(v[1]) - RET_TOL - 1e-12 for v in g["retention"].values())
-        c5 = m(g["catC"][0]) >= m(g["catC"][1]) - RET_TOL - 1e-12
+        if g.get("catC_status") == "UNTESTABLE (Amendment A4: batch has no category-C tasks)" and not g["catC"]:
+            c5 = True  # Amendment A4: recorded explicitly, never silently
+        else:
+            c5 = m(g["catC"][0]) >= m(g["catC"][1]) - RET_TOL - 1e-12
     except Exception as e:
         return f"unreadable gate numbers ({type(e).__name__})"
     if float(g["delta_B"]) <= 0: return "delta_B must be positive"

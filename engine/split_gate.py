@@ -74,8 +74,23 @@ def decide_full(f, delta_B, tol=TOL):
          "3_beats_random_sm": yc > mean(f["y_random_sm"]),
          "3_beats_extra_search": yc > mean(f["y_extra_search"]),
          "4_retention": all(mean(a) - mean(b) >= -tol for a, b in f["retention"].values()),
-         "5_category_C": (mean(f["catC"][0]) - mean(f["catC"][1]) >= -tol) if f.get("catC") else True}
+         "5_category_C": _cond5(f, tol)}
     return {"accept": all(c.values()), "conditions": c, "B_k": yc - yp}
+
+
+CATC_UNTESTABLE = "UNTESTABLE (Amendment A4: batch has no category-C tasks)"
+
+
+def _cond5(f, tol):
+    """Gate condition 5. Amendment A4 (owner-approved 18 Dec 2026): on a batch with no category-C tasks the condition
+    is recorded as UNTESTABLE, explicitly, and does not block promotion. An empty or missing catC without that
+    record is an error, never a silent pass."""
+    if f.get("catC_status") == CATC_UNTESTABLE:
+        if f.get("catC"): raise ValueError("catC values present but condition 5 marked untestable")
+        return True
+    if not f.get("catC") or not f["catC"][0] or not f["catC"][1]:
+        raise ValueError("gate condition 5: no category-C values and no Amendment A4 untestable record")
+    return mean(f["catC"][0]) - mean(f["catC"][1]) >= -tol
 
 
 def write_request(req_dir, g, parent, cand, products, extra=None):
@@ -141,7 +156,7 @@ def make_split_gate(req_dir, reps, stream_of, produce_fn, poll_s=30, timeout_s=N
     return gate
 
 
-def evaluate_request(req_dir, g, solve_fn, delta_B, S0, earlier_batches=(), tol=TOL):
+def evaluate_request(req_dir, g, solve_fn, delta_B, S0, earlier_batches=(), tol=TOL, catC_untestable=False):
     """Origin-server side (gate operator). solve_fn(strategy, batch_id, rep, category=None) -> solve rate on a
     sealed batch (instances fixed by batch and rep; category "C" = the batch's adversarial subset, None = all).
     Request roles: parent, candidate (required); random_sm, extra_search (required for a confirmatory gate).
@@ -168,7 +183,10 @@ def evaluate_request(req_dir, g, solve_fn, delta_B, S0, earlier_batches=(), tol=
     if full:
         f["y_random_sm"], f["y_extra_search"] = Y("random_sm", g), Y("extra_search", g)
         f["retention"] = {str(b): [Y("candidate", b), Y("parent", b)] for b in earlier_batches}
-        f["catC"] = [Y("candidate", g, "C"), Y("parent", g, "C")]
+        if catC_untestable:
+            f["catC"], f["catC_status"] = [], CATC_UNTESTABLE
+        else:
+            f["catC"] = [Y("candidate", g, "C"), Y("parent", g, "C")]
         d = decide_full(f, delta_B, tol)
     else:
         d = decide(f["y_candidate"], f["y_parent"], delta_B)
