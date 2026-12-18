@@ -9,6 +9,8 @@ in verifier-v2 layout) at full development scale, and measures what the earlier,
     TRUTH_REPS further, independent instance streams the gate never sees
     -> false promotion = accepted while truth <= 0; missed = rejected while truth >= delta
   * cost per generation (ops, CPU-s, wall, RSS)
+The gate is the full prereg §6 rule (split_gate.decide_full) on development stand-ins; the single-condition
+(B_k only) decision is logged beside it, so the error rates of both are measured.
 Arms (both through the SAME gate):
   E       the improver's own self-modification (improve_meta2, common instances)
   RANDOM  random self-modification: same candidate generator, no judgement (random control)
@@ -48,12 +50,12 @@ json.dump({"lineage": L, "arm": ARM, "cfg": cfg, "code_sha256": code, "python": 
 ops_eval = [0]
 
 
-def Y(I, stream):
-    """Yield of improver I from the fixed S0 with budget B_IMP, minus S0, on N_YEVAL dev instances.
+def Y(I, stream, b_imp=None, eval_tasks=None):
+    """Yield of improver I from the fixed S0 with budget B_IMP (or b_imp), minus S0, on N_YEVAL dev instances.
     stream fixes both the improvement randomness and the evaluation instances (common to every I)."""
     c = R.Ctx(D, SW, tasks, stream, io.StringIO())
-    prod, _, ops = I2.improve2(c, copy.deepcopy(ST.G0), copy.deepcopy(I), {}, random.Random(f"y|{stream}"), cfg["B_IMP"], "Y", R, MT)
-    c2 = R.Ctx(D, SW, tasks, stream + 7_000_000, io.StringIO())
+    prod, _, ops = I2.improve2(c, copy.deepcopy(ST.G0), copy.deepcopy(I), {}, random.Random(f"y|{stream}"), b_imp or cfg["B_IMP"], "Y", R, MT)
+    c2 = R.Ctx(D, SW, eval_tasks or tasks, stream + 7_000_000, io.StringIO())
     ev = c2.instances("yeval", cfg["N_YEVAL"])
     a = I2.run_seq2(c2, prod, ev, cfg["B_DEV"])["solve"]
     b = I2.run_seq2(c2, copy.deepcopy(ST.G0), ev, cfg["B_DEV"])["solve"]
@@ -64,23 +66,51 @@ def Y(I, stream):
 gate_stream = lambda g, r: 10_000_000 + L % 100_000 * 1000 + g * 10 + r            # gate data, generation g
 truth_stream = lambda g, r: 50_000_000 + L % 100_000 * 1000 + g * 10 + r           # disjoint: never seen by the gate
 memo = {}
-gate = CP.make_yield_gate(lambda I, g, r: Y(I, gate_stream(g, r)), cfg["DELTA"], cfg["GATE_REPS"], memo)
+import split_gate as SG
+
+
+CAT_C_STANDIN = sorted(t for t in tasks if t.startswith("inf_"))   # fixed before any data: INF-1's former held-out set
+
+
+def Ym(I, g, r, b_imp=None, cat=None):
+    k = (json.dumps(I, sort_keys=True, default=str), g, r, b_imp, cat)
+    if k not in memo:
+        memo[k] = Y(I, gate_stream(g, r), b_imp, CAT_C_STANDIN if cat == "C" else None)
+    return memo[k]
+
+
 truth_f = open(os.path.join(outdir, "truth.jsonl"), "w")
+B_EXTRA = cfg["B_IMP"] + cfg["META_ROUND_CAP"] * cfg["META_CANDS"]   # EXTRA_SEARCH: parent + the self-mod budget as search
 
 
 def gate_with_truth(C, P, g, S_g):
+    """The full prereg §6 gate on DEVELOPMENT data (split_gate.decide_full), plus truth for its error rates.
+    Development stand-ins: RANDOM_SM = one random self-modification of the parent; EXTRA_SEARCH = the parent with
+    B_IMP + the self-modification budget as extra search; retention = earlier generations' gate streams;
+    integrity = candidate re-produced on rep 0 gives the same yield; category C = yield on the inf_* tasks
+    (INF-1's former held-out set), a stand-in fixed before any data."""
     o = ops_eval[0]
-    v = gate(C, P, g, S_g)
+    reps = range(cfg["GATE_REPS"])
+    rnd = random_meta(None, None, P, None, random.Random(f"rsm|{L}|{g}"), "rsm", R, MT)
+    f = {"integrity_ok": Y(C, gate_stream(g, 0)) == Ym(C, g, 0),
+         "y_candidate": [Ym(C, g, r) for r in reps], "y_parent": [Ym(P, g, r) for r in reps], "delta_B": cfg["DELTA"],
+         "y_random_sm": [Ym(rnd, g, r) for r in reps], "y_extra_search": [Ym(P, g, r, B_EXTRA) for r in reps],
+         "retention": {str(h): [[Ym(C, h, r) for r in reps], [Ym(P, h, r) for r in reps]] for h in range(1, g)},
+         "catC": [[Ym(C, g, r, cat="C") for r in reps], [Ym(P, g, r, cat="C") for r in reps]]}
+    d = SG.decide_full(f, cfg["DELTA"])
+    b_only = SG.decide(f["y_candidate"], f["y_parent"], cfg["DELTA"])["accept"]
     ctx.ops += ops_eval[0] - o            # the gate's cost is charged to the lineage (register ops_gate)
     o = ops_eval[0]                       # truth below is measurement overhead, recorded separately
     tc = [Y(C, truth_stream(g, r)) for r in range(cfg["TRUTH_REPS"])]
     tp = [Y(P, truth_stream(g, r)) for r in range(cfg["TRUTH_REPS"])]
     td = sum(a - b for a, b in zip(tc, tp)) / len(tc)
-    truth_f.write(json.dumps({"gen": g, "accept": v["accept"], "gate_mean_diff": v["evidence"]["mean_diff"],
-                              "truth_mean_diff": td, "truth_C": tc, "truth_P": tp,
-                              "false_promotion": v["accept"] and td <= 0, "missed": (not v["accept"]) and td >= cfg["DELTA"],
+    truth_f.write(json.dumps({"gen": g, "accept": d["accept"], "conditions": d["conditions"], "accept_B_only": b_only,
+                              "gate_B_k": d["B_k"], "truth_mean_diff": td, "truth_C": tc, "truth_P": tp,
+                              "false_promotion": d["accept"] and td <= 0, "missed": (not d["accept"]) and td >= cfg["DELTA"],
+                              "false_promotion_B_only": b_only and td <= 0, "missed_B_only": (not b_only) and td >= cfg["DELTA"],
                               "ops_truth": ops_eval[0] - o}) + "\n"); truth_f.flush()
-    return v
+    return {"accept": d["accept"], "evidence": {**f, "conditions": d["conditions"], "B_k": d["B_k"],
+                                                "rule": "prereg §6 full on DEVELOPMENT stand-ins"}}
 
 
 def random_meta(ctx, S, I, hist, rng, tag, R_, MT_, crn=False):
