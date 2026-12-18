@@ -1,0 +1,6 @@
+S-edit proposals: 252; prop_gain>0: 41 (16.3%); tested on acceptance split: 41
+  of tested: acc solve gain >0: 14; >=0.02 (margin): 14; accepted: 14
+  acc_gain values of tested: [(0.0, 25), (0.125, 6), (0.25, 6), (-0.125, 2), (0.375, 1), (0.5, 1)]
+  corr(prop_gain score, acc solve gain) = -0.02  (n=41)
+  prop_gain distribution of all proposals: zero 146, negative 65, positive 41
+  edit type: proposals / prop_gain>0: {'toggle_init': '46/7', 'set_learn_rule': '38/1', 'toggle_emit': '31/26', 'swap_phases': '28/0', 'remove_phase': '22/1', 'toggle_phase_credit': '19/0', 'set_decay': '15/0', 'toggle_prune': '13/6', 'add_phase': '12/0', 'set_share': '11/0', 'set_order': '10/0', 'set_fail_penalty': '7/0'}

@@ -1,0 +1,31 @@
+{
+  "status": "AGI: NOT ESTABLISHED; RSI: EXPERIMENTAL; INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED",
+  "system": "ITI-1 improver (Genesis ∞ 92a2521, iti1/code), the most complete improver in the CAIN history",
+  "components": [
+    {"id": "C-gen", "what": "proposal generator: 1..k_max random atomic edits to S from 12 human-written edit types", "file": "meta.py propose/random_edit",
+     "evidence": "pilot: 58% of proposals inert, 26% worse, 16% look better; 7 of 12 types never looked better", "limits": "random, undirected (B2, B4)",
+     "assumes": "useful edits are single atomic changes", "removal_effect": "nothing can change; = A_FROZEN",
+     "alternatives": ["CM-2 failure-driven", "CM-3 surrogate ranking", "CM-4 discovered operators"], "self_improvable": "type weights via history proposer (M); types themselves no"},
+    {"id": "C-propeval", "what": "proposal-split screen: score child on N_INST fresh instances", "file": "run_iti1.py improve",
+     "evidence": "pilot: screen gain does not predict acceptance gain (r = -0.02, n = 41)", "limits": "B1 noise", "assumes": "N_INST large enough",
+     "removal_effect": "untested", "alternatives": ["CM-1 paired sequential"], "self_improvable": "no (N_INST fixed in CFG)"},
+    {"id": "C-accept", "what": "acceptance test: solve gain >= margin on a second split", "file": "run_iti1.py improve",
+     "evidence": "pilot: 14 of 41 screened edits accepted; acceptance outcomes in 1/8 steps", "limits": "B1", "assumes": "one split decides",
+     "removal_effect": "accept-all = C_RANDOM_MOD-like", "alternatives": ["CM-1", "CM-6 leave-family-out"], "self_improvable": "margin and greedy_chain in M"},
+    {"id": "C-hist", "what": "history-weighted proposer", "file": "meta.py pick_type",
+     "evidence": "ITI-1 ABL_NO_HISTORY_G4 (pending)", "limits": "learns from noisy gains", "assumes": "past gain by type predicts future gain",
+     "removal_effect": "pending ITI-1", "alternatives": ["CM-3"], "self_improvable": "temperature in M"},
+    {"id": "C-meta", "what": "improve_meta: 2 random M edits judged by one improve(S, M') run", "file": "run_iti1.py improve_meta",
+     "evidence": "pilot: M almost never changed", "limits": "B6: one noisy sample of improver skill", "assumes": "one run measures an improver",
+     "removal_effect": "= D_SELF_S", "alternatives": ["CM-1 at meta level", "CM-5"], "self_improvable": "this is the self-modification step"},
+    {"id": "C-invent", "what": "operator invention: compose positive edit lists into macros", "file": "meta.py macro_candidates",
+     "evidence": "invent_ops = 0 in M0, so off unless M edits it on; pilot: not engaged", "limits": "B5 composition only", "assumes": "positive edits recur",
+     "removal_effect": "pending", "alternatives": ["CM-4"], "self_improvable": "invent_ops, macro_rate in M"},
+    {"id": "C-prior", "what": "learned search-order prior (online learning during solving)", "file": "strategy.py learn",
+     "evidence": "INF-1: shuffled prior did as well (FAILED)", "limits": "order only", "assumes": "order matters", "removal_effect": "INF-1: none",
+     "alternatives": [], "self_improvable": "learn rule in S"},
+    {"id": "C-inherit", "what": "inheritance of S, M, macros across generations", "file": "run_iti1.py full",
+     "evidence": "KSR-155 commutative inheritance = one-shot; ITI-1 H4 v ONE_SHOT_POOLED pending", "limits": "B3 (addressed by design)", "assumes": "improvements stack",
+     "removal_effect": "pending", "alternatives": [], "self_improvable": "no"}
+  ]
+}

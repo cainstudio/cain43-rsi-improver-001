@@ -8,13 +8,21 @@ This is the dedicated public record of the experiment RSI-IMPROVER-001 by FIRME 
 
 | Item | Status |
 |---|---|
-| Evidence ledger, bottleneck audit, candidate mechanisms | Being moved here from `rsi-program/` in [CAIN-42-PROJECT-GENESIS-INFINITY](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) |
+| Evidence ledger, bottleneck audit, candidate mechanisms | Here: `audit/`, `bottlenecks/`, `mechanisms/`, `diagnostics/` (copied from `rsi-program/` in [CAIN-42-PROJECT-GENESIS-INFINITY](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) `6367829`, which stays as published) |
 | Preregistration and control matrix (11 arms) | In draft; **not frozen** |
 | Sealed held-out family set | Built and committed by hash only (commit `e1efcf0` in Genesis ∞, `rsi-program/heldout_commitment_0aa395/COMMITMENT.md`). The tasks are published unchanged after the raw results are locked |
 | Experiment | **Not run.** No results exist yet |
 | Related study ITI-1 (first-order improver test, Genesis ∞ `iti1/`) | Running; results not yet published |
 
 Every result will be published here, whatever the outcome, together with its raw data, its verifier and its tamper tests. Until then this repository makes **no** claim of improver improvement, autonomous invention, second-order RSI or compounding.
+
+## Start here
+
+- [`MANDATES_AND_DELIVERABLES.md`](MANDATES_AND_DELIVERABLES.md): which file answers which requirement, and what is not done yet.
+- [`TASK_LEDGER.md`](TASK_LEDGER.md): every task with status, commit and blocker.
+- [`audit/RSI_MASTER_EVIDENCE_AUDIT.md`](audit/RSI_MASTER_EVIDENCE_AUDIT.md): what all earlier studies did and did not show.
+- [`bottlenecks/RSI_CRITICAL_BOTTLENECKS.md`](bottlenecks/RSI_CRITICAL_BOTTLENECKS.md): why the improver accepts so few edits (measured on development data).
+- Integrity: `sha256sum -c SHA256SUMS.txt`. A pass means the files are the published ones, not that any hypothesis holds.
 
 ## Roles
 

@@ -1,0 +1,14 @@
+# Copy to .github/workflows/ to enable (the publishing token cannot write workflow files).
+# A green run means only that the published files match SHA256SUMS.txt and the ledger regenerates identically.
+# It does NOT mean any RSI hypothesis is supported.
+name: rsi-improver-001 integrity checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: manifest
+        run: sha256sum -c SHA256SUMS.txt
+      - name: ledger regenerates identically
+        run: python3 -I audit/build_ledger.py /tmp/ledger.json && cmp /tmp/ledger.json audit/RSI_MASTER_EVIDENCE_LEDGER.json
