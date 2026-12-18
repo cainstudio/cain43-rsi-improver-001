@@ -5,6 +5,7 @@ v2 closes the holes found by c35cd0's forgery test of v1 (23 of 24 forged packag
 reviews/VERIFIER_V2_CHANGES_0aa395.md). Standard library only; no network.
 
     python3 -I tools/verify_rsi_evidence.py --expect-commit <sha taken from OUTSIDE this repository> [--json out.json]
+    python3 -I /path/to/trusted/verify_rsi_evidence.py --root <clone> --expect-commit <sha>   (stronger: a verifier copy you trust)
 
 THREAT MODEL, stated plainly. Someone who controls this repository can rewrite any file and hand you a matching
 commit id. The checks below that resist such a forger are the ones tied to history the forger cannot rewrite
@@ -480,7 +481,10 @@ def c3_leakage():
 
 
 def main():
+    global ROOT, HAS_GIT
     a = sys.argv[1:]
+    if "--root" in a:
+        ROOT = os.path.abspath(a[a.index("--root") + 1]); HAS_GIT = os.path.exists(os.path.join(ROOT, ".git"))
     expect = a[a.index("--expect-commit") + 1] if "--expect-commit" in a else ""
     jout = a[a.index("--json") + 1] if "--json" in a else ""
     rows = []

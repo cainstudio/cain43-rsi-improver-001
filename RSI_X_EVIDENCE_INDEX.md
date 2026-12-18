@@ -29,7 +29,7 @@ Kinds of evidence, kept apart: **engineering** (code and tests, which exist now)
 
 | Test file | Result | Who can run it |
 |---|---|---|
-| `engine/tests/test_campaign.py` | 40/40 | needs the private engine (`ENGINE_DIR ITI1_CODE_DIR LOG_DIR`) |
+| `engine/tests/test_campaign.py` | 40/40 | needs the private engine (`ENGINE_DIR ITI1_CODE_DIR [LOG_DIR]`) |
 | `engine/tests/test_export.py` | 10/10 | anyone |
 | `engine/tests/test_improver_metrics.py` | 17/17 | anyone |
 | `engine/tests/test_split_gate.py` | 22/22 | anyone |
@@ -71,7 +71,7 @@ Each rule was published before any probe ran. Only the sealed-set holder (sessio
 
 ## Evidence verifier and forgery tests
 
-`python3 -I tools/verify_rsi_evidence.py --expect-commit <sha you got from outside this repository>`. Docs: [RSI_EVIDENCE_VERIFICATION.md](RSI_EVIDENCE_VERIFICATION.md). Changes: [reviews/VERIFIER_V2_CHANGES_0aa395.md](reviews/VERIFIER_V2_CHANGES_0aa395.md).
+`python3 -I tools/verify_rsi_evidence.py --expect-commit <sha you got from outside this repository>`. Stronger: run a verifier copy you trust against the clone. For example, `git show <trusted commit>:tools/verify_rsi_evidence.py > /tmp/v.py && python3 -I /tmp/v.py --root <clone> --expect-commit <sha>`. P0 then reports any difference between your copy and the package's. Docs: [RSI_EVIDENCE_VERIFICATION.md](RSI_EVIDENCE_VERIFICATION.md). Changes: [reviews/VERIFIER_V2_CHANGES_0aa395.md](reviews/VERIFIER_V2_CHANGES_0aa395.md).
 
 What it checks:
 - every file against the manifest;
