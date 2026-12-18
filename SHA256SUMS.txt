@@ -41,6 +41,7 @@ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./engine/demo/
 6620eaeec74ed76be2e7c27770436823ce55117ccdc85fb4e7988c95b3125ffd  ./engine/demo_generations.py
 72d37da1c0ea1e15bfc3d2f668d3ed681db945cc7f9c439328c2d7ae6cf064b8  ./engine/floor_analog.py
 c2f02b3476162a6de7dd2c3fd5c14bdcf7a74b1c73c32d50cf9b7b6fae1e6b43  ./engine/improver2.py
+1398cd35044a4d76421a36193b1c6de565f57a415086e95e119a262cb70cbf7a  ./engine/improver3.py
 67a5eeb465617b520fc07ab757de2a68caeb3ef0d45b5e8c8aeef68cee5c830d  ./engine/improver_metrics.py
 ad2747f5e98d7b7b8c59e5e1b70d453c89bac5cd5395e09601dcfb3c43a7a9f1  ./engine/pilot_full.py
 986837f49f36fd85073cc661ec1f05e31db9562b3455127790c1aa9fe2abcaf2  ./engine/pilot_recursive.py
@@ -124,6 +125,9 @@ eb743b939129afd4116c7eb166051c35cc3af6433f04b8a3740af261fde942bb  ./rsi-x/budget
 bb6216368d79cdc0c17046ffe9d6ba8854db369df03b0139c3daa319777f23c0  ./rsi-x/budget/budget.py
 0092cfb6064d54a484fa735add95240a1b46bc4dc567cb66c6393f0d5c09fb85  ./rsi-x/gate_null_sim.py
 008b4383bf459e39c9d117ba1bbda74c3190ecb00d74705db854d83a9c3f9ea9  ./rsi-x/gate_null_sim_LA_b731b1.json
+e6686649c26b32b4457af003aeec17573d35bc478fb3059acec6205336dc96e4  ./studies/ps1/README.md
+bdd67fcfc45ccaf38d4ce275a821d0aae0c1b313b5492ebb8753f6d9a4ea778b  ./studies/ps1/ps1.py
+7a54f8ecb0f9ebbd2363f988517fc338f95520e6e0449bcf3114f7e37d4866fa  ./studies/ps1/test_ps1_improver3.py
 d168024e131b1a70beaa5daa065d0297580d8c5a1b6c1afa111a65975791a287  ./tools/DEV_EQUIV_FREEZE.md
 7ce8752b943a404210f52bb083d4956d35daccd1aa6f1109a2a5542bc18b4ef0  ./tools/EVAL_W_FREEZE.md
 54769679ce8b98bdaddb797a92b35b041798e7841449632665f52dec480fe32b  ./tools/REACH_FREEZE.md
