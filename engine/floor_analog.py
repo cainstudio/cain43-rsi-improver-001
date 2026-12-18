@@ -53,6 +53,7 @@ summary = {"label": "DEVELOPMENT ANALOG (not confirmatory)", "reach_w_sha256": R
            "analog_set": analog, "REPS": REPS, "N_INST": N_INST, "B_IMP": B_IMP}
 if not analog:
     summary["result"] = f"analog set empty: no development task is unreachable at {LO} and reachable at {HI}"
+    summary["reading"] = "UNDERPOWERED: no analog tasks; no conclusion about a 30k floor"
     json.dump(summary, open(os.path.join(out, "floor.json"), "w"), indent=1); raise SystemExit(0)
 
 # B. S0 and G0+ products on the analog set at both budgets
@@ -85,6 +86,9 @@ for B in (LO, HI):
                      "Y_mean": st.mean(x["Y"] for x in rows), "Y_sd": sd("Y"),
                      "fill_mean": st.mean((x["S0_fill"] + x["prod_fill"]) / 2 for x in rows)}
 summary.update({"by_budget": cells, "products_sha": [ST.shash(p)[:16] for p in prods], "wall_s": round(time.time() - t0)})
+MIN_ANALOG = 8          # fixed before the run (c35cd0, 18 Dec): fewer analog tasks -> no floor conclusion
+summary["reading"] = ("UNDERPOWERED: only %d analog tasks (< %d); no conclusion about a 30k floor" % (len(analog), MIN_ANALOG)
+                      if len(analog) < MIN_ANALOG else "analog large enough to read (>= %d tasks)" % MIN_ANALOG)
 json.dump(summary, open(os.path.join(out, "floor.json"), "w"), indent=1)
 print(json.dumps({k: v for k, v in summary.items() if k != "by_budget"}))
 for B, c in cells.items():
