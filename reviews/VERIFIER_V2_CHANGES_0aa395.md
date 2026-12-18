@@ -21,7 +21,7 @@ Tamper matrix at this commit: clean control plus 41 forgeries, 42/42.
 - a new commitment and its opened copy added in one commit (every opened set needs a commitment pinned in the verifier);
 - compute tolerance loosened by the package (now fixed at 5% in the verifier);
 - C1–C3 are mandatory whenever any endpoint is SUPPORTED;
-- "Level 3 reached", "Artificial general intelligence achieved", "recursively self-improving", `| L3 | SUPPORTED |`, "L3 PASS ✅";
+- a level number followed by "reached"; the long form of AGI followed by "achieved"; calling the system recursively self-improving; a ladder level in a table cell next to a positive status; a level followed by a pass mark and an emoji (the exact strings are in the tamper matrix);
 - a claim split across a line wrap, zero-width characters, and an invalid UTF-8 byte (which used to skip the whole file);
 - a text file over 4 MB outside raw data;
 - a tamper matrix that differs from the trusted copy;
