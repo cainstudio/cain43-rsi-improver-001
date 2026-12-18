@@ -277,15 +277,20 @@ def apply_struct_edit(I, e, MT):
     return None if json.dumps(J, sort_keys=True) == json.dumps(I, sort_keys=True) else J
 
 
-def improve_meta2(ctx, S, I, hist, rng, tag, R, MT):
+def improve_meta2(ctx, S, I, hist, rng, tag, R, MT, crn=False):
     """Mirror of run_iti1.improve_meta. Candidate improvers come from I's own SM space; with SM params and
-    n_cands None this draws exactly ITI-1's meta edits."""
+    n_cands None this draws exactly ITI-1's meta edits.
+
+    crn=False reproduces ITI-1 exactly, including its defect: each candidate's improvement run gets a
+    different instance counter, hence different instances (Genesis iti1/KNOWN_DEFECT_META_CRN.md).
+    crn=True is the fix: every candidate improves S on the same proposal/acceptance instances, so a
+    behaviourally inert self-edit ties with the incumbent and is never accepted (ties are rejected)."""
     CFG = R.CFG
     judge = ctx.instances(f"judge:{tag}", CFG["N_JUDGE"])
     base_ctr = ctx.ctr
 
     def product_score(Ix, k):
-        ctx.ctr = base_ctr + 100 * k
+        ctx.ctr = base_ctr if crn else base_ctr + 100 * k
         out, _, _ = improve2(ctx, S, copy.deepcopy(Ix), copy.deepcopy(hist), random.Random(f"{tag}|crn"),
                              CFG["META_ROUND_CAP"], f"{tag}:m{k}", R, MT, itag=f"{tag}:crn")
         return run_seq2(ctx, out, judge, CFG["B_DEV"])["score"]

@@ -1,0 +1,110 @@
+{
+ "label": "ENGINEERING DEMO, NOT EVIDENCE: development tasks, tiny budgets, no controls, no held-out evaluation",
+ "start": "G0+ (G0 genome with SM space params+structure; HUMAN_AUTHORED)",
+ "config": {
+  "B_DEV": 3000,
+  "N_INST": 6,
+  "ROUND_CAP": 300000,
+  "META_CANDS": 4,
+  "META_ROUND_CAP": 120000,
+  "N_JUDGE": 6,
+  "GENS": 4,
+  "B_EVAL": 30000
+ },
+ "seed": "demo-20261218",
+ "generations": [
+  {
+   "gen": 1,
+   "improver_before": "35e5d1875b526f66",
+   "improver_after": "0f199ea0b0647e3d",
+   "strategy_edits_accepted": [],
+   "improver_diff": [
+    {
+     "path": "/X/extra",
+     "before": 0,
+     "after": 40
+    }
+   ],
+   "provenance": "AI_DISCOVERED_RECOMBINATION (chosen by the improver's own self-modification step from human-authored edit primitives)",
+   "ops": 617927
+  },
+  {
+   "gen": 2,
+   "improver_before": "0f199ea0b0647e3d",
+   "improver_after": "0f199ea0b0647e3d",
+   "strategy_edits_accepted": [],
+   "improver_diff": [],
+   "provenance": "no change",
+   "ops": 948957
+  },
+  {
+   "gen": 3,
+   "improver_before": "0f199ea0b0647e3d",
+   "improver_after": "0f199ea0b0647e3d",
+   "strategy_edits_accepted": [],
+   "improver_diff": [],
+   "provenance": "no change",
+   "ops": 713397
+  }
+ ],
+ "final_improver": {
+  "M": {
+   "n_props": 8,
+   "k_max": 1,
+   "margin": 0.02,
+   "proposer": "uniform",
+   "hist_temp": 1.0,
+   "greedy_chain": true,
+   "macros": [],
+   "macro_rate": 0.0,
+   "invent_ops": 0
+  },
+  "D": {
+   "rules": []
+  },
+  "X": {
+   "band": 0.0,
+   "extra": 40
+  },
+  "F": {
+   "on": false,
+   "penalty": 1.0
+  },
+  "SM": {
+   "space": "params+structure",
+   "n_cands": null
+  }
+ },
+ "final_strategy": {
+  "phases": [
+   "head",
+   "diff"
+  ],
+  "shares": [
+   1.0,
+   1.0
+  ],
+  "inits": [
+   "const_0",
+   "first_x"
+  ],
+  "emits": [
+   "last",
+   "max_vec",
+   "min_vec",
+   "sum_vec"
+  ],
+  "prune": {
+   "drop_const": false,
+   "drop_identity": false
+  },
+  "order": "prior",
+  "learn": {
+   "rule": "count",
+   "fail_penalty": 0.0,
+   "decay": 1.0,
+   "phase_credit": false
+  }
+ },
+ "log_rows": 101
+}

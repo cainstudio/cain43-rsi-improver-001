@@ -1,8 +1,8 @@
-# Six mandates, one programme: where each deliverable is
+# Seven mandates, one programme: where each deliverable is
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION: NOT OBTAINED**
 
-On 18 December 2026 the project owner gave six overlapping directives: *Self-Improving Improver* (RSI-IMPROVER-SELF-001), *Autonomous RSI Breakthrough*, *RSI Evidence Production and Publication* (RSI-IMPROVER-001), *Improver Intelligence Amplification* (CAIN-IMPROVER-QUALITY-001), a restatement of its demands (six components, three-level ladder), and *Generational Recursive Self-Improvement* (G0 → G5+, promotion gate, inheritance). They ask the same scientific question. Running them as separate studies on one 2-core server would split the compute four ways and give four weaker answers, so they are run as **one programme with two experiments**:
+On 18 December 2026 the project owner gave six overlapping directives: *Self-Improving Improver* (RSI-IMPROVER-SELF-001), *Autonomous RSI Breakthrough*, *RSI Evidence Production and Publication* (RSI-IMPROVER-001), *Improver Intelligence Amplification* (CAIN-IMPROVER-QUALITY-001), a restatement of its demands (six components, three-level ladder), *Generational Recursive Self-Improvement* (G0 → G5+, promotion gate, inheritance), and the *Execution Mandate* CAIN_RECURSIVE_IMPROVER_IMPROVEMENT_001 (run the chain; RECURSIVE_IMPROVER_*.md). They ask the same scientific question. Running them as separate studies on one 2-core server would split the compute four ways and give four weaker answers, so they are run as **one programme with two experiments**:
 
 1. **ITI-1**: frozen and running (`CAIN-42-PROJECT-GENESIS-INFINITY/iti1/`, freeze `92a2521`). The improver edits its strategy and its own improvement rules; G0–G4; 19 arms; sealed held-out tasks. It is the first-order and generational test with the improver that exists today.
 2. **RSI-IMPROVER-001 = CAIN-IMPROVER-QUALITY-001**: one preregistration, not yet written in final form, built on ITI-1's results and on the bottleneck measurements here. Its arms are the union of the mandates' arms (below). Its held-out families were committed by 0aa395 before any engine code exists (`e1efcf0`).
@@ -28,7 +28,11 @@ On 18 December 2026 the project owner gave six overlapping directives: *Self-Imp
 | GENERATIVE_RSI_ARCHITECTURE, _PREREGISTRATION (6) | same document as the RSI-IMPROVER-001 preregistration | draft not yet written; must include a feasibility table (arms × generations × lineages on 2 cores) before freezing |
 | GENERATIVE_RSI_GENERATION_REGISTER, _CAUSAL_ANALYSIS, _TRANSFER_RESULTS, _FAILURES, _LIMITATIONS, _FINAL_REPORT (6) | — | nothing run yet |
 | GENERATIVE_RSI_INDEPENDENT_REPLICATION (6) | — | the honest count is in the status line: independent scientific replication NOT OBTAINED |
-| GitHub Actions workflow (3, 4, 6) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
+| RECURSIVE_IMPROVER_ARCHITECTURE, _BASELINE (7) | `engine/README.md`, `engine/improver2.py`; `GENERATIVE_RSI_BASELINE.md` | engine IMPLEMENTED and tested (G0 equivalence 18/18, components 8/8, common-instance fix 3/3) |
+| RECURSIVE_IMPROVER_PREREGISTRATION (7) | `preregistration/GENERATIVE_RSI_PREREGISTRATION_DRAFT_v1.md` | draft; freezes after the development pilot (§9) |
+| RECURSIVE_IMPROVER_GENERATIONS, _SOURCE_DIFFS (7) | `engine/demo/` (engineering demo only) | genome diffs per generation recorded; no experiment yet |
+| RECURSIVE_IMPROVER_CAUSAL_RESULTS, _TRANSFER, _FAILURES, _LIMITATIONS, _REPRODUCTION, _FINAL_REPORT (7) | — | after the confirmatory run |
+| GitHub Actions workflow (3, 4, 6, 7) | `ci/rsi-improver-001-checks.yml` | **blocked**: the publishing token has no `workflow` scope; a human must copy it to `.github/workflows/` |
 
 ## Arms of RSI-IMPROVER-001 / CAIN-IMPROVER-QUALITY-001 (union, draft)
 
