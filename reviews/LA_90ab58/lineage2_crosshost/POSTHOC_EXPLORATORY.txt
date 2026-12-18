@@ -1,0 +1,5 @@
+phase_log[0] published: {"t": "2026-12-15T00:14:18Z", "event": "building dev/val tables (624+624 specs)"}
+phase_log[0] LA       : {"t": "2026-12-18T20:56:28Z", "event": "building dev/val tables (624+624 specs)"}
+excluding seconds/wall_seconds/t: EXACT MATCH 6ea19dd868b9d3ba 6ea19dd868b9d3ba
+number of leaf paths compared: 274
+raw section identical: True | splits identical: True
