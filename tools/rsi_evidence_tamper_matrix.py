@@ -18,6 +18,10 @@ def append(d, p, s): open(os.path.join(d, p), "a").write(s)
 def g2parent(x): x["generations"][1]["improver_before"] = "deadbeefdeadbeef"
 def opened(d):
     os.makedirs(os.path.join(d, "heldout/opened/fcb"), exist_ok=True); open(os.path.join(d, "heldout/opened/fcb/fcb2_truth.json"), "w").write("{}\n")
+def wjson(d, p, x):
+    os.makedirs(os.path.dirname(os.path.join(d, p)), exist_ok=True); json.dump(x, open(os.path.join(d, p), "w"))
+def wtext(d, p, x):
+    os.makedirs(os.path.dirname(os.path.join(d, p)), exist_ok=True); open(os.path.join(d, p), "a").write(x)
 def verdict(d):
     os.makedirs(os.path.join(d, "results"), exist_ok=True)
     json.dump({"P1": {"status": "SUPPORTED"}}, open(os.path.join(d, "results/verdict.json"), "w"))
@@ -35,6 +39,10 @@ CASES = {
  "opened_sealed_file_mismatch_committed": (lambda d: (opened(d), resum(d), commit(d)), False, "I3 sealed sets"),
  "zero_counter_added_committed": (lambda d: (append(d, "README.md", "\nReplications: 0\n"), resum(d), commit(d)), False, "I4 wording"),
  "overclaim_added_committed": (lambda d: (append(d, "README.md", "\nSecond-order RSI is established.\n"), resum(d), commit(d)), False, "I4 wording"),
+ "compute_unequal_committed": (lambda d: (wjson(d, "results/x/compute_accounting.json", {"tolerance": 0.05, "groups": {"g1": {"E_FULL": 130000, "RANDOM_SELF_MOD_SELECTED": 100000, "EXTRA_SEARCH": 100000}}}), resum(d), commit(d)), False, "C1 compute parity"),
+ "failed_trial_dropped_committed": (lambda d: (wjson(d, "results/x/seed_manifest.json", {"planned": [["E_FULL", 1], ["E_FULL", 2]]}),
+        wtext(d, "results/x/raw/E_FULL.jsonl", '{"arm": "E_FULL", "seed": 1}\n'), resum(d), commit(d)), False, "C2 completeness"),
+ "heldout_leak_committed": (lambda d: (wtext(d, "heldout/rsx2/IDS_FINAL.txt", "rsx2_zz999\n"), wtext(d, "results/pilot_dev/leak.log", "evaluated rsx2_zz999\n"), resum(d), commit(d)), False, "C3 leakage"),
  "supported_without_raw_committed": (lambda d: (verdict(d), resum(d), commit(d)), False, "S  verdict file"),
 }
 def run(d, head, anchored):

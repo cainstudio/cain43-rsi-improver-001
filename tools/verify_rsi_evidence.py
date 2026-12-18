@@ -23,6 +23,13 @@ Checks (each PASS / FAIL / NOT TESTED):
   S* science    endpoints P1, P2a, P2b, P3, P4 and FCB: NOT TESTED until results/verdict.json exists. When it does,
                 each endpoint's status must be one of the allowed labels, and SUPPORTED needs a referenced raw file
                 that exists and is listed in the manifest.
+  C1 compute   results/**/compute_accounting.json {"tolerance": t, "groups": {name: {arm: ops}}}: within each group every
+                arm's ops are within t (relative) of the group's median. Missing file: NOT TESTED.
+  C2 complete   results/**/seed_manifest.json {"planned": [[arm, seed], ...]} must be fully covered by rows {"arm","seed"}
+                in results/**/raw/*.jsonl, unless listed in results/**/exclusions.json [{"arm","seed","reason","rule"}],
+                where rule names a preregistered exclusion rule. Silently missing trials FAIL. Missing manifest: NOT TESTED.
+  C3 leakage    every held-out task id in heldout/**/IDS*.txt must not appear in any development or pilot record
+                (results/pilot*/**, results/**/dev*/**, engine/**). No id list published yet: NOT TESTED.
 A PASS here means the evidence package is internally consistent and anchored. It does NOT mean any RSI hypothesis
 is true.
 """
@@ -206,6 +213,77 @@ def s_science(listed):
     return bad, out
 
 
+def _walk_json(prefix, name=None, suffix=None):
+    out = []
+    d = os.path.join(ROOT, prefix)
+    for r, ds, fs in (os.walk(d) if os.path.isdir(d) else []):
+        for f in fs:
+            if (name and f == name) or (suffix and f.endswith(suffix)):
+                out.append(os.path.join(r, f))
+    return sorted(out)
+
+
+def c1_compute():
+    fs = _walk_json("results", name="compute_accounting.json")
+    if not fs: return [], "NOT TESTED"
+    bad = []
+    for f in fs:
+        d = json.load(open(f, encoding="utf-8")); tol = float(d.get("tolerance", 0.05))
+        for g, arms in d.get("groups", {}).items():
+            v = sorted(int(x) for x in arms.values())
+            if not v: continue
+            med = v[len(v) // 2]
+            for a, ops in arms.items():
+                if med <= 0 or abs(int(ops) - med) > tol * med:
+                    bad.append(f"{os.path.relpath(f, ROOT)} group {g}: arm {a} ops {ops} vs median {med} (tolerance {tol})")
+    return bad, f"{len(fs)} accounting file(s)"
+
+
+def c2_complete():
+    fs = _walk_json("results", name="seed_manifest.json")
+    if not fs: return [], "NOT TESTED"
+    bad = []
+    for f in fs:
+        base = os.path.dirname(f)
+        planned = {tuple(map(str, x)) for x in json.load(open(f, encoding="utf-8")).get("planned", [])}
+        seen = set()
+        for r, ds, fl in os.walk(os.path.join(base, "raw")):
+            for x in fl:
+                if x.endswith(".jsonl"):
+                    for line in open(os.path.join(r, x), encoding="utf-8"):
+                        if line.strip():
+                            row = json.loads(line); seen.add((str(row.get("arm")), str(row.get("seed"))))
+        exc = set()
+        ef = os.path.join(base, "exclusions.json")
+        if os.path.isfile(ef):
+            for e in json.load(open(ef, encoding="utf-8")):
+                if not e.get("reason") or not e.get("rule"): bad.append(f"{os.path.relpath(ef, ROOT)}: exclusion without reason/rule")
+                exc.add((str(e.get("arm")), str(e.get("seed"))))
+        for m in sorted(planned - seen - exc):
+            bad.append(f"{os.path.relpath(base, ROOT)}: planned trial {m} has no raw rows and no recorded exclusion")
+    return bad, f"{len(fs)} seed manifest(s)"
+
+
+def c3_leakage():
+    ids = set()
+    hd = os.path.join(ROOT, "heldout")
+    for r, ds, fs in (os.walk(hd) if os.path.isdir(hd) else []):
+        for f in fs:
+            if f.startswith("IDS") and f.endswith(".txt"):
+                ids |= {l.strip() for l in open(os.path.join(r, f), encoding="utf-8") if l.strip() and not l.startswith("#")}
+    if not ids: return [], "NOT TESTED"
+    bad = []
+    for p in files():
+        top = p.split("/")
+        dev = p.startswith("engine/") or p.startswith("results/pilot") or any(t.startswith("dev") for t in top[1:-1])
+        if not dev or not p.endswith((".json", ".jsonl", ".log", ".txt", ".py", ".md")): continue
+        t = open(os.path.join(ROOT, p), encoding="utf-8", errors="replace").read()
+        for i in ids:
+            if re.search(r"(?<![A-Za-z0-9_])" + re.escape(i) + r"(?![A-Za-z0-9_])", t):
+                bad.append(f"held-out id {i} appears in development record {p}")
+    return bad, f"{len(ids)} held-out ids checked"
+
+
 def main():
     a = sys.argv[1:]
     expect = a[a.index("--expect-commit") + 1] if "--expect-commit" in a else ""
@@ -217,9 +295,11 @@ def main():
     b4 = i4_wording(); rows.append(("I4 wording", b4, ""))
     b5, n5 = g1_lineage(); rows.append(("G1 lineage", b5, "; ".join(n5)))
     b6, sci = s_science(listed); rows.append(("S  verdict file", b6, ""))
+    for nm, fn in (("C1 compute parity", c1_compute), ("C2 completeness", c2_complete), ("C3 leakage", c3_leakage)):
+        bb, nn = fn(); rows.append((nm, bb, nn))
     rep = {"checks": {}, "science": sci}
     for name, bad, note in rows:
-        st = "FAIL" if bad else "PASS"
+        st = "FAIL" if bad else ("NOT TESTED" if note == "NOT TESTED" else "PASS")
         ok &= not bad
         rep["checks"][name] = {"status": st, "problems": bad, "note": note}
         print(f"{st:4} {name}  {note}")
