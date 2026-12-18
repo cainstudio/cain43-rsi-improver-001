@@ -1,0 +1,8553 @@
+[
+ {
+  "world_seed": 3004365805,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "sq",
+    "abs",
+    "sq"
+   ],
+   [
+    "sq",
+    "dbl"
+   ],
+   [
+    "cs",
+    "tl"
+   ],
+   [
+    "srt",
+    "rev",
+    "evn"
+   ],
+   [
+    "dif",
+    "half",
+    "rev"
+   ],
+   [
+    "pos",
+    "evn",
+    "dec"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dbl"
+     ],
+     [
+      "cs",
+      "inc",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "tl"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "sq",
+       "dbl"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "inc",
+       "tl"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dbl"
+     ],
+     [
+      "cs",
+      "inc",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 18,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24244,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dbl"
+     ],
+     [
+      "cs",
+      "inc",
+      "tl"
+     ],
+     [
+      "dbl",
+      "sq",
+      "dbl"
+     ],
+     [
+      "sq",
+      "dbl",
+      "sq"
+     ],
+     [
+      "cs",
+      "tl",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "sq",
+       "dbl"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "sq",
+       "dbl",
+       "sq"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "tl",
+       "tl"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "sq",
+      "dbl"
+     ],
+     [
+      "sq",
+      "dbl",
+      "sq"
+     ],
+     [
+      "cs",
+      "tl",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 10,
+    "dev_n": 24,
+    "invention_ops_cumulative": 67344,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dbl"
+     ],
+     [
+      "cs",
+      "inc",
+      "tl"
+     ],
+     [
+      "dbl",
+      "sq",
+      "dbl"
+     ],
+     [
+      "sq",
+      "dbl",
+      "sq"
+     ],
+     [
+      "cs",
+      "tl",
+      "tl"
+     ],
+     [
+      "cs",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "tl",
+       "sq"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "sq",
+       "dbl"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 108070,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dbl"
+     ],
+     [
+      "cs",
+      "inc",
+      "tl"
+     ],
+     [
+      "dbl",
+      "sq",
+      "dbl"
+     ],
+     [
+      "sq",
+      "dbl",
+      "sq"
+     ],
+     [
+      "cs",
+      "tl",
+      "tl"
+     ],
+     [
+      "cs",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 3,
+    "dev_n": 24,
+    "invention_ops_cumulative": 130056,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 437500867,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "half",
+    "tl"
+   ],
+   [
+    "evn",
+    "half",
+    "dif"
+   ],
+   [
+    "odd",
+    "sq",
+    "inc"
+   ],
+   [
+    "odd",
+    "srt",
+    "pos"
+   ],
+   [
+    "pos",
+    "cs"
+   ],
+   [
+    "abs",
+    "half",
+    "dec"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl"
+     ],
+     [
+      "abs",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "half",
+       "dec"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "tl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "half"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl"
+     ],
+     [
+      "abs",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 25870,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl",
+      "pos"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "dec"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "tl",
+       "pos"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "pos"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 7,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl",
+      "pos"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 66426,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl",
+      "pos"
+     ],
+     [
+      "tl",
+      "pos"
+     ],
+     [
+      "half",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half",
+      "tl"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "tl",
+       "half"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "half",
+       "tl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "half"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "half",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half",
+      "tl"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 6,
+    "dev_n": 24,
+    "invention_ops_cumulative": 110916,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "tl",
+      "pos"
+     ],
+     [
+      "tl",
+      "pos"
+     ],
+     [
+      "half",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half",
+      "tl"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 133894,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 1392030902,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "neg",
+    "half",
+    "tl"
+   ],
+   [
+    "tl",
+    "pos",
+    "inc"
+   ],
+   [
+    "neg",
+    "half",
+    "inc"
+   ],
+   [
+    "rev",
+    "half"
+   ],
+   [
+    "srt",
+    "sq",
+    "init"
+   ],
+   [
+    "pos",
+    "cs",
+    "srt"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 12070,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 35507,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 59507,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 83507,
+    "true_motifs_in_library": 0
+   }
+  ]
+ },
+ {
+  "world_seed": 2796322345,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dec",
+    "half",
+    "srt"
+   ],
+   [
+    "rev",
+    "neg"
+   ],
+   [
+    "abs",
+    "init",
+    "rev"
+   ],
+   [
+    "pos",
+    "odd",
+    "srt"
+   ],
+   [
+    "cs",
+    "abs",
+    "inc"
+   ],
+   [
+    "half",
+    "cs",
+    "tl"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "inc"
+     ],
+     [
+      "abs",
+      "inc"
+     ],
+     [
+      "cs",
+      "abs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "abs",
+       "inc"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "inc"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "abs"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "abs",
+      "inc"
+     ],
+     [
+      "abs",
+      "inc"
+     ],
+     [
+      "cs",
+      "abs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 16,
+    "dev_n": 24,
+    "invention_ops_cumulative": 23268,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "inc"
+     ],
+     [
+      "abs",
+      "inc"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "inc",
+      "evn"
+     ],
+     [
+      "inc",
+      "evn"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "inc",
+       "evn"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "inc",
+       "evn"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "inc",
+      "evn"
+     ],
+     [
+      "inc",
+      "evn"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 11,
+    "dev_n": 24,
+    "invention_ops_cumulative": 53783,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "inc"
+     ],
+     [
+      "abs",
+      "inc"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "inc",
+      "evn"
+     ],
+     [
+      "inc",
+      "evn"
+     ],
+     [
+      "abs",
+      "init",
+      "neg"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "init",
+       "neg"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "neg"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "init",
+      "neg"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 6,
+    "dev_n": 24,
+    "invention_ops_cumulative": 94493,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "inc"
+     ],
+     [
+      "abs",
+      "inc"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "inc",
+      "evn"
+     ],
+     [
+      "inc",
+      "evn"
+     ],
+     [
+      "abs",
+      "init",
+      "neg"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "neg"
+     ],
+     [
+      "abs",
+      "inc",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "inc",
+       "neg"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "inc",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 135806,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 3819645652,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dbl",
+    "half"
+   ],
+   [
+    "neg",
+    "dif"
+   ],
+   [
+    "sq",
+    "rev",
+    "neg"
+   ],
+   [
+    "odd",
+    "tl"
+   ],
+   [
+    "dif",
+    "rev",
+    "tl"
+   ],
+   [
+    "rev",
+    "tl",
+    "dif"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dif",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 16,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "neg"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 16,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dif",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 22835,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dif",
+      "neg"
+     ],
+     [
+      "init",
+      "dif",
+      "neg"
+     ],
+     [
+      "odd",
+      "tl",
+      "tl"
+     ],
+     [
+      "init",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "dif",
+       "neg"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 15,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "odd",
+       "tl",
+       "tl"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 15,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "dif"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 15,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "dif",
+      "neg"
+     ],
+     [
+      "odd",
+      "tl",
+      "tl"
+     ],
+     [
+      "init",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 17,
+    "dev_n": 24,
+    "invention_ops_cumulative": 44997,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dif",
+      "neg"
+     ],
+     [
+      "init",
+      "dif",
+      "neg"
+     ],
+     [
+      "odd",
+      "tl",
+      "tl"
+     ],
+     [
+      "init",
+      "dif"
+     ],
+     [
+      "dif",
+      "init",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "init",
+       "dif"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "init",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 70492,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dif",
+      "neg"
+     ],
+     [
+      "init",
+      "dif",
+      "neg"
+     ],
+     [
+      "odd",
+      "tl",
+      "tl"
+     ],
+     [
+      "init",
+      "dif"
+     ],
+     [
+      "dif",
+      "init",
+      "dif"
+     ],
+     [
+      "dif",
+      "neg",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "neg",
+       "odd"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "neg",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 17,
+    "dev_n": 24,
+    "invention_ops_cumulative": 99226,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 1164603048,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "srt",
+    "odd",
+    "init"
+   ],
+   [
+    "abs",
+    "dbl"
+   ],
+   [
+    "cs",
+    "dbl"
+   ],
+   [
+    "neg",
+    "inc",
+    "srt"
+   ],
+   [
+    "neg",
+    "dif"
+   ],
+   [
+    "sq",
+    "pos",
+    "cs"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "dbl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "dbl",
+       "neg"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 23126,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "neg"
+     ],
+     [
+      "dif",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "sq"
+     ],
+     [
+      "dbl",
+      "cs",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "dbl",
+       "sq"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "cs",
+       "dbl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "sq"
+     ],
+     [
+      "dbl",
+      "cs",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 11,
+    "dev_n": 24,
+    "invention_ops_cumulative": 62538,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "neg"
+     ],
+     [
+      "dif",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "sq"
+     ],
+     [
+      "dbl",
+      "cs",
+      "dbl"
+     ],
+     [
+      "dif",
+      "abs"
+     ],
+     [
+      "dbl",
+      "cs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "abs"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "cs"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "abs"
+     ],
+     [
+      "dbl",
+      "cs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 7,
+    "dev_n": 24,
+    "invention_ops_cumulative": 99564,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "neg"
+     ],
+     [
+      "dif",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "sq"
+     ],
+     [
+      "dbl",
+      "cs",
+      "dbl"
+     ],
+     [
+      "dif",
+      "abs"
+     ],
+     [
+      "dbl",
+      "cs"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 120777,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 3818143841,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "rev",
+    "pos",
+    "cs"
+   ],
+   [
+    "rev",
+    "cs",
+    "inc"
+   ],
+   [
+    "sq",
+    "inc",
+    "evn"
+   ],
+   [
+    "init",
+    "evn"
+   ],
+   [
+    "sq",
+    "tl"
+   ],
+   [
+    "evn",
+    "rev",
+    "inc"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "evn"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "sq",
+       "tl"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 27560,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl"
+     ],
+     [
+      "evn",
+      "sq",
+      "tl"
+     ],
+     [
+      "init",
+      "evn",
+      "dif"
+     ],
+     [
+      "init",
+      "evn",
+      "sq"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "evn",
+       "sq",
+       "tl"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "evn",
+       "dif"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "evn",
+       "sq"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "evn",
+      "sq",
+      "tl"
+     ],
+     [
+      "init",
+      "evn",
+      "dif"
+     ],
+     [
+      "init",
+      "evn",
+      "sq"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 67934,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl"
+     ],
+     [
+      "evn",
+      "sq",
+      "tl"
+     ],
+     [
+      "init",
+      "evn",
+      "dif"
+     ],
+     [
+      "init",
+      "evn",
+      "sq"
+     ],
+     [
+      "sq",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "tl"
+     ],
+     [
+      "tl",
+      "sq"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "sq",
+       "tl",
+       "sq"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "sq",
+       "tl"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "sq"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "sq",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "tl"
+     ],
+     [
+      "tl",
+      "sq"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 114741,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl"
+     ],
+     [
+      "evn",
+      "sq",
+      "tl"
+     ],
+     [
+      "init",
+      "evn",
+      "dif"
+     ],
+     [
+      "init",
+      "evn",
+      "sq"
+     ],
+     [
+      "sq",
+      "tl",
+      "sq"
+     ],
+     [
+      "tl",
+      "sq",
+      "tl"
+     ],
+     [
+      "tl",
+      "sq"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 138161,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 2827935177,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "odd",
+    "dif"
+   ],
+   [
+    "half",
+    "dbl"
+   ],
+   [
+    "odd",
+    "half"
+   ],
+   [
+    "tl",
+    "sq"
+   ],
+   [
+    "odd",
+    "dec"
+   ],
+   [
+    "cs",
+    "odd",
+    "tl"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "odd",
+      "dif"
+     ],
+     [
+      "half",
+      "dbl"
+     ],
+     [
+      "cs",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "dif"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "dbl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "odd"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "dif"
+     ],
+     [
+      "half",
+      "dbl"
+     ],
+     [
+      "cs",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 16,
+    "dev_n": 24,
+    "invention_ops_cumulative": 28833,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "odd",
+      "dif"
+     ],
+     [
+      "half",
+      "dbl"
+     ],
+     [
+      "cs",
+      "odd"
+     ],
+     [
+      "cs",
+      "odd",
+      "dif"
+     ],
+     [
+      "cs",
+      "odd",
+      "tl"
+     ],
+     [
+      "odd",
+      "dif",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "odd",
+       "dif"
+      ],
+      "dev2_before": 3,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 3,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "odd",
+       "dif",
+       "dif"
+      ],
+      "dev2_before": 3,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "odd",
+      "dif"
+     ],
+     [
+      "cs",
+      "odd",
+      "tl"
+     ],
+     [
+      "odd",
+      "dif",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 74615,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "odd",
+      "dif"
+     ],
+     [
+      "half",
+      "dbl"
+     ],
+     [
+      "cs",
+      "odd"
+     ],
+     [
+      "cs",
+      "odd",
+      "dif"
+     ],
+     [
+      "cs",
+      "odd",
+      "tl"
+     ],
+     [
+      "odd",
+      "dif",
+      "dif"
+     ],
+     [
+      "odd",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 7,
+    "dev_n": 24,
+    "invention_ops_cumulative": 112746,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "odd",
+      "dif"
+     ],
+     [
+      "half",
+      "dbl"
+     ],
+     [
+      "cs",
+      "odd"
+     ],
+     [
+      "cs",
+      "odd",
+      "dif"
+     ],
+     [
+      "cs",
+      "odd",
+      "tl"
+     ],
+     [
+      "odd",
+      "dif",
+      "dif"
+     ],
+     [
+      "odd",
+      "tl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 134612,
+    "true_motifs_in_library": 3
+   }
+  ]
+ },
+ {
+  "world_seed": 292152964,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "odd",
+    "rev",
+    "srt"
+   ],
+   [
+    "rev",
+    "sq",
+    "dbl"
+   ],
+   [
+    "half",
+    "init"
+   ],
+   [
+    "dec",
+    "init",
+    "sq"
+   ],
+   [
+    "dif",
+    "pos",
+    "tl"
+   ],
+   [
+    "dif",
+    "srt",
+    "sq"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "init"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 29250,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "init",
+       "half"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 4,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "init",
+       "half",
+       "init"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 4,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "init",
+       "half"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 4,
+      "promoted": false
+     }
+    ],
+    "promoted": [],
+    "rejected": [
+     [
+      "half",
+      "init",
+      "half"
+     ],
+     [
+      "init",
+      "half",
+      "init"
+     ],
+     [
+      "init",
+      "half"
+     ]
+    ],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 75464,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 98764,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 122064,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 1274264567,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "pos",
+    "half"
+   ],
+   [
+    "half",
+    "srt",
+    "half"
+   ],
+   [
+    "pos",
+    "dec",
+    "dbl"
+   ],
+   [
+    "dec",
+    "dif"
+   ],
+   [
+    "tl",
+    "neg",
+    "srt"
+   ],
+   [
+    "half",
+    "dif"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dec",
+      "dbl",
+      "pos"
+     ],
+     [
+      "dbl",
+      "pos"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "dbl",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dbl"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "dbl",
+      "pos"
+     ],
+     [
+      "dbl",
+      "pos"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 27558,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dec",
+      "dbl",
+      "pos"
+     ],
+     [
+      "dbl",
+      "pos"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 47515,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dec",
+      "dbl",
+      "pos"
+     ],
+     [
+      "dbl",
+      "pos"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 70109,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dec",
+      "dbl",
+      "pos"
+     ],
+     [
+      "dbl",
+      "pos"
+     ],
+     [
+      "dec",
+      "dbl"
+     ],
+     [
+      "half",
+      "dec",
+      "dbl"
+     ],
+     [
+      "half",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "dec",
+       "dbl"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "dec"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "half",
+      "dec",
+      "dbl"
+     ],
+     [
+      "half",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 3,
+    "dev_n": 24,
+    "invention_ops_cumulative": 121755,
+    "true_motifs_in_library": 0
+   }
+  ]
+ },
+ {
+  "world_seed": 458404878,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dec",
+    "init"
+   ],
+   [
+    "sq",
+    "dec"
+   ],
+   [
+    "inc",
+    "dec"
+   ],
+   [
+    "dec",
+    "neg",
+    "inc"
+   ],
+   [
+    "neg",
+    "inc",
+    "rev"
+   ],
+   [
+    "neg",
+    "srt"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dec",
+      "dec",
+      "neg"
+     ],
+     [
+      "dec",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dec"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "dec",
+      "neg"
+     ],
+     [
+      "dec",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 19,
+    "dev_n": 24,
+    "invention_ops_cumulative": 25348,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dec",
+      "dec",
+      "neg"
+     ],
+     [
+      "dec",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec"
+     ],
+     [
+      "init",
+      "dec",
+      "neg"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "sq",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "sq",
+       "dec"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "sq",
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec"
+     ],
+     [
+      "init",
+      "dec",
+      "neg"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 19,
+    "dev_n": 24,
+    "invention_ops_cumulative": 49076,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dec",
+      "dec",
+      "neg"
+     ],
+     [
+      "dec",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec"
+     ],
+     [
+      "init",
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg",
+      "sq"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "dec"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "neg",
+       "sq"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg",
+      "sq"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 19,
+    "dev_n": 24,
+    "invention_ops_cumulative": 72964,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dec",
+      "dec",
+      "neg"
+     ],
+     [
+      "dec",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec",
+      "neg"
+     ],
+     [
+      "sq",
+      "dec"
+     ],
+     [
+      "init",
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "dec"
+     ],
+     [
+      "dec",
+      "neg",
+      "sq"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 81532,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 2091975819,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dec",
+    "pos"
+   ],
+   [
+    "dec",
+    "init",
+    "tl"
+   ],
+   [
+    "dec",
+    "rev",
+    "odd"
+   ],
+   [
+    "abs",
+    "init"
+   ],
+   [
+    "neg",
+    "abs"
+   ],
+   [
+    "abs",
+    "init",
+    "half"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "dec",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "half",
+       "init"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "pos"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "dec",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 17,
+    "dev_n": 24,
+    "invention_ops_cumulative": 17021,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "inc"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "half"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "init"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init",
+       "inc"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "inc"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 17,
+    "dev_n": 24,
+    "invention_ops_cumulative": 44260,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "inc"
+     ],
+     [
+      "dec",
+      "pos",
+      "init"
+     ],
+     [
+      "init",
+      "abs",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "pos",
+       "init"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "abs",
+       "half"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "pos",
+      "init"
+     ],
+     [
+      "init",
+      "abs",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 10,
+    "dev_n": 24,
+    "invention_ops_cumulative": 81370,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "abs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "inc"
+     ],
+     [
+      "dec",
+      "pos",
+      "init"
+     ],
+     [
+      "init",
+      "abs",
+      "half"
+     ],
+     [
+      "dec",
+      "dec",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "dec",
+       "pos"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "dec",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 118291,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 2939862258,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dbl",
+    "cs"
+   ],
+   [
+    "cs",
+    "init",
+    "abs"
+   ],
+   [
+    "dbl",
+    "pos",
+    "evn"
+   ],
+   [
+    "dec",
+    "dif"
+   ],
+   [
+    "rev",
+    "abs"
+   ],
+   [
+    "neg",
+    "odd",
+    "cs"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "init"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "init"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "abs",
+       "init"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 15,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "abs"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 15,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 15,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "abs",
+      "init"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "init"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 16045,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "init"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "dec"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "init",
+       "dec"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "dbl"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "dbl",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "init",
+      "dec"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 48259,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "init"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "dec"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "pos"
+     ],
+     [
+      "abs",
+      "dif",
+      "neg"
+     ],
+     [
+      "abs",
+      "init",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "dif",
+       "neg"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init",
+       "dif"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "dif",
+      "neg"
+     ],
+     [
+      "abs",
+      "init",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 80127,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "init"
+     ],
+     [
+      "cs",
+      "abs"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "abs",
+      "init",
+      "dec"
+     ],
+     [
+      "cs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "dbl",
+      "pos"
+     ],
+     [
+      "abs",
+      "dif",
+      "neg"
+     ],
+     [
+      "abs",
+      "init",
+      "dif"
+     ],
+     [
+      "dbl",
+      "cs",
+      "abs"
+     ],
+     [
+      "dbl",
+      "cs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "cs",
+       "abs"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "cs"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "cs",
+      "abs"
+     ],
+     [
+      "dbl",
+      "cs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 113759,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 3322267240,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "tl",
+    "dif"
+   ],
+   [
+    "neg",
+    "abs",
+    "cs"
+   ],
+   [
+    "abs",
+    "init",
+    "evn"
+   ],
+   [
+    "dbl",
+    "rev"
+   ],
+   [
+    "dbl",
+    "dif"
+   ],
+   [
+    "tl",
+    "pos",
+    "init"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dif",
+      "tl"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "tl"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dif",
+       "dec"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "tl"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 18,
+    "dev_n": 24,
+    "invention_ops_cumulative": 25108,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dif",
+      "tl"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "abs",
+      "init",
+      "evn"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "evn"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "init",
+       "evn"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "init"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "evn"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "init",
+      "evn"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "evn"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 16,
+    "dev_n": 24,
+    "invention_ops_cumulative": 55706,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dif",
+      "tl"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "abs",
+      "init",
+      "evn"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "dif",
+      "tl",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "tl",
+       "dbl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "tl",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dbl",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 88123,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dif",
+      "tl"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "abs",
+      "init",
+      "evn"
+     ],
+     [
+      "abs",
+      "init"
+     ],
+     [
+      "init",
+      "evn"
+     ],
+     [
+      "dif",
+      "tl",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dbl",
+      "dif"
+     ],
+     [
+      "tl",
+      "dbl"
+     ],
+     [
+      "abs",
+      "cs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "tl",
+       "dbl"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "cs"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "tl",
+      "dbl"
+     ],
+     [
+      "abs",
+      "cs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 132668,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 3280944766,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "tl",
+    "half"
+   ],
+   [
+    "tl",
+    "cs",
+    "dec"
+   ],
+   [
+    "cs",
+    "evn"
+   ],
+   [
+    "dec",
+    "tl",
+    "odd"
+   ],
+   [
+    "dif",
+    "dbl",
+    "odd"
+   ],
+   [
+    "tl",
+    "rev"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "evn"
+     ],
+     [
+      "cs",
+      "evn",
+      "dbl"
+     ],
+     [
+      "cs",
+      "evn",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "evn"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "evn",
+       "dbl"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "evn",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "evn"
+     ],
+     [
+      "cs",
+      "evn",
+      "dbl"
+     ],
+     [
+      "cs",
+      "evn",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 16,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24802,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "evn"
+     ],
+     [
+      "cs",
+      "evn",
+      "dbl"
+     ],
+     [
+      "cs",
+      "evn",
+      "pos"
+     ],
+     [
+      "cs",
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "evn",
+       "tl"
+      ],
+      "dev2_before": 0,
+      "dev2_after": 1,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "evn",
+       "tl"
+      ],
+      "dev2_before": 0,
+      "dev2_after": 1,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 6,
+    "dev_n": 24,
+    "invention_ops_cumulative": 76152,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "evn"
+     ],
+     [
+      "cs",
+      "evn",
+      "dbl"
+     ],
+     [
+      "cs",
+      "evn",
+      "pos"
+     ],
+     [
+      "cs",
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "evn",
+       "tl",
+       "half"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "half"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "evn",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 124097,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "evn"
+     ],
+     [
+      "cs",
+      "evn",
+      "dbl"
+     ],
+     [
+      "cs",
+      "evn",
+      "pos"
+     ],
+     [
+      "cs",
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl"
+     ],
+     [
+      "evn",
+      "tl",
+      "half"
+     ],
+     [
+      "tl",
+      "half"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 147643,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 2338106609,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dec",
+    "sq"
+   ],
+   [
+    "evn",
+    "inc"
+   ],
+   [
+    "srt",
+    "half"
+   ],
+   [
+    "tl",
+    "evn"
+   ],
+   [
+    "init",
+    "dec",
+    "cs"
+   ],
+   [
+    "dbl",
+    "inc",
+    "dif"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dec",
+      "sq"
+     ],
+     [
+      "evn",
+      "inc"
+     ],
+     [
+      "tl",
+      "evn"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "sq"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "evn",
+       "inc"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "evn"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "sq"
+     ],
+     [
+      "evn",
+      "inc"
+     ],
+     [
+      "tl",
+      "evn"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 26211,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dec",
+      "sq"
+     ],
+     [
+      "evn",
+      "inc"
+     ],
+     [
+      "tl",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl",
+      "evn"
+     ],
+     [
+      "tl",
+      "evn",
+      "tl"
+     ],
+     [
+      "dec",
+      "sq",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "sq",
+       "tl",
+       "evn"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "evn",
+       "tl"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "sq",
+       "half"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "sq",
+      "tl",
+      "evn"
+     ],
+     [
+      "tl",
+      "evn",
+      "tl"
+     ],
+     [
+      "dec",
+      "sq",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 52759,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dec",
+      "sq"
+     ],
+     [
+      "evn",
+      "inc"
+     ],
+     [
+      "tl",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl",
+      "evn"
+     ],
+     [
+      "tl",
+      "evn",
+      "tl"
+     ],
+     [
+      "dec",
+      "sq",
+      "half"
+     ],
+     [
+      "sq",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "sq",
+       "half"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "sq",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 93561,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dec",
+      "sq"
+     ],
+     [
+      "evn",
+      "inc"
+     ],
+     [
+      "tl",
+      "evn"
+     ],
+     [
+      "sq",
+      "tl",
+      "evn"
+     ],
+     [
+      "tl",
+      "evn",
+      "tl"
+     ],
+     [
+      "dec",
+      "sq",
+      "half"
+     ],
+     [
+      "sq",
+      "half"
+     ],
+     [
+      "dec",
+      "dec",
+      "sq"
+     ],
+     [
+      "dec",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "dec",
+       "sq"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dec"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "dec",
+      "sq"
+     ],
+     [
+      "dec",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 140283,
+    "true_motifs_in_library": 3
+   }
+  ]
+ },
+ {
+  "world_seed": 2797684799,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "sq",
+    "evn"
+   ],
+   [
+    "dec",
+    "rev",
+    "sq"
+   ],
+   [
+    "neg",
+    "dif"
+   ],
+   [
+    "pos",
+    "abs",
+    "init"
+   ],
+   [
+    "cs",
+    "pos",
+    "dec"
+   ],
+   [
+    "evn",
+    "neg"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "dec"
+     ],
+     [
+      "dec",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "dec",
+       "pos"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "dec"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "pos"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "dec"
+     ],
+     [
+      "dec",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 18,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24959,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "dec"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "dec",
+      "pos",
+      "tl"
+     ],
+     [
+      "pos",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "pos",
+       "tl"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "pos",
+       "tl"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "pos",
+      "tl"
+     ],
+     [
+      "pos",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 64842,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "dec"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "dec",
+      "pos",
+      "tl"
+     ],
+     [
+      "pos",
+      "tl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 87654,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "dec"
+     ],
+     [
+      "dec",
+      "pos"
+     ],
+     [
+      "dec",
+      "pos",
+      "tl"
+     ],
+     [
+      "pos",
+      "tl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 110032,
+    "true_motifs_in_library": 0
+   }
+  ]
+ },
+ {
+  "world_seed": 1112913796,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "dbl",
+    "evn",
+    "pos"
+   ],
+   [
+    "rev",
+    "init",
+    "sq"
+   ],
+   [
+    "rev",
+    "evn"
+   ],
+   [
+    "tl",
+    "init"
+   ],
+   [
+    "dec",
+    "neg"
+   ],
+   [
+    "cs",
+    "half",
+    "srt"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 16,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "tl"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 16,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 21898,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl"
+     ],
+     [
+      "dec",
+      "neg",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dec",
+      "neg"
+     ],
+     [
+      "dbl",
+      "dec",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "neg",
+       "dbl"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dec",
+       "pos"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 14,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "neg",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dec",
+      "neg"
+     ],
+     [
+      "dbl",
+      "dec",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 21,
+    "dev_n": 24,
+    "invention_ops_cumulative": 44366,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl"
+     ],
+     [
+      "dec",
+      "neg",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dec",
+      "neg"
+     ],
+     [
+      "dbl",
+      "dec",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 7,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "init",
+       "tl",
+       "dec"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 7,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "init",
+       "tl",
+       "init"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 7,
+      "promoted": false
+     }
+    ],
+    "promoted": [],
+    "rejected": [
+     [
+      "init",
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl",
+      "dec"
+     ],
+     [
+      "init",
+      "tl",
+      "init"
+     ]
+    ],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 83013,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dec",
+      "neg"
+     ],
+     [
+      "init",
+      "tl"
+     ],
+     [
+      "dec",
+      "neg",
+      "dbl"
+     ],
+     [
+      "tl",
+      "dec",
+      "neg"
+     ],
+     [
+      "dbl",
+      "dec",
+      "pos"
+     ],
+     [
+      "cs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "dec",
+      "neg"
+     ],
+     [
+      "cs",
+      "half"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "half",
+       "dec"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "dec",
+       "neg"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "half"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "half",
+      "dec"
+     ],
+     [
+      "half",
+      "dec",
+      "neg"
+     ],
+     [
+      "cs",
+      "half"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 131107,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 541693767,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "srt",
+    "tl"
+   ],
+   [
+    "init",
+    "tl"
+   ],
+   [
+    "init",
+    "odd"
+   ],
+   [
+    "dbl",
+    "neg"
+   ],
+   [
+    "dif",
+    "cs"
+   ],
+   [
+    "half",
+    "inc"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dbl",
+      "neg"
+     ],
+     [
+      "init",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "neg"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "odd"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "neg"
+     ],
+     [
+      "init",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 27928,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dbl",
+      "neg"
+     ],
+     [
+      "init",
+      "odd"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 3,
+    "dev_n": 24,
+    "invention_ops_cumulative": 49768,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dbl",
+      "neg"
+     ],
+     [
+      "init",
+      "odd"
+     ],
+     [
+      "init",
+      "odd",
+      "dif"
+     ],
+     [
+      "odd",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "odd",
+       "dif"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "odd",
+       "dif"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "odd",
+      "dif"
+     ],
+     [
+      "odd",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 100601,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dbl",
+      "neg"
+     ],
+     [
+      "init",
+      "odd"
+     ],
+     [
+      "init",
+      "odd",
+      "dif"
+     ],
+     [
+      "odd",
+      "dif"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 123978,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 2482806639,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "srt",
+    "evn",
+    "half"
+   ],
+   [
+    "evn",
+    "srt"
+   ],
+   [
+    "dbl",
+    "dif",
+    "dec"
+   ],
+   [
+    "inc",
+    "sq"
+   ],
+   [
+    "half",
+    "rev",
+    "evn"
+   ],
+   [
+    "dec",
+    "rev",
+    "abs"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "dif",
+       "dec"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "dec"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 19,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24739,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 40971,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dif",
+      "dec"
+     ],
+     [
+      "init",
+      "dbl",
+      "dif"
+     ],
+     [
+      "init",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 3,
+      "dev2_after": 3,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "init",
+       "dbl"
+      ],
+      "dev2_before": 3,
+      "dev2_after": 3,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "dbl",
+      "dif"
+     ],
+     [
+      "init",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 7,
+    "dev_n": 24,
+    "invention_ops_cumulative": 87617,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif",
+      "dec"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dif",
+      "dec"
+     ],
+     [
+      "init",
+      "dbl",
+      "dif"
+     ],
+     [
+      "init",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 111617,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 1954991718,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "odd",
+    "sq"
+   ],
+   [
+    "half",
+    "evn"
+   ],
+   [
+    "tl",
+    "abs"
+   ],
+   [
+    "neg",
+    "tl",
+    "evn"
+   ],
+   [
+    "dec",
+    "pos",
+    "tl"
+   ],
+   [
+    "half",
+    "dif"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "odd",
+      "sq"
+     ],
+     [
+      "abs",
+      "tl"
+     ],
+     [
+      "half",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "sq"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "tl"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "dif"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "sq"
+     ],
+     [
+      "abs",
+      "tl"
+     ],
+     [
+      "half",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 28970,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "odd",
+      "sq"
+     ],
+     [
+      "abs",
+      "tl"
+     ],
+     [
+      "half",
+      "dif"
+     ],
+     [
+      "odd",
+      "sq",
+      "dif"
+     ],
+     [
+      "tl",
+      "abs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "sq",
+       "dif"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "abs",
+       "tl"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "sq",
+       "dif"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 7,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "sq",
+      "dif"
+     ],
+     [
+      "tl",
+      "abs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 9,
+    "dev_n": 24,
+    "invention_ops_cumulative": 69358,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "odd",
+      "sq"
+     ],
+     [
+      "abs",
+      "tl"
+     ],
+     [
+      "half",
+      "dif"
+     ],
+     [
+      "odd",
+      "sq",
+      "dif"
+     ],
+     [
+      "tl",
+      "abs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dif"
+     ],
+     [
+      "sq",
+      "odd",
+      "sq"
+     ],
+     [
+      "odd",
+      "sq",
+      "tl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "sq",
+       "odd",
+       "sq"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "odd",
+       "sq",
+       "tl"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "sq",
+      "odd",
+      "sq"
+     ],
+     [
+      "odd",
+      "sq",
+      "tl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 10,
+    "dev_n": 24,
+    "invention_ops_cumulative": 106951,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "odd",
+      "sq"
+     ],
+     [
+      "abs",
+      "tl"
+     ],
+     [
+      "half",
+      "dif"
+     ],
+     [
+      "odd",
+      "sq",
+      "dif"
+     ],
+     [
+      "tl",
+      "abs",
+      "tl"
+     ],
+     [
+      "sq",
+      "dif"
+     ],
+     [
+      "sq",
+      "odd",
+      "sq"
+     ],
+     [
+      "odd",
+      "sq",
+      "tl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 130951,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 3942314778,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "abs",
+    "cs"
+   ],
+   [
+    "neg",
+    "half",
+    "abs"
+   ],
+   [
+    "cs",
+    "neg",
+    "half"
+   ],
+   [
+    "cs",
+    "abs",
+    "dbl"
+   ],
+   [
+    "evn",
+    "cs",
+    "dec"
+   ],
+   [
+    "rev",
+    "neg",
+    "dbl"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg",
+      "half"
+     ],
+     [
+      "abs",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "neg",
+       "half"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 13,
+      "dev2_after": 13,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg",
+      "half"
+     ],
+     [
+      "abs",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 16,
+    "dev_n": 24,
+    "invention_ops_cumulative": 19168,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg",
+      "half"
+     ],
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg"
+     ],
+     [
+      "neg",
+      "half"
+     ],
+     [
+      "neg",
+      "half",
+      "abs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "neg"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "neg",
+       "half"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "neg",
+       "half",
+       "abs"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 13,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "neg"
+     ],
+     [
+      "neg",
+      "half"
+     ],
+     [
+      "neg",
+      "half",
+      "abs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 46898,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg",
+      "half"
+     ],
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg"
+     ],
+     [
+      "neg",
+      "half"
+     ],
+     [
+      "neg",
+      "half",
+      "abs"
+     ],
+     [
+      "half",
+      "abs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "half",
+       "abs"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "half",
+      "abs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 75668,
+    "true_motifs_in_library": 3
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg",
+      "half"
+     ],
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "cs",
+      "neg"
+     ],
+     [
+      "neg",
+      "half"
+     ],
+     [
+      "neg",
+      "half",
+      "abs"
+     ],
+     [
+      "half",
+      "abs"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 89437,
+    "true_motifs_in_library": 3
+   }
+  ]
+ },
+ {
+  "world_seed": 705575223,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "pos",
+    "half"
+   ],
+   [
+    "inc",
+    "abs",
+    "init"
+   ],
+   [
+    "srt",
+    "rev",
+    "cs"
+   ],
+   [
+    "inc",
+    "sq",
+    "neg"
+   ],
+   [
+    "rev",
+    "cs",
+    "inc"
+   ],
+   [
+    "dif",
+    "dec"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "dec"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 30716,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dif",
+      "dec"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 3,
+    "dev_n": 24,
+    "invention_ops_cumulative": 52599,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dif",
+      "dec"
+     ],
+     [
+      "dif",
+      "dif",
+      "dec"
+     ],
+     [
+      "dif",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "dif",
+       "dec"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "dif"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "dif",
+      "dec"
+     ],
+     [
+      "dif",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 3,
+    "dev_n": 24,
+    "invention_ops_cumulative": 104587,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dif",
+      "dec"
+     ],
+     [
+      "dif",
+      "dif",
+      "dec"
+     ],
+     [
+      "dif",
+      "dif"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 128412,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 2850930481,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "half",
+    "abs",
+    "rev"
+   ],
+   [
+    "evn",
+    "dec"
+   ],
+   [
+    "dec",
+    "dbl",
+    "init"
+   ],
+   [
+    "pos",
+    "srt"
+   ],
+   [
+    "odd",
+    "abs",
+    "tl"
+   ],
+   [
+    "neg",
+    "rev"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 13,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "abs",
+       "odd"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 13,
+      "promoted": false
+     },
+     {
+      "cand": [
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 15,
+      "dev2_after": 13,
+      "promoted": false
+     }
+    ],
+    "promoted": [],
+    "rejected": [
+     [
+      "abs",
+      "odd",
+      "tl"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "odd",
+      "tl"
+     ]
+    ],
+    "dev_solved": 20,
+    "dev_n": 24,
+    "invention_ops_cumulative": 18289,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "odd",
+      "tl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "init"
+     ],
+     [
+      "abs",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dbl",
+       "init"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "odd"
+      ],
+      "dev2_before": 7,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "odd",
+      "tl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "init"
+     ],
+     [
+      "abs",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 11,
+    "dev_n": 24,
+    "invention_ops_cumulative": 60241,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "odd",
+      "tl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "init"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dbl",
+      "init"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "odd",
+       "tl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "init"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dbl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dbl",
+      "init"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 96346,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "odd",
+      "tl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "init"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "odd",
+      "tl"
+     ],
+     [
+      "dbl",
+      "init"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 111685,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 3504629508,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "tl",
+    "dec"
+   ],
+   [
+    "srt",
+    "neg",
+    "dbl"
+   ],
+   [
+    "inc",
+    "cs",
+    "srt"
+   ],
+   [
+    "pos",
+    "inc"
+   ],
+   [
+    "odd",
+    "cs"
+   ],
+   [
+    "abs",
+    "dbl"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 9,
+      "dev2_after": 9,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 17,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24647,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 47665,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "abs",
+      "dbl"
+     ],
+     [
+      "dbl",
+      "abs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "abs",
+       "dbl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "abs"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 5,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "abs",
+      "dbl"
+     ],
+     [
+      "dbl",
+      "abs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 95243,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "dbl"
+     ],
+     [
+      "abs",
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "dif"
+     ],
+     [
+      "dbl",
+      "abs",
+      "dbl"
+     ],
+     [
+      "dbl",
+      "abs"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 115502,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 108730160,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "evn",
+    "abs"
+   ],
+   [
+    "dif",
+    "init"
+   ],
+   [
+    "odd",
+    "init"
+   ],
+   [
+    "dif",
+    "odd",
+    "dif"
+   ],
+   [
+    "neg",
+    "rev",
+    "evn"
+   ],
+   [
+    "rev",
+    "dec"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "evn"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "evn"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "evn"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 27754,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "evn"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 48936,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "evn"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 71318,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "evn"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 95318,
+    "true_motifs_in_library": 0
+   }
+  ]
+ },
+ {
+  "world_seed": 1110660282,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "pos",
+    "rev",
+    "pos"
+   ],
+   [
+    "inc",
+    "pos"
+   ],
+   [
+    "dif",
+    "dbl",
+    "odd"
+   ],
+   [
+    "abs",
+    "dif"
+   ],
+   [
+    "dec",
+    "odd",
+    "tl"
+   ],
+   [
+    "rev",
+    "init",
+    "cs"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "abs",
+      "dif"
+     ],
+     [
+      "inc",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "dif"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "inc",
+       "pos"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "dif"
+     ],
+     [
+      "inc",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 22936,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "abs",
+      "dif"
+     ],
+     [
+      "inc",
+      "pos"
+     ],
+     [
+      "inc",
+      "pos",
+      "inc"
+     ],
+     [
+      "abs",
+      "dif",
+      "inc"
+     ],
+     [
+      "dif",
+      "inc",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "inc",
+       "pos",
+       "inc"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "dif",
+       "inc"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "inc",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 10,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "inc",
+      "pos",
+      "inc"
+     ],
+     [
+      "abs",
+      "dif",
+      "inc"
+     ],
+     [
+      "dif",
+      "inc",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 11,
+    "dev_n": 24,
+    "invention_ops_cumulative": 57063,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "abs",
+      "dif"
+     ],
+     [
+      "inc",
+      "pos"
+     ],
+     [
+      "inc",
+      "pos",
+      "inc"
+     ],
+     [
+      "abs",
+      "dif",
+      "inc"
+     ],
+     [
+      "dif",
+      "inc",
+      "pos"
+     ],
+     [
+      "abs",
+      "dif",
+      "abs"
+     ],
+     [
+      "dif",
+      "abs",
+      "dif"
+     ],
+     [
+      "dif",
+      "abs"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "abs",
+       "dif",
+       "abs"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "abs",
+       "dif"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "abs"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "abs",
+      "dif",
+      "abs"
+     ],
+     [
+      "dif",
+      "abs",
+      "dif"
+     ],
+     [
+      "dif",
+      "abs"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 10,
+    "dev_n": 24,
+    "invention_ops_cumulative": 94541,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "abs",
+      "dif"
+     ],
+     [
+      "inc",
+      "pos"
+     ],
+     [
+      "inc",
+      "pos",
+      "inc"
+     ],
+     [
+      "abs",
+      "dif",
+      "inc"
+     ],
+     [
+      "dif",
+      "inc",
+      "pos"
+     ],
+     [
+      "abs",
+      "dif",
+      "abs"
+     ],
+     [
+      "dif",
+      "abs",
+      "dif"
+     ],
+     [
+      "dif",
+      "abs"
+     ],
+     [
+      "pos",
+      "inc"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "pos",
+       "inc"
+      ],
+      "dev2_before": 4,
+      "dev2_after": 4,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "pos",
+      "inc"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 144888,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 2711077877,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "cs",
+    "tl",
+    "pos"
+   ],
+   [
+    "srt",
+    "sq",
+    "abs"
+   ],
+   [
+    "inc",
+    "tl",
+    "neg"
+   ],
+   [
+    "sq",
+    "half",
+    "dec"
+   ],
+   [
+    "half",
+    "tl",
+    "odd"
+   ],
+   [
+    "init",
+    "cs",
+    "half"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "cs",
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "half",
+       "init"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "half"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "half",
+       "init"
+      ],
+      "dev2_before": 12,
+      "dev2_after": 12,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 18,
+    "dev_n": 24,
+    "invention_ops_cumulative": 24380,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "cs",
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "tl",
+      "pos"
+     ],
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "cs",
+       "tl",
+       "pos"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "tl"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "tl",
+       "pos"
+      ],
+      "dev2_before": 5,
+      "dev2_after": 6,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "cs",
+      "tl",
+      "pos"
+     ],
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 4,
+    "dev_n": 24,
+    "invention_ops_cumulative": 71479,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "cs",
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "tl",
+      "pos"
+     ],
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 6,
+    "dev_n": 24,
+    "invention_ops_cumulative": 90761,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "cs",
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "half"
+     ],
+     [
+      "half",
+      "init"
+     ],
+     [
+      "cs",
+      "tl",
+      "pos"
+     ],
+     [
+      "cs",
+      "tl"
+     ],
+     [
+      "tl",
+      "pos"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 114205,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 466357712,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "pos",
+    "rev"
+   ],
+   [
+    "pos",
+    "dif"
+   ],
+   [
+    "odd",
+    "abs"
+   ],
+   [
+    "pos",
+    "init"
+   ],
+   [
+    "rev",
+    "pos",
+    "odd"
+   ],
+   [
+    "init",
+    "dif",
+    "neg"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "pos",
+      "dif"
+     ],
+     [
+      "abs",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "pos",
+       "dif"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "abs",
+       "odd"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 13,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "pos",
+      "dif"
+     ],
+     [
+      "abs",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 15,
+    "dev_n": 24,
+    "invention_ops_cumulative": 23082,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "pos",
+      "dif"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "rev",
+      "pos",
+      "dif"
+     ],
+     [
+      "pos",
+      "dif",
+      "init"
+     ],
+     [
+      "pos",
+      "dif",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "rev",
+       "pos",
+       "dif"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "pos",
+       "dif",
+       "init"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "pos",
+       "dif",
+       "pos"
+      ],
+      "dev2_before": 10,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "rev",
+      "pos",
+      "dif"
+     ],
+     [
+      "pos",
+      "dif",
+      "init"
+     ],
+     [
+      "pos",
+      "dif",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 14,
+    "dev_n": 24,
+    "invention_ops_cumulative": 54381,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "pos",
+      "dif"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "rev",
+      "pos",
+      "dif"
+     ],
+     [
+      "pos",
+      "dif",
+      "init"
+     ],
+     [
+      "pos",
+      "dif",
+      "pos"
+     ],
+     [
+      "dif",
+      "abs",
+      "odd"
+     ],
+     [
+      "pos",
+      "dif",
+      "abs"
+     ],
+     [
+      "rev",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dif",
+       "abs",
+       "odd"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "pos",
+       "dif",
+       "abs"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "rev",
+       "pos"
+      ],
+      "dev2_before": 11,
+      "dev2_after": 11,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dif",
+      "abs",
+      "odd"
+     ],
+     [
+      "pos",
+      "dif",
+      "abs"
+     ],
+     [
+      "rev",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 8,
+    "dev_n": 24,
+    "invention_ops_cumulative": 89425,
+    "true_motifs_in_library": 1
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "pos",
+      "dif"
+     ],
+     [
+      "abs",
+      "odd"
+     ],
+     [
+      "rev",
+      "pos",
+      "dif"
+     ],
+     [
+      "pos",
+      "dif",
+      "init"
+     ],
+     [
+      "pos",
+      "dif",
+      "pos"
+     ],
+     [
+      "dif",
+      "abs",
+      "odd"
+     ],
+     [
+      "pos",
+      "dif",
+      "abs"
+     ],
+     [
+      "rev",
+      "pos"
+     ],
+     [
+      "init",
+      "dif",
+      "abs"
+     ],
+     [
+      "dif",
+      "init"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "init",
+       "dif",
+       "abs"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dif",
+       "init"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "init",
+      "dif",
+      "abs"
+     ],
+     [
+      "dif",
+      "init"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 7,
+    "dev_n": 24,
+    "invention_ops_cumulative": 129914,
+    "true_motifs_in_library": 1
+   }
+  ]
+ },
+ {
+  "world_seed": 292797425,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "sq",
+    "cs",
+    "init"
+   ],
+   [
+    "evn",
+    "rev"
+   ],
+   [
+    "dif",
+    "tl",
+    "evn"
+   ],
+   [
+    "tl",
+    "half",
+    "dbl"
+   ],
+   [
+    "pos",
+    "dif",
+    "sq"
+   ],
+   [
+    "dif",
+    "dbl",
+    "rev"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 12072,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "dif"
+      ],
+      "dev2_before": 1,
+      "dev2_after": 1,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 66676,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 2,
+    "dev_n": 24,
+    "invention_ops_cumulative": 89149,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dbl",
+      "dif"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 112835,
+    "true_motifs_in_library": 0
+   }
+  ]
+ },
+ {
+  "world_seed": 658525480,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "sq",
+    "cs",
+    "half"
+   ],
+   [
+    "cs",
+    "pos",
+    "neg"
+   ],
+   [
+    "dbl",
+    "dec"
+   ],
+   [
+    "odd",
+    "tl",
+    "srt"
+   ],
+   [
+    "odd",
+    "rev",
+    "abs"
+   ],
+   [
+    "dec",
+    "init"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "dbl",
+      "dec"
+     ],
+     [
+      "cs",
+      "pos",
+      "neg"
+     ],
+     [
+      "cs",
+      "pos"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "dec"
+      ],
+      "dev2_before": 14,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "pos",
+       "neg"
+      ],
+      "dev2_before": 14,
+      "dev2_after": 14,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "cs",
+       "pos"
+      ],
+      "dev2_before": 14,
+      "dev2_after": 14,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "dec"
+     ],
+     [
+      "cs",
+      "pos",
+      "neg"
+     ],
+     [
+      "cs",
+      "pos"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 22,
+    "dev_n": 24,
+    "invention_ops_cumulative": 20389,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "dbl",
+      "dec"
+     ],
+     [
+      "cs",
+      "pos",
+      "neg"
+     ],
+     [
+      "cs",
+      "pos"
+     ],
+     [
+      "dbl",
+      "dec",
+      "abs"
+     ],
+     [
+      "dbl",
+      "dec",
+      "dbl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "dec"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dbl",
+       "dec",
+       "abs"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dbl",
+       "dec",
+       "dbl"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 8,
+      "promoted": true
+     },
+     {
+      "cand": [
+       "dec",
+       "dbl",
+       "dec"
+      ],
+      "dev2_before": 6,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dbl",
+      "dec",
+      "abs"
+     ],
+     [
+      "dbl",
+      "dec",
+      "dbl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "dec"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 10,
+    "dev_n": 24,
+    "invention_ops_cumulative": 57066,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "dbl",
+      "dec"
+     ],
+     [
+      "cs",
+      "pos",
+      "neg"
+     ],
+     [
+      "cs",
+      "pos"
+     ],
+     [
+      "dbl",
+      "dec",
+      "abs"
+     ],
+     [
+      "dbl",
+      "dec",
+      "dbl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "dec"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "dec",
+       "dbl"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 13,
+    "dev_n": 24,
+    "invention_ops_cumulative": 95700,
+    "true_motifs_in_library": 2
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "dbl",
+      "dec"
+     ],
+     [
+      "cs",
+      "pos",
+      "neg"
+     ],
+     [
+      "cs",
+      "pos"
+     ],
+     [
+      "dbl",
+      "dec",
+      "abs"
+     ],
+     [
+      "dbl",
+      "dec",
+      "dbl"
+     ],
+     [
+      "dec",
+      "dbl",
+      "dec"
+     ],
+     [
+      "dec",
+      "dbl"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 5,
+    "dev_n": 24,
+    "invention_ops_cumulative": 116948,
+    "true_motifs_in_library": 2
+   }
+  ]
+ },
+ {
+  "world_seed": 836686698,
+  "code_sha256": "5f401883d9c1a23377f8e5c301903d62c78cf1406bfe985abcdbd891a9f86226",
+  "latent_motifs": [
+   [
+    "evn",
+    "half",
+    "inc"
+   ],
+   [
+    "inc",
+    "sq",
+    "pos"
+   ],
+   [
+    "odd",
+    "neg"
+   ],
+   [
+    "sq",
+    "init",
+    "inc"
+   ],
+   [
+    "tl",
+    "evn",
+    "dbl"
+   ],
+   [
+    "inc",
+    "pos",
+    "odd"
+   ]
+  ],
+  "lineage": [
+   {
+    "generation": "G0",
+    "parent": null,
+    "inherited_library": [
+     [
+      "neg",
+      "odd"
+     ]
+    ],
+    "candidates": [
+     {
+      "cand": [
+       "neg",
+       "odd"
+      ],
+      "dev2_before": 8,
+      "dev2_after": 8,
+      "promoted": true
+     }
+    ],
+    "promoted": [
+     [
+      "neg",
+      "odd"
+     ]
+    ],
+    "rejected": [],
+    "dev_solved": 12,
+    "dev_n": 24,
+    "invention_ops_cumulative": 30910,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G1",
+    "parent": "G0",
+    "inherited_library": [
+     [
+      "neg",
+      "odd"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 1,
+    "dev_n": 24,
+    "invention_ops_cumulative": 54203,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G2",
+    "parent": "G1",
+    "inherited_library": [
+     [
+      "neg",
+      "odd"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 78203,
+    "true_motifs_in_library": 0
+   },
+   {
+    "generation": "G3",
+    "parent": "G2",
+    "inherited_library": [
+     [
+      "neg",
+      "odd"
+     ]
+    ],
+    "candidates": [],
+    "promoted": [],
+    "rejected": [],
+    "dev_solved": 0,
+    "dev_n": 24,
+    "invention_ops_cumulative": 102203,
+    "true_motifs_in_library": 0
+   }
+  ]
+ }
+]

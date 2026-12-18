@@ -1,0 +1,12 @@
+  V6 re-executed world 541693767: identical
+  V6 re-executed world 437500867: identical
+  V6 re-executed world 1392030902: identical
+  V6 re-executed world 1274264567: identical
+VERIFY: PASS
+  tamper invented raw row       -> FAIL (good): V5 ANALYSIS.json not reproduced from raw
+  tamper edited verdict         -> FAIL (good): V5 ANALYSIS.json not reproduced from raw
+  tamper edited analysis code   -> FAIL (good): V1 code/analyze.py differs from frozen hash
+  tamper swapped seed           -> FAIL (good): V3 seeds do not derive from recorded randomness
+  tamper dropped world          -> FAIL (good): V4 missing world 3004365805
+  tamper edited prereg          -> FAIL (good): V2 PREREGISTRATION.md hash mismatch
+TAMPER: ALL DETECTED

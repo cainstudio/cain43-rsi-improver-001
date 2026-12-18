@@ -1,0 +1,16 @@
+# LA environment manifest, captured 2026-12-18T20:58:45Z
+vultr
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+7.0.0-44-generic
+CPU(s):                                  6
+Model name:                              Intel Xeon Processor (Skylake, IBRS)
+Mem:     16220794880  2540965888   610435072    10514432 13436891136 13679828992
+/dev/vda2      321545093120 82380169216 225369382912  27% /
+Python 3.14.4
+git version 2.53.0
+Docker version 29.8.0, build 88096ef
+etcd Version: 3.5.9
+wireguard-tools v1.0.20250521 - https://git.zx2c4.com/wireguard-tools/
+cryptography 46.0.5
+vultr region LAX
+ 20:58:45 up 49 min,  2 users,  load average: 1.11, 1.77, 1.51
