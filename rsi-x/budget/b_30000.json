@@ -13,6 +13,7 @@
   "GENS": 5,
   "ABLATE": 3,
   "FINAL_TASKS": 40,
+  "M_REP": 4,
   "SHARE": 0.7317664178699979,
   "PROCS": 2,
   "CLOUD_VCPU": 32,
@@ -61,24 +62,21 @@
   "4 RANDOM_SELF_MOD (unjudged)": 154276027.5,
   "5 RANDOM_STRUCTURAL": 154276027.5,
   "1 FROZEN_G0": 31200000.0,
-  "7 HUMAN_DESIGNED": 31200000.0
+  "7 HUMAN_DESIGNED": 31200000.0,
+  "P3 outcome C (m SM draws on G0)": 529586657.5,
+  "R retention (E + RSMS)": 192000000.0,
+  "R retention (other gated arms x10)": 960000000.0,
+  "8b G0_CUMULATIVE_k": 581672302.5
  },
  "plans": {
   "FULL_\u00a75 L=4": {
-   "ops": 18268017375.0,
-   "cpu_h": 185.3,
-   "box_wall_h": 126.6,
-   "box_wall_days": 5.3,
-   "cloud_wall_h": 5.8,
-   "cloud_usd": [
-    4,
-    9
-   ]
-  },
-  "FULL_\u00a75 L=6": {
-   "ops": 27402026062.5,
-   "cpu_h": 278.0,
-   "box_wall_h": 189.9,
+   "miami_sealed_cpu_h": 131.7,
+   "miami_wall_d_at_0.73x2": 3.8,
+   "miami_wall_d_at_0.95x2": 2.9,
+   "cloud_dev_cpu_h": 145.5,
+   "ops": 27321053215.0,
+   "cpu_h": 277.2,
+   "box_wall_h": 189.4,
    "box_wall_days": 7.9,
    "cloud_wall_h": 8.7,
    "cloud_usd": [
@@ -86,48 +84,79 @@
     14
    ]
   },
-  "FULL_\u00a75 L=8": {
-   "ops": 36536034750.0,
-   "cpu_h": 370.6,
-   "box_wall_h": 253.3,
-   "box_wall_days": 10.6,
-   "cloud_wall_h": 11.6,
+  "FULL_\u00a75 L=6": {
+   "miami_sealed_cpu_h": 197.5,
+   "miami_wall_d_at_0.73x2": 5.6,
+   "miami_wall_d_at_0.95x2": 4.3,
+   "cloud_dev_cpu_h": 218.2,
+   "ops": 40981579822.5,
+   "cpu_h": 415.7,
+   "box_wall_h": 284.1,
+   "box_wall_days": 11.8,
+   "cloud_wall_h": 13.0,
    "cloud_usd": [
-    7,
-    19
+    8,
+    21
+   ]
+  },
+  "FULL_\u00a75 L=8": {
+   "miami_sealed_cpu_h": 263.3,
+   "miami_wall_d_at_0.73x2": 7.5,
+   "miami_wall_d_at_0.95x2": 5.8,
+   "cloud_dev_cpu_h": 291.0,
+   "ops": 54642106430.0,
+   "cpu_h": 554.3,
+   "box_wall_h": 378.8,
+   "box_wall_days": 15.8,
+   "cloud_wall_h": 17.3,
+   "cloud_usd": [
+    11,
+    28
    ]
   },
   "CORE L=4": {
-   "ops": 4230914822.5,
-   "cpu_h": 42.9,
-   "box_wall_h": 29.3,
-   "box_wall_days": 1.2,
-   "cloud_wall_h": 2.9,
+   "miami_sealed_cpu_h": 34.3,
+   "miami_wall_d_at_0.73x2": 1.0,
+   "miami_wall_d_at_0.95x2": 0.8,
+   "cloud_dev_cpu_h": 61.5,
+   "ops": 9443950662.5,
+   "cpu_h": 95.8,
+   "box_wall_h": 65.5,
+   "box_wall_days": 2.7,
+   "cloud_wall_h": 3.0,
    "cloud_usd": [
-    1,
-    2
+    2,
+    5
    ]
   },
   "CORE L=6": {
-   "ops": 6346372233.75,
-   "cpu_h": 64.4,
-   "box_wall_h": 44.0,
-   "box_wall_days": 1.8,
-   "cloud_wall_h": 2.9,
+   "miami_sealed_cpu_h": 51.4,
+   "miami_wall_d_at_0.73x2": 1.5,
+   "miami_wall_d_at_0.95x2": 1.1,
+   "cloud_dev_cpu_h": 92.3,
+   "ops": 14165925993.75,
+   "cpu_h": 143.7,
+   "box_wall_h": 98.2,
+   "box_wall_days": 4.1,
+   "cloud_wall_h": 4.5,
    "cloud_usd": [
-    1,
-    3
+    3,
+    7
    ]
   },
   "CORE L=8": {
-   "ops": 8461829645.0,
-   "cpu_h": 85.8,
-   "box_wall_h": 58.7,
-   "box_wall_days": 2.4,
-   "cloud_wall_h": 2.9,
+   "miami_sealed_cpu_h": 68.6,
+   "miami_wall_d_at_0.73x2": 2.0,
+   "miami_wall_d_at_0.95x2": 1.5,
+   "cloud_dev_cpu_h": 123.0,
+   "ops": 18887901325.0,
+   "cpu_h": 191.6,
+   "box_wall_h": 130.9,
+   "box_wall_days": 5.5,
+   "cloud_wall_h": 6.0,
    "cloud_usd": [
-    2,
-    4
+    4,
+    10
    ]
   }
  }

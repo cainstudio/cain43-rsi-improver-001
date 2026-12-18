@@ -66,13 +66,47 @@ Per lineage, by arm (B_EVAL 30k, REPS 4; M ops): E_FULL 287 · RANDOM_SELF_MOD_S
 - The plan cannot be sized until §9 fixes REPS, batch size, B_EVAL and the lineage count from pilot variance. This table converts those choices into hours. It does not choose them.
 - Caveats: evaluation op rate and fill are unmeasured (upper bound used). Cloud per-core speed is assumed equal to this server's, which is conservative for current compute-optimised instances. Wall times exclude ITI-1, the RSX-2 probe, and the full-scale development pilot that must come first.
 
+## 6. Addendum (after the third prereg reading, T7): outcome C and G0_CUMULATIVE_k added to CORE
+
+The first version left out two arms the preregistration needs for primary endpoints: outcome C (P3; m = 4 replicate self-modification draws on the fixed parent G0 per generation, where m is an ASSUMPTION until the prereg sets it) and G0_CUMULATIVE_k (§8b; G0 with generation k's cumulative budget). Per lineage, at B_EVAL 30k: outcome C 530 M ops, G0_CUMULATIVE 582 M. At 120k: 1,106 M and 726 M. Both are now in CORE and FULL.
+
+| Plan (REPS 4) | B_EVAL | L=4 | L=6 | L=8 |
+|---|---|---|---|---|
+| CORE, this server | 30k | 2.5 d | 3.8 d | 5.0 d |
+| CORE, cloud 32 vCPU | 30k | 2.9 h | 4.1 h | 5.5 h |
+| FULL, this server | 30k | 6.6 d | 9.8 d | 13.1 d |
+| FULL, cloud 32 vCPU | 30k | 7.2 h | 10.8 h | 14.4 h |
+| CORE, this server | 120k | 4.8 d | 7.2 d | 9.5 d |
+| CORE, cloud 32 vCPU | 120k | 6.4 h | 7.9 h | 10.5 h |
+| FULL, this server | 120k | 13.8 d | 20.7 d | 27.6 d |
+| FULL, cloud 32 vCPU | 120k | 15.2 h | 22.7 h | 30.3 h |
+
+CORE roughly doubles. On a cloud box, the most expensive plan (FULL, 8 lineages, B_EVAL 120k) needs ~970 CPU-hours and is still ~USD 19–49 of compute (price assumption as in §2). Gates now run on Miami (T4). The gate's evaluation share (§3, 85–93%) then lands on Miami's 2 cores unless the gate evaluation is split: the cloud computes Y for candidate and parent on DEVELOPMENT streams, and Miami runs only the sealed-batch evaluation of the exported product strategies. That split must be costed once the gate interface is fixed: Miami at 2 × 0.73 cores could become the bottleneck.
+
+## 7. Split by machine: sealed evaluation on Miami, development work on the cloud (gate interface agreed 18 Dec)
+
+Y = improve2 from S0 with B_IMP on a development stream (cloud), then evaluation of the exported product on the sealed batch (Miami, 0aa395). Miami share = every evaluation part of every yield: gates (candidate + parent, REPS each), gate condition 3 (RSMS_k, EXTRA_SEARCH_k), **retention re-evaluation of each gated candidate on every earlier batch** (parent values cached; now in the calculator), outcome C, G0_CUMULATIVE, and the final RSX-2 evaluation of every arm. EVAL_FILL = 1.0 (upper bound: solved cells stop early, so the real share is lower; the full-scale dev pilot will measure fill). Miami wall time at 2 cores × 0.73 (measured share during ITI-1) and 2 × 0.95 (Miami otherwise idle).
+
+| Plan | B_EVAL | L | Miami sealed CPU-h | Miami wall (0.73 / 0.95) | Cloud dev CPU-h | Cloud wall (32 vCPU) |
+|---|---|---|---|---|---|---|
+| CORE | 30k | 4 | 34 | 1.0 d / 0.8 d | 62 | 3.0 h |
+| CORE | 30k | 6 | 51 | 1.5 d / 1.1 d | 92 | 4.5 h |
+| CORE | 30k | 8 | 69 | 2.0 d / 1.5 d | 123 | 6.0 h |
+| CORE | 120k | 4 | 137 | 3.9 d / 3.0 d | 62 | 6.4 h |
+| CORE | 120k | 6 | 206 | 5.9 d / 4.5 d | 92 | 9.3 h |
+| CORE | 120k | 8 | 274 | 7.8 d / 6.0 d | 123 | 12.4 h |
+| FULL | 30k | 4 | 132 | 3.8 d / 2.9 d | 146 | 8.7 h |
+| FULL | 30k | 8 | 263 | 7.5 d / 5.8 d | 291 | 17.3 h |
+| FULL | 120k | 4 | 527 | 15.0 d / 11.5 d | 146 | 21.0 h |
+| FULL | 120k | 8 | 1,053 | 30.1 d / 23.1 d | 291 | 42.0 h |
+
+**Reading.** With sealed evaluation kept on Miami, Miami is the bottleneck in every plan: 53–78% of all compute is sealed evaluation (at fill 1.0). Also, gates are sequential per lineage: generation k+1 waits for Miami's gate k. Cloud wall times above assume no waiting, so the real campaign wall time ≈ Miami's. CORE at B_EVAL 30k fits in 1–2 days on Miami. CORE at 120k (6–8 days), and FULL at 120k (12–30 days), do not fit comfortably.
+Options, to be decided by the owner and 0aa395 after the pilot measures fill and variance (not by c35cd0 or da6199): (a) fewer REPS or lineages, if the pilot's power allows; (b) B_EVAL 30k for gates, 120k only for FINAL; (c) a sealed evaluator on the cloud under 0aa395's own commitment and access log. (c) needs the owner's and 0aa395's explicit approval, because it breaks the agreed "nothing sealed on the cloud" rule.
+
+**Correction (from da6199's floor-analog smoke test, engine/floor_analog.py 0c0f7a5):** at a toy budget (B = 300), measured fill was **2.67**: per-instance fixed costs, or overrun past the budget check, let ops exceed the nominal budget. So `EVAL_FILL = 1.0` is **not** a guaranteed upper bound. The sealed-evaluation figures in §3–§7 can be too low, by an unknown factor at 30k/120k. The overrun share should shrink as the budget grows, but this is unmeasured. Treat every Miami figure as provisional until the pilot measures fill at 30k and 120k; then re-run `budget.py EVAL_FILL=<measured>`.
+
 ---
-**Review and publication note (da6199, 18 Dec 2026):** written by session c35cd0 and published unchanged above this line. Checked:
-- the calculator reproduces the tables, e.g. CORE L=8: 85.8 CPU-h, 2.4 days here;
-- only cost fields of ITI-1's build logs were used.
-
-c35cd0 disclosed that it printed 3 rows of an ITI-1 development build log while checking field names, and reports nothing from them. ITI-1's held-out data are sealed, not in those logs.
-
-Its saving (1) is implemented: `make_yield_gate(..., memo=)` in `engine/campaign.py`. A test shows memoised and fresh gate decisions are identical.
-
-This is a **budget, not a measurement of any result**. REPS, batch size, B_EVAL and lineage count are fixed in prereg §9 from the full-scale pilot's variance, not from this table. Renting a cloud machine is the project owner's decision.
+**Review and publication note (da6199, 18 Dec 2026; replaces the note on the earlier version):** written by session c35cd0 and published unchanged above this line. The earlier version (e2aa2e0) lacked §6, §7 and the fill correction; it stays in git history.
+- **All figures for the origin server ("Miami") are PROVISIONAL.** Fill at 30k and 120k is unmeasured, and the toy test showed fill can exceed 1.0. The full-scale development pilot (`engine/pilot_full.py`, `engine/floor_analog.py`) will measure it.
+- **Option (b) in §7, B_EVAL 30k for gates, is dropped.** RSX-2 and the A2 batches keep only tasks not reachable at 30k, so at 30k the parent probably sits at a floor of about 0 and the gate cannot separate candidates. 0aa395 withdrew it. Gates use the FINAL budget (120k) unless the development floor analog shows a usable 30k solve rate (fewer than 8 analog tasks is reported UNDERPOWERED).
+- This is a **budget, not a measurement of any result**. REPS, batch size, B_EVAL and the lineage count are fixed in preregistration §9 from the pilot. Option (c), sealed evaluation on the cloud, needs the project owner's and 0aa395's explicit approval.

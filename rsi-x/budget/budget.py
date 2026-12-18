@@ -26,6 +26,7 @@ P = dict(
     B_EVAL=30_000,                      # ASSUMPTION: ITI-1 B_EVAL; RSX-2 reach criterion is 120,000 (run with B_EVAL=120000)
     EVAL_FILL=1.0,                      # ASSUMPTION: fraction of eval budget used per cell (1.0 = upper bound; ITI-1 eval not yet measured)
     GENS=5, ABLATE=3, FINAL_TASKS=40,   # ASSUMPTION: G1..G5; number of new mechanisms to ablate; RSX-2 final size
+    M_REP=4,                            # ASSUMPTION: outcome C replicate SM draws per generation (prereg R1 "m", not yet set)
     SHARE=st.mean(core_share),          # measured: CPU-s per wall-s per process during ITI-1 (2 procs + other load)
     PROCS=2,                            # this box: 2 cores, one heavy job
     CLOUD_VCPU=32, PRICE_LO=0.02, PRICE_HI=0.05,   # ASSUMPTION: cloud vCPU count, USD per vCPU-hour (check the provider)
@@ -35,6 +36,8 @@ for a in sys.argv[1:]:
 
 def Y():      # one yield measurement: improve from S0 with B_IMP, evaluate product (S0's own score cached per batch)
     return P["B_IMP"] + P["Y_TASKS"] * P["Y_SEEDS"] * P["B_EVAL"] * P["EVAL_FILL"]
+def Y_EVAL():  # the sealed-evaluation part of one yield measurement
+    return P["Y_TASKS"] * P["Y_SEEDS"] * P["B_EVAL"] * P["EVAL_FILL"]
 def gen_full(cands=None):   # improve + self-mod + gate (candidate and parent, REPS each)
     c = P["CANDS"] if cands is None else cands
     return P["IMPROVE"] + c * P["META_PER_CAND"] + 2 * P["REPS"] * Y()
@@ -43,7 +46,8 @@ def final_eval():           # one improver's yield on RSX-2, REPS streams
 
 G = P["GENS"]; selfmod_E = G * P["CANDS"] * P["META_PER_CAND"]
 # per lineage, ops for each §5 arm (G1..G5 plus its final RSX-2 evaluation)
-arms = {
+arms = (# ARMS-BEGIN
+{
  "12 E_FULL":                         G * gen_full() + final_eval(),
  "4s RANDOM_SELF_MOD_SELECTED":       G * gen_full() + final_eval(),
  "11 COMPONENT_ONLY_<c> x5":          5 * (G * gen_full() + final_eval()),
@@ -59,9 +63,20 @@ arms = {
  "5 RANDOM_STRUCTURAL":               G * (P["IMPROVE"] + P["REPS"] * Y()) + final_eval(),
  "1 FROZEN_G0":                       final_eval(),
  "7 HUMAN_DESIGNED":                  final_eval(),
+ # added after the third prereg reading (T7): P3's outcome C and §8b's G0_CUMULATIVE_k
+ "P3 outcome C (m SM draws on G0)":   G * P["M_REP"] * (P["CANDS"] * P["META_PER_CAND"] + P["REPS"] * Y()),
+ "R retention (E + RSMS)":            2 * sum((k - 1) * P["REPS"] * Y_EVAL() for k in range(1, G + 1)),
+ "R retention (other gated arms x10)": 10 * sum((k - 1) * P["REPS"] * Y_EVAL() for k in range(1, G + 1)),
+ "8b G0_CUMULATIVE_k":                sum(P["REPS"] * (Y() + k * (P["IMPROVE"] + P["CANDS"] * P["META_PER_CAND"])) for k in range(1, G + 1)),
 }
-core = ["12 E_FULL", "4s RANDOM_SELF_MOD_SELECTED", "6 EXTRA_SEARCH (per gen, gate 3)", "3 ONE_SHOT_POOLED", "1 FROZEN_G0", "7 HUMAN_DESIGNED", "2 PREV_GEN_UNMODIFIED"]
+# ARMS-END
+)
+core = ["R retention (E + RSMS)", "P3 outcome C (m SM draws on G0)", "8b G0_CUMULATIVE_k", "12 E_FULL", "4s RANDOM_SELF_MOD_SELECTED", "6 EXTRA_SEARCH (per gen, gate 3)", "3 ONE_SHOT_POOLED", "1 FROZEN_G0", "7 HUMAN_DESIGNED", "2 PREV_GEN_UNMODIFIED"]
 cpu_h = lambda ops: ops / P["RATE"] / 3600
+_fill = P["EVAL_FILL"]; P["EVAL_FILL"] = 0.0
+G_ = G
+arms_dev = {k: v for k, v in eval(compile(open(__file__).read().split("# ARMS-BEGIN")[1].split("# ARMS-END")[0], "arms", "eval")).items()}
+P["EVAL_FILL"] = _fill
 box_wall_h = lambda ops: cpu_h(ops) / (P["PROCS"] * P["SHARE"])
 out = {"params": P, "measured": {"rate_each": rate, "improve_each": imp, "meta_per_gen_each": meta, "core_share_each": core_share},
        "per_gen_ops": {"Y": Y(), "gen_full": gen_full(), "of_which_gate": 2 * P["REPS"] * Y()},
@@ -72,7 +87,11 @@ for name, keys in (("FULL_§5", list(arms)), ("CORE", core)):
         ops = per_l * L; ch = cpu_h(ops)
         crit = cpu_h(G * gen_full() + final_eval())          # longest single chain: one lineage of one self-modifying arm (gens are sequential)
         cloud_wall = max(ch / P["CLOUD_VCPU"], crit)        # uncontended cloud cores at this box's per-core op rate
-        out["plans"][f"{name} L={L}"] = {"ops": ops, "cpu_h": round(ch, 1), "box_wall_h": round(box_wall_h(ops), 1),
+        miami = (per_l - sum(arms_dev[k] for k in keys)) * L
+        mh = cpu_h(miami)
+        out["plans"][f"{name} L={L}"] = {"miami_sealed_cpu_h": round(mh, 1),
+            "miami_wall_d_at_0.73x2": round(mh / (2 * 0.73) / 24, 1), "miami_wall_d_at_0.95x2": round(mh / (2 * 0.95) / 24, 1),
+            "cloud_dev_cpu_h": round(ch - mh, 1),"ops": ops, "cpu_h": round(ch, 1), "box_wall_h": round(box_wall_h(ops), 1),
             "box_wall_days": round(box_wall_h(ops) / 24, 1), "cloud_wall_h": round(cloud_wall, 1),
             "cloud_usd": [round(ch * P["PRICE_LO"]), round(ch * P["PRICE_HI"])]}
 json.dump(out, sys.stdout, indent=1, default=float)
