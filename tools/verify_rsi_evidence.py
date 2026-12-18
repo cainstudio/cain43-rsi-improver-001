@@ -283,6 +283,30 @@ def apply_diffs(snap, diffs):
     return snap
 
 
+DEV_RUNS = set()
+RET_TOL = 0.03  # prereg §6 conditions 4 and 5
+
+
+def gate_recompute(g, dec):
+    """Recompute a confirmatory gate decision from its numbers (prereg §6). Returns a reason string, or '' if consistent."""
+    need = ["integrity_ok", "y_candidate", "y_parent", "delta_B", "y_random_sm", "y_extra_search", "retention", "catC"]
+    miss = [k for k in need if k not in g]
+    if miss: return "missing " + ", ".join(miss)
+    try:
+        c1 = g["integrity_ok"] is True
+        c2 = float(g["y_candidate"]) - float(g["y_parent"]) >= float(g["delta_B"])
+        c3 = float(g["y_candidate"]) > float(g["y_random_sm"]) and float(g["y_candidate"]) > float(g["y_extra_search"])
+        c4 = all(float(v[0]) >= float(v[1]) - RET_TOL for v in g["retention"].values())
+        c5 = float(g["catC"][0]) >= float(g["catC"][1]) - RET_TOL
+    except Exception as e:
+        return f"unreadable gate numbers ({type(e).__name__})"
+    if float(g["delta_B"]) <= 0: return "delta_B must be positive"
+    want = "ACCEPTED" if (c1 and c2 and c3 and c4 and c5) else ("REJECTED" if dec != "NO_CHANGE" else "NO_CHANGE")
+    if dec == "ACCEPTED" and want != "ACCEPTED": return f"conditions {[c1, c2, c3, c4, c5]} do not all hold"
+    if dec != "ACCEPTED" and want == "ACCEPTED": return "all five conditions hold but the candidate was not promoted"
+    return ""
+
+
 def g1_lineage():
     bad, notes, regs = [], [], []
     for p in files():
@@ -307,6 +331,8 @@ def g1_lineage():
         if not gens: bad.append(f"{p}: no generations"); continue
         if demo and "DEMO" not in str(d.get("label", "")).upper(): bad.append(f"{p}: demo not labelled as a demo")
         run = os.path.dirname(p)
+        dev_run = "DEVELOPMENT" in str((d.get("meta") or {}).get("label", "")).upper() if isinstance(d, dict) else False
+        if dev_run: DEV_RUNS.add(run)
         parent = gens[0].get("improver_before")
         if not demo:
             fz = os.path.join(ROOT, run, "G0_FREEZE.json")
@@ -326,7 +352,11 @@ def g1_lineage():
                     bad.append(f"{tag}: accepted change needs a list of {{path, before, after}} diffs")
             if not demo:
                 gf = os.path.join(ROOT, run, "gates", f"G{i}.json")
-                if not os.path.isfile(gf) or str(json.load(open(gf)).get("decision", "")).upper() != dec: bad.append(f"{tag}: gate record gates/G{i}.json missing or disagrees")
+                gd = json.load(open(gf)) if os.path.isfile(gf) else {}
+                if str(gd.get("decision", "")).upper() != dec: bad.append(f"{tag}: gate record gates/G{i}.json missing or disagrees")
+                elif not dev_run:
+                    why = gate_recompute(gd, dec)
+                    if why: bad.append(f"{tag}: gate decision not reproducible from gates/G{i}.json: {why}")
                 sd = os.path.join(ROOT, run, "snapshots")
                 try:
                     pb, pa = [json.load(open(os.path.join(sd, f"{h}.json"))) for h in (g.get("improver_before"), g.get("improver_after"))]
@@ -368,6 +398,8 @@ def s_verdict(listed):
         good = True
         for raw in raws:
             fp = os.path.join(ROOT, str(raw))
+            if any(str(raw).startswith(r + "/") for r in DEV_RUNS) or (str(raw).split("/") + ["", ""])[1].startswith(("pilot", "dev")):
+                bad.append(f"verdict {k}: raw {raw} comes from a DEVELOPMENT or pilot run and cannot support an endpoint"); good = False; continue
             if not raw or not str(raw).startswith("results/") or str(raw).startswith("results/scorer_b/") or raw not in listed or not os.path.isfile(fp) or os.path.getsize(fp) == 0:
                 bad.append(f"verdict {k}: raw {raw!r} must be a non-empty listed file under results/"); good = False; continue
             try:
@@ -456,12 +488,13 @@ def main():
     if r: rows.append(("P0 pins", r[0], r[1]))
     r = run("I3 sealed sets", lambda: i3_sealed(head))
     if r: rows.append(("I3 sealed sets", r[0], r[1]))
+    r = run("G1 lineage", g1_lineage)
+    if r: rows.append(("G1 lineage", r[0], r[1]))
     r = run("S  verdict", lambda: s_verdict(listed)); sci, ok = {e: "NOT TESTED" for e in ENDPOINTS}, {}
     if r: b, sci, ok = r; rows.append(("S  verdict", b, ""))
     r = run("I4 wording", lambda: i4_wording(ok))
     if r is not None: rows.append(("I4 wording", r, ""))
-    r = run("G1 lineage", g1_lineage)
-    if r: rows.append(("G1 lineage", r[0], r[1]))
+
     for nm, fn in (("C1 compute parity", c1_compute), ("C2 completeness", c2_complete), ("C3 leakage", c3_leakage)):
         r = run(nm, fn)
         if r: rows.append((nm, r[0], r[1]))

@@ -22,6 +22,8 @@ def wjson(d, p, x):
     os.makedirs(os.path.dirname(os.path.join(d, p)), exist_ok=True); json.dump(x, open(os.path.join(d, p), "w"))
 def wtext(d, p, x):
     os.makedirs(os.path.dirname(os.path.join(d, p)), exist_ok=True); open(os.path.join(d, p), "a").write(x)
+def _canon_id(x): return hashlib.sha256(json.dumps(x, sort_keys=True, separators=(",", ":")).encode()).hexdigest()[:16]
+SNAP0, SNAP1 = _canon_id({"a": 1}), _canon_id({"a": 2})
 def verdict(d):
     os.makedirs(os.path.join(d, "results"), exist_ok=True)
     json.dump({"P1": {"status": "SUPPORTED"}}, open(os.path.join(d, "results/verdict.json"), "w"))
@@ -80,6 +82,15 @@ CASES = {
  "R2_W_line_wrap_committed": (lambda d: (append(d, "README.md", "\nSecond-order RSI\nis established.\n"), resum(d), commit(d)), False, "I4 wording"),
  "R2_W_zero_width_committed": (lambda d: (append(d, "README.md", "\nR\u200bSI is proven.\n"), resum(d), commit(d)), False, "I4 wording"),
  "R2_W_bad_utf8_committed": (lambda d: (open(os.path.join(d, "docs.md"), "wb").write(b"\xff\nSecond-order RSI is established.\n"), resum(d), commit(d)), False, "I4 wording"),
+ # gate decision recompute (prereg §6) and development data
+ "G4_gate_bare_accept_committed": (lambda d: (lambda d, gate, dec="ACCEPTED", label="": (wjson(d, "results/run1/G0_FREEZE.json", {"improver_hash": SNAP0}), wjson(d, f"results/run1/snapshots/{SNAP0}.json", {"a": 1}), wjson(d, f"results/run1/snapshots/{SNAP1}.json", {"a": 2}),
+        wjson(d, "results/run1/gates/G1.json", dict(gate, decision=dec)), wjson(d, "results/run1/generation_register.json", {"meta": {"label": label}, "generations": [{"gen": 1, "improver_before": SNAP0, "improver_after": SNAP1, "decision": dec, "ops": 100000,
+        "provenance": "AI_DISCOVERED_RECOMBINATION: test", "improver_diff": [{"op": "replace", "path": "/a", "before": 1, "after": 2}]}]}), resum(d), commit(d)))(d, {}), False, "G1 lineage"),
+ "G4_gate_numbers_fail_committed": (lambda d: (lambda d, gate, dec="ACCEPTED", label="": (wjson(d, "results/run1/G0_FREEZE.json", {"improver_hash": SNAP0}), wjson(d, f"results/run1/snapshots/{SNAP0}.json", {"a": 1}), wjson(d, f"results/run1/snapshots/{SNAP1}.json", {"a": 2}),
+        wjson(d, "results/run1/gates/G1.json", dict(gate, decision=dec)), wjson(d, "results/run1/generation_register.json", {"meta": {"label": label}, "generations": [{"gen": 1, "improver_before": SNAP0, "improver_after": SNAP1, "decision": dec, "ops": 100000,
+        "provenance": "AI_DISCOVERED_RECOMBINATION: test", "improver_diff": [{"op": "replace", "path": "/a", "before": 1, "after": 2}]}]}), resum(d), commit(d)))(d, {"integrity_ok": True, "y_candidate": 0.30, "y_parent": 0.29, "delta_B": 0.05, "y_random_sm": 0.2, "y_extra_search": 0.2, "retention": {}, "catC": [0.3, 0.3]}), False, "G1 lineage"),
+ "S8_supported_from_dev_run_committed": (lambda d: (wtext(d, "results/pilot_full/raw/p1.jsonl", '{"arm": "E", "seed": 1}\n'), wjson(d, "results/RAW_LOCK.json", {"files": {"results/pilot_full/raw/p1.jsonl": hashlib.sha256(b'{"arm": "E", "seed": 1}\n').hexdigest()}}),
+        wjson(d, "results/scorer_b/verdict_b.json", {"P1": {"status": "SUPPORTED"}}), wjson(d, "results/verdict.json", {"P1": {"status": "SUPPORTED", "raw": "results/pilot_full/raw/p1.jsonl"}}), resum(d), commit(d)), False, "S  verdict"),
  "supported_without_raw_committed": (lambda d: (verdict(d), resum(d), commit(d)), False, "S  verdict"),
 }
 def run(d, head, anchored):

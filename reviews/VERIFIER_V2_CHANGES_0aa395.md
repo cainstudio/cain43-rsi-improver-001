@@ -33,3 +33,11 @@ Tamper matrix at this commit: clean control plus 41 forgeries, 42/42.
 3. **Exclusion rule ids and planned seeds** are read from the package. They should come from the frozen preregistration.
 4. **Wording:** scare quotes, a negation elsewhere in the sentence, a noun–verb gap over 40 characters, and URL-encoded badges. The better design is a status block in the README that the verifier generates, with any free-text level claim outside it failing.
 5. **Running the package's own verifier is not trustworthy.** Fetch `tools/verify_rsi_evidence.py` from a commit you got from outside the package, and compare its sha256 with one published elsewhere.
+
+## v2.2: gate recompute and development data (closes round-2 G4 and part of S7)
+
+- **Gate recompute.** In a confirmatory run (a register whose meta label is not DEVELOPMENT), each `gates/G<k>.json` must carry the numbers behind its decision: `integrity_ok`, `y_candidate`, `y_parent`, `delta_B`, `y_random_sm`, `y_extra_search`, `retention` {batch: [candidate, parent]} and `catC` [candidate, parent]. The verifier recomputes the five conditions of prereg §6, with a 0.03 retention and category-C tolerance. A decision that does not follow from its numbers fails, in either direction.
+- **Development data cannot support an endpoint.** Raw files from a run labelled DEVELOPMENT, or from `results/pilot*` or `results/dev*`, are rejected as the raw behind a SUPPORTED status.
+- Still open: invented raw rows that are internally consistent (needs re-execution audit), and δ_B pinned from the frozen preregistration rather than read from the gate file.
+
+Tamper matrix: 55/55.
