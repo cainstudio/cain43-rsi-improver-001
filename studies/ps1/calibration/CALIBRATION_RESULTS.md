@@ -14,13 +14,25 @@ Kind: **calibration / development** (lineage ids `calib*`, which by design are n
 
 The pre-fix lineage (`calib-1_PRE_FIX.json`) ran before two runner bugs were fixed (see README). It is kept for the record and is not comparable.
 
-## Diagnosis (mechanism, observed)
-The meta-improver's inner judge scores an improver by how much **that improver gains on its own improvement rounds**. The hypothesis it picks most often, `H1_margin_blocks_gains` (set the acceptance margin to 0), raises that inner score by up to about 2× (for example 4.1 → 8.1), because the improver then accepts more edits. The outer gate measures what actually matters, the **solve rate of the solver** the edited improver produces. On that measure the change is neutral or harmful.
+## Diagnosis (corrected 18 Dec 2026, same day)
+*An earlier version of this section, in commit `978e648`, said the inner judge rewards an improver for "accepting more edits". **That was wrong.** Reading `engine/improver3.py` shows the judge does measure the product solver, just on a different, much smaller sample.*
 
-**In short, the meta-level objective is a proxy that the meta-improver can raise without improving the thing the gate measures.** This is the same shape as LIB-1's permissive promotion gate, one level up: an evaluation signal that rewards accepting changes rather than useful changes.
+| | Inner judge (`improve_meta3`, same as `improve_meta2(crn=True)`) | Outer gate (`exp1.gate`) |
+|---|---|---|
+| Improvement round | 1 round from S0, cap **250k** ops (`META_ROUND_CAP`), **one fixed seed** shared by all candidates | 1 round from S0, cap **400k** ops (`ROUND_CAP`), a fresh seed for each of **2** replicates |
+| Evaluation | **12** judge instances; score = solves + 0.25 × (1 − ops share) | **48** fresh IN instances; solve rate only |
+| Selection | best of 4 or more candidates, strict `>` | one candidate vs its parent; accept iff mean difference ≥ 0.03 |
+
+Observed: 11 candidates won on the judge, with gains of about +1 to +4 solved judge instances out of 12. None of them gained on the gate (mean differences −0.167 to 0.0).
+
+Two explanations fit and **this calibration cannot separate them**:
+- **(a) Selection on a small single-seed sample (winner's curse).** The best of several noisy 12-instance scores regresses to zero on fresh instances and seeds.
+- **(b) Setting mismatch.** A change that helps under a 250k cap and the efficiency term need not help under a 400k cap scored on solves only.
+
+Both say the same thing about design: **the meta-improver's acceptance test is not a reliable predictor of the gate's estimand.** This matches the LIB-1 lesson one level up: a weak acceptance test lets changes through that do not survive an independent evaluation.
 
 ## Decision and what it implies
 - **Confirmatory campaign not run.** With 0 promotions in 18 gated attempts, every final arm would equal G0, and the preregistered L2/L3 contrasts would be degenerate nulls. Spending confirmatory seeds on a design that calibration shows cannot answer its question would add no information. This is a pre-freeze design decision, not an excluded result: nothing was frozen and no confirmatory seed was drawn.
-- **Next design change (proposal, not run):** score meta-candidates with the gate's own estimand (the downstream solve rate of the improver's output on separate instances), not the improver's inner gain. Raise gate power: with δ_G 0.03, 2 replicates and 48 instances, the per-replicate SD of about 0.05–0.10 makes real gains of about 0.03 nearly undetectable (see `rsi-x/gate_null_sim_LA_b731b1.json` for the gate's operating characteristics).
+- **Next design change (proposal, not run):** make the meta-judge estimate the gate's own estimand: the same round cap, solve rate only, several seeds, and more instances. Then test (a) against (b) directly by re-judging the 11 judge winners under gate settings with fresh seeds. Raise gate power: with δ_G 0.03, 2 replicates and 48 instances, the per-replicate SD of about 0.05–0.10 makes real gains of about 0.03 nearly undetectable (see `rsi-x/gate_null_sim_LA_b731b1.json` for the gate's operating characteristics).
 
 **Status:** L2 improver improvement NOT ESTABLISHED · L3 second-order NOT ESTABLISHED · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.
