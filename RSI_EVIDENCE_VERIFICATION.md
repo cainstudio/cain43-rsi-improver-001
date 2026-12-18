@@ -7,7 +7,7 @@
 ```bash
 git clone https://github.com/cainstudio/cain43-rsi-improver-001 && cd cain43-rsi-improver-001
 python3 -I tools/verify_rsi_evidence.py --expect-commit <commit you took from outside this repository>
-python3 -I tools/rsi_evidence_tamper_matrix.py    # clean control + 54 forgeries, each must be caught
+python3 -I tools/rsi_evidence_tamper_matrix.py    # clean control + 55 forgeries, each must be caught
 ```
 
 | Check | What it catches |
@@ -26,4 +26,4 @@ python3 -I tools/rsi_evidence_tamper_matrix.py    # clean control + 54 forgeries
 
 **What a PASS means.** It means only that the evidence package is complete, consistent and anchored to the commit you gave. It does not mean any RSI hypothesis is true. The engine demo in `engine/demo/` is an engineering demonstration on development tasks, not evidence.
 
-**Tamper matrix**, measured on a fresh clone (2 vCPU): 55/55. The clean control passes. Sixteen forgeries are each caught by the intended check, including eight committed together with a regenerated manifest and caught by content rules alone, without the anchor.
+**Tamper matrix**, measured on a fresh clone (2 vCPU): 56/56. The clean control passes. Sixteen forgeries are each caught by the intended check, including eight committed together with a regenerated manifest and caught by content rules alone, without the anchor.

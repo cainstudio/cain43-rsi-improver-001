@@ -289,15 +289,22 @@ RET_TOL = 0.03  # prereg §6 conditions 4 and 5
 
 def gate_recompute(g, dec):
     """Recompute a confirmatory gate decision from its numbers (prereg §6). Returns a reason string, or '' if consistent."""
+    if isinstance(g.get("evidence"), dict): g = dict(g["evidence"], decision=g.get("decision"))  # split_gate decision.json layout
+    def m(x):  # per-rep lists are averaged (mean over reps), as the split gate does
+        if isinstance(x, list):
+            if not x: raise ValueError("empty rep list")
+            return sum(float(v) for v in x) / len(x)
+        return float(x)
     need = ["integrity_ok", "y_candidate", "y_parent", "delta_B", "y_random_sm", "y_extra_search", "retention", "catC"]
     miss = [k for k in need if k not in g]
     if miss: return "missing " + ", ".join(miss)
     try:
         c1 = g["integrity_ok"] is True
-        c2 = float(g["y_candidate"]) - float(g["y_parent"]) >= float(g["delta_B"])
-        c3 = float(g["y_candidate"]) > float(g["y_random_sm"]) and float(g["y_candidate"]) > float(g["y_extra_search"])
-        c4 = all(float(v[0]) >= float(v[1]) - RET_TOL for v in g["retention"].values())
-        c5 = float(g["catC"][0]) >= float(g["catC"][1]) - RET_TOL
+        yc = m(g["y_candidate"])
+        c2 = yc - m(g["y_parent"]) >= float(g["delta_B"]) - 1e-12
+        c3 = yc > m(g["y_random_sm"]) and yc > m(g["y_extra_search"])  # "beats" = strictly higher mean Y on batch k
+        c4 = all(m(v[0]) >= m(v[1]) - RET_TOL - 1e-12 for v in g["retention"].values())
+        c5 = m(g["catC"][0]) >= m(g["catC"][1]) - RET_TOL - 1e-12
     except Exception as e:
         return f"unreadable gate numbers ({type(e).__name__})"
     if float(g["delta_B"]) <= 0: return "delta_B must be positive"
