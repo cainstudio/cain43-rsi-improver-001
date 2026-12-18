@@ -1,0 +1,10 @@
+{"task": "alg_alt_sum", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_clipped_rec_sum", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_horner_poly", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_mod_prod", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_poly_drawdown", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_prefix_poly", "budget": 30000, "old": ["solved", "solved", "solved"], "dsl_only": ["budget", "budget", "budget"], "old_reach": true, "dsl_reach": false}
+{"task": "alg_prefix_shifted_max", "budget": 30000, "old": ["solved", "solved", "solved"], "dsl_only": ["budget", "budget", "budget"], "old_reach": true, "dsl_reach": false}
+{"task": "alg_sum_all", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["solved", "solved", "solved"], "old_reach": false, "dsl_reach": true}
+{"task": "alg_sum_sq_diff", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
+{"task": "alg_weighted_sum", "budget": 30000, "old": ["budget", "budget", "budget"], "dsl_only": ["budget", "budget", "budget"], "old_reach": false, "dsl_reach": false}
