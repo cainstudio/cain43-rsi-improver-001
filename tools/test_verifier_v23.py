@@ -83,27 +83,31 @@ def lineage(d, gate):
         "provenance": "AI_DISCOVERED_RECOMBINATION: synthetic", "improver_diff": [{"op": "replace", "path": "/a", "before": 1, "after": 2}]}]})
 
 
-def build(d, freeze=True, data_with_freeze=False, gate=GATE_OK, lock_time=T_LOCK, exclusions=None, manifest_planned=None, n_rows=N_CELLS):
+def build(d, freeze=True, data_with_freeze=False, gate=GATE_OK, lock_time=T_LOCK, exclusions=None, manifest_planned=None, n_rows=N_CELLS, rows=None):
     if freeze: frozen(d)
     if freeze and not data_with_freeze: commit(d, T_FREEZE, "freeze")
     lineage(d, gate)
     wjson(d, f"{RUN}/seed_manifest.json", {"planned": manifest_planned or [["E_FULL", str(i)] for i in range(N_CELLS)]})
     if exclusions is not None: wjson(d, f"{RUN}/exclusions.json", exclusions)
     commit(d, T_DATA, "data")
-    write_raw(d, [row(i) for i in range(n_rows)])
+    write_raw(d, rows or [row(i) for i in range(n_rows)])
     commit(d, lock_time, "raw lock")
 
 
-def sampled(d):
-    lock_sha = hashlib.sha256(open(os.path.join(d, "results/RAW_LOCK.json"), "rb").read()).hexdigest()
-    k = max(8, -(-int(0.2 * N_CELLS * 10) // 10))
-    return V.audit_sample(RANDOMNESS, lock_sha, [f"c{i:03d}" for i in range(N_CELLS)], k)
+def lock_sha_of(rows):
+    raw = "".join(json.dumps(r) + "\n" for r in rows).encode()
+    lock = {"files": {f"{RUN}/raw/cells.jsonl": hashlib.sha256(raw).hexdigest()}}
+    return hashlib.sha256(json.dumps(lock, indent=1).encode()).hexdigest()
 
 
-def forge(d, pick_sampled):
-    s = set(sampled(d)); ids = [i for i in range(N_CELLS) if (f"c{i:03d}" in s) == pick_sampled]
-    rows = [row(i) for i in range(N_CELLS)]; rows[ids[0]]["ops"] += 1  # forged op count
-    write_raw(d, rows); commit(d, T_LOCK + 10, "rewrite raw and lock consistently")
+def forged_rows(pick_sampled):
+    """A forger alters one row BEFORE locking (the beacon does not exist yet). Find a cell whose forgery
+    lands inside (or outside) the sample that the final lock produces."""
+    for i in range(N_CELLS):
+        rows = [row(j) for j in range(N_CELLS)]; rows[i]["ops"] += 1
+        pick = V.audit_sample(RANDOMNESS, lock_sha_of(rows), [r["cell_id"] for r in rows], 8)
+        if (rows[i]["cell_id"] in pick) == pick_sampled: return rows
+    raise RuntimeError("no suitable cell")
 
 
 def beacon(td, **over):
@@ -136,12 +140,18 @@ def honest_package_passes(d, td):
 
 @case
 def forged_row_in_sampled_cell_fails(d, td):
-    build(d); forge(d, True); r = verify(d, td)
+    build(d, rows=forged_rows(True)); r = verify(d, td)
+    return st(r, "A1 audit") == "FAIL", f"A1={st(r, 'A1 audit')}"
+
+@case
+def relocked_after_first_lock_fails(d, td):
+    build(d); rows = [row(i) for i in range(N_CELLS)]; rows[0]["ops"] += 1
+    write_raw(d, rows); commit(d, T_LOCK + 10, "rewrite raw and lock consistently"); r = verify(d, td)
     return st(r, "A1 audit") == "FAIL", f"A1={st(r, 'A1 audit')}"
 
 @case
 def forged_row_in_unsampled_cell_passes_LIMITATION(d, td):
-    build(d); forge(d, False); r = verify(d, td)
+    build(d, rows=forged_rows(False)); r = verify(d, td)
     return st(r, "A1 audit") == "PASS", f"A1={st(r, 'A1 audit')} (expected: sampling cannot see every cell; P(detect 1)={r['audit'].get('p_detect_1_forged')})"
 
 @case

@@ -420,6 +420,8 @@ def a1_audit(beacon_path, reexec, timeout):
         except Exception: bad.append("the package's results/AUDIT_BEACON.json is unreadable")
     lc = _first_add("results/RAW_LOCK.json") if HAS_GIT else ""
     if not lc: bad.append("RAW_LOCK.json is not committed")
+    elif git("show", f"{lc}:results/RAW_LOCK.json", text=False)[1] != open(lp, "rb").read():
+        bad.append(f"RAW_LOCK.json changed after it was first committed at {lc[:12]} (re-locking lets a forger move the sample)")
     else:
         t_lock = int(git("show", "-s", "--format=%ct", lc)[1].strip() or 0)
         if t_lock >= _drand_time(a, a["drand_round"]): bad.append("RAW_LOCK was committed at or after the beacon round was published (data could be chosen knowing the sample)")
