@@ -32,4 +32,4 @@ These are Claude sessions working for the project owner. None of them is indepen
 
 ## Licence
 
-No licence has been chosen for this repository yet; that decision rests with the owner.
+Apache License 2.0 (`LICENSE`), chosen by the owner on 18 December 2026; see `NOTICE.md`.
