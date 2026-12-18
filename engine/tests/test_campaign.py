@@ -9,7 +9,8 @@ R.CFG.update({"B_DEV": 2000, "N_INST": 3, "ROUND_CAP": 40_000, "META_ROUND_CAP":
 from cain.ksr81r import domains as D
 from cain.meta_v3 import runner as RN
 import strategy as ST, meta as MT
-import improver2 as I2, campaign as CP
+import improver2 as I2, campaign as CP, improver_metrics as IM
+LOGROOT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(os.getcwd(), '_test_campaign_logs')
 tasks = R.dev_tasks(D, RN)
 fails = 0
 
@@ -34,9 +35,21 @@ for name, pattern in (("accept-all", [True] * 4), ("reject-all", [False] * 4), (
     calls = []
     def gate(C, P, g, S_g, pattern=pattern):
         calls.append(g); ctx.ops += 1               # gate evaluation is charged
+        ctx.log.write(json.dumps({"tag": "GATE_MARKER", "g": g}) + "\n")
         return {"accept": pattern[g - 1], "evidence": {"forced": pattern[g - 1]}}
     I0 = I2.G0_genome(MT); I0["SM"]["space"] = "params+structure"
-    reg, S, I = CP.run_lineage(ctx, copy.deepcopy(ST.G0), I0, 4, gate, R, MT, ST, random.Random(1))
+    ld = os.path.join(LOGROOT, name); os.makedirs(ld, exist_ok=True)
+    reg, S, I = CP.run_lineage(ctx, copy.deepcopy(ST.G0), I0, 4, gate, R, MT, ST, random.Random(1), log_dir=ld)
+    import hashlib
+    h = lambda f: hashlib.sha256(open(os.path.join(ld, f), "rb").read()).hexdigest()
+    check(f"{name}: per-generation improver and gate logs kept, hashes match the files",
+          all(h(r["log_file"]) == r["log_sha256"] and h(r["gate_log_file"]) == r["gate_log_sha256"] for r in reg))
+    check(f"{name}: gate records never mixed into the improver's own log",
+          all("GATE_MARKER" not in open(os.path.join(ld, r["log_file"])).read()
+              and "GATE_MARKER" in open(os.path.join(ld, r["gate_log_file"])).read() for r in reg))
+    check(f"{name}: improver metrics recomputed from the kept log equal the register's",
+          all(IM.metrics(open(os.path.join(ld, r["log_file"])), margin=I0["M"]["margin"]) == r["improver_metrics"] for r in reg))
+    check(f"{name}: the improver's log is real (proposals > 0 every generation)", all(r["improver_metrics"]["proposals"] > 0 for r in reg))
     last_acc = I2.ghash(I0, ST); ok_before = True; ok_ops = True
     for r in reg:
         ok_before &= r["improver_before"] == last_acc
@@ -65,4 +78,18 @@ P = I2.G0_genome(MT); C = copy.deepcopy(P); C["F"]["penalty"] = 2.0; W = copy.de
 check("yield gate accepts a real gain >= delta", g(C, P, 1, None)["accept"])
 check("yield gate rejects a gain < delta", not g(W, P, 1, None)["accept"])
 check("yield gate rejects a loss", not g(P, C, 1, None)["accept"])
+# memoisation: same decisions, fewer evaluations; a parent shared by two arms is evaluated once per (g, rep)
+calls_y = []
+def yf(I, gen, rep):
+    calls_y.append((I["F"]["penalty"], gen, rep)); return I["F"]["penalty"] * 0.1 + 0.01 * rep
+memo = {}
+gm, gf = CP.make_yield_gate(yf, 0.05, 3, memo), CP.make_yield_gate(yf, 0.05, 3)
+cands = [C, W, P]
+same = all(gm(c, P, 1, None) == gf(c, P, 1, None) for c in cands)
+n_fresh = len(calls_y); calls_y.clear()
+for c in cands: gm(c, P, 1, None)
+check("memoised gate gives identical decisions and evidence", same)
+check("memoised gate re-evaluates nothing already measured (shared parent)", len(calls_y) == 0)
+calls_y.clear(); gm(C, P, 2, None)
+check("memo is keyed by batch: a new batch is evaluated fresh", len(calls_y) == 6)
 print("ALL PASS" if not fails else f"{fails} FAIL"); sys.exit(1 if fails else 0)

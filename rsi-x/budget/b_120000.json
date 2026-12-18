@@ -1,0 +1,134 @@
+{
+ "params": {
+  "RATE": 27381.703557420442,
+  "IMPROVE": 3015205.5,
+  "META_PER_CAND": 2439666.4375,
+  "CANDS": 2,
+  "REPS": 4,
+  "B_IMP": 3000000,
+  "Y_TASKS": 20,
+  "Y_SEEDS": 4,
+  "B_EVAL": 120000,
+  "EVAL_FILL": 1.0,
+  "GENS": 5,
+  "ABLATE": 3,
+  "FINAL_TASKS": 40,
+  "SHARE": 0.7317664178699979,
+  "PROCS": 2,
+  "CLOUD_VCPU": 32,
+  "PRICE_LO": 0.02,
+  "PRICE_HI": 0.05
+ },
+ "measured": {
+  "rate_each": [
+   27701.37093349189,
+   27157.12024620796,
+   27205.38255990024,
+   27462.94049008168
+  ],
+  "improve_each": [
+   3088443.5,
+   2941967.5
+  ],
+  "meta_per_gen_each": [
+   5064762.5,
+   4693903.25
+  ],
+  "core_share_each": [
+   0.6966272189349112,
+   0.6908923076923077,
+   0.6976993865030674,
+   0.8418467583497053
+  ]
+ },
+ "per_gen_ops": {
+  "Y": 12600000.0,
+  "gen_full": 108694538.375,
+  "of_which_gate": 100800000.0
+ },
+ "per_lineage_arm_ops": {
+  "12 E_FULL": 632272691.875,
+  "4s RANDOM_SELF_MOD_SELECTED": 632272691.875,
+  "11 COMPONENT_ONLY_<c> x5": 3161363459.375,
+  "8 ABLATE_<mech> x ABLATE": 1896818075.625,
+  "9a SHUFFLED_HISTORY": 632272691.875,
+  "9b MISLEADING_FEEDBACK": 632272691.875,
+  "6 EXTRA_SEARCH (per gen, gate 3)": 438386657.5,
+  "13 MEMORY_CLEARED + SHUFFLED": 681600000.0,
+  "2 PREV_GEN_UNMODIFIED": 252000000.0,
+  "3 ONE_SHOT_POOLED": 163596664.375,
+  "10 BEST_STATIC": 113196664.375,
+  "4 RANDOM_SELF_MOD (unjudged)": 355876027.5,
+  "5 RANDOM_STRUCTURAL": 355876027.5,
+  "1 FROZEN_G0": 88800000.0,
+  "7 HUMAN_DESIGNED": 88800000.0
+ },
+ "plans": {
+  "FULL_\u00a75 L=4": {
+   "ops": 40501617375.0,
+   "cpu_h": 410.9,
+   "box_wall_h": 280.7,
+   "box_wall_days": 11.7,
+   "cloud_wall_h": 12.8,
+   "cloud_usd": [
+    8,
+    21
+   ]
+  },
+  "FULL_\u00a75 L=6": {
+   "ops": 60752426062.5,
+   "cpu_h": 616.3,
+   "box_wall_h": 421.1,
+   "box_wall_days": 17.5,
+   "cloud_wall_h": 19.3,
+   "cloud_usd": [
+    12,
+    31
+   ]
+  },
+  "FULL_\u00a75 L=8": {
+   "ops": 81003234750.0,
+   "cpu_h": 821.7,
+   "box_wall_h": 561.5,
+   "box_wall_days": 23.4,
+   "cloud_wall_h": 25.7,
+   "cloud_usd": [
+    16,
+    41
+   ]
+  },
+  "CORE L=4": {
+   "ops": 9184514822.5,
+   "cpu_h": 93.2,
+   "box_wall_h": 63.7,
+   "box_wall_days": 2.7,
+   "cloud_wall_h": 6.4,
+   "cloud_usd": [
+    2,
+    5
+   ]
+  },
+  "CORE L=6": {
+   "ops": 13776772233.75,
+   "cpu_h": 139.8,
+   "box_wall_h": 95.5,
+   "box_wall_days": 4.0,
+   "cloud_wall_h": 6.4,
+   "cloud_usd": [
+    3,
+    7
+   ]
+  },
+  "CORE L=8": {
+   "ops": 18369029645.0,
+   "cpu_h": 186.3,
+   "box_wall_h": 127.3,
+   "box_wall_days": 5.3,
+   "cloud_wall_h": 6.4,
+   "cloud_usd": [
+    4,
+    9
+   ]
+  }
+ }
+}
