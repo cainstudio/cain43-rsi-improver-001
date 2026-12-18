@@ -85,6 +85,9 @@ stage1 = sum(1 for r in recr["meta3_round"] if "accepted" in r and r["hypothesis
 has_re = any(r["hypothesis"] == "RECHECK" for r in recr["meta3_round"])
 check("single judge: product runs = 1 + judged candidates", ns == 1 + sum(1 for r in recs["meta3_round"] if "accepted" in r), f"runs={ns}")
 check("recheck judge: product runs = 1 + screened + (2 if a stage-1 winner exists)", nr == 1 + stage1 + (2 if has_re else 0) and nr <= 1 + R.CFG["META_CANDS"], f"runs={nr}")
+s1 = [(r["hypothesis"], r.get("score")) for r in recs["meta3_round"] if "accepted" in r][:max(1, R.CFG["META_CANDS"] - 2)]
+r1 = [(r["hypothesis"], r.get("score")) for r in recr["meta3_round"] if "accepted" in r and r["hypothesis"] != "RECHECK"]
+check("recheck stage 1 is paired with single (same candidates, same scores)", s1 == r1[:len(s1)] and len(r1) == len(s1), f"{s1} vs {r1}")
 check("recheck mode is recorded in the round record", recr["judge"] == "recheck" and recs["judge"] == "single")
 check("default (no SM.judge key) behaves exactly as before: same judged hypotheses as an explicit 'single'",
       [r.get("hypothesis") for r in recs["meta3_round"]] == [r.get("hypothesis") for r in recf["meta3_round"]])

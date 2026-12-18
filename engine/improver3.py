@@ -110,8 +110,10 @@ def improve_meta3(ctx, S, I, hist, rng, tag, R, MT, learn=False):
     I.setdefault("H", H0(MT))
     judge = ctx.instances(f"judge:{tag}", CFG["N_JUDGE"])
     jmode = I["SM"].get("judge", "single")             # "single" = original; "recheck" = two-stage (b731b1, HUMAN-DESIGNED)
-    judge2 = ctx.instances(f"judge2:{tag}", CFG["N_JUDGE"]) if jmode == "recheck" else None
     base_ctr = ctx.ctr
+    judge2 = None
+    if jmode == "recheck":                              # distinct instances (different tag) drawn WITHOUT moving the counter,
+        judge2 = ctx.instances(f"judge2:{tag}", CFG["N_JUDGE"]); ctx.ctr = base_ctr   # so stage 1 is identical to "single"
 
     def product(Ix, k, capture=False, second=False):
         ctx.ctr = base_ctr
