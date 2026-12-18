@@ -1,0 +1,57 @@
+{
+ "request_sha256": "d5cf2566d5c8c0eae69847c075d062202c90247bea93c4315d86ec906cca6c9a",
+ "accept": false,
+ "rule": "prereg \u00a76 full",
+ "evidence": {
+  "integrity_ok": true,
+  "y_candidate": [
+   0.0,
+   0.0
+  ],
+  "y_parent": [
+   0.0,
+   0.0
+  ],
+  "delta_B": 0.025,
+  "y_random_sm": [
+   0.0,
+   0.0
+  ],
+  "y_extra_search": [
+   0.018867924528301883,
+   0.0
+  ],
+  "retention": {
+   "D0": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "catC": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "mean_diff": 0.0,
+  "conditions": {
+   "1_integrity": true,
+   "2_B_k_ge_delta": false,
+   "3_beats_random_sm": false,
+   "3_beats_extra_search": false,
+   "4_retention": true,
+   "5_category_C": true
+  },
+  "B_k": 0.0
+ }
+}
