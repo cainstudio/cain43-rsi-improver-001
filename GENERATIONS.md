@@ -31,5 +31,6 @@ Column meanings:
 - **G9** adopted a new policy.
 - **G10** adopted a new `epsilon_decay` parameterisation: +0.083 on the campaign-2 suite. The campaign-2 report gives G10 − G5 = +0.0075 on the original suite.
 - **Inheritance:** each generation's inherited mechanism and policy equal its parent's adopted ones (checked by the harness's own verifier for G0–G5 only).
+- **Re-execution (b731b1, 19 Dec):** running `run_rsix.py` from the harness's baseline snapshot reproduces the mechanism lineage but **not the policy lineage**: it diverges at G3 and ends G5 at `pol_91ff9b2a` instead of `pol_3f247f3d`. The snapshot code differs from its own checksum list in 4 files. See evidence E14.
 - **Second order:** the G7 policy vs frozen G0 policy, discovery yield +0.0052 [−0.0206, +0.0309], 30 meta-episodes: **inconclusive**.
 - **Not shown:** that any adopted policy made later discovery better; that any change is a new mechanism rather than new numbers in a human template; that any result holds outside the harness's own generator.

@@ -42,7 +42,7 @@ for c in r["capabilities"]:
     s = c["status"]
     if s == "ESTABLISHED WITHIN TESTED SCOPE":
         ok(f"V2 {c['id']} established needs independent reproduction", any(ev[i]["verification"] == "VERIFIED AND REPRODUCED" and ev[i]["outcome"] == "PASSED" for i in c["evidence"] if i in ev))
-    elif s not in ("NOT ESTABLISHED", "NOT TESTED", "FAILED", "INCONCLUSIVE / NOT ESTABLISHED", "CONSISTENCY-CHECKED, NOT RE-EXECUTED"):
+    elif s not in ("NOT ESTABLISHED", "NOT TESTED", "FAILED", "INCONCLUSIVE / NOT ESTABLISHED", "CONSISTENCY-CHECKED, NOT RE-EXECUTED", "NOT REPRODUCED (policy lineage diverges at G3)"):
         ok(f"V2 {c['id']} '{s}' cites supporting evidence", any(i in ev and ev[i]["verification"] in SUPPORTING for i in c["evidence"]))
 nrep = len(r["independent_replications"])
 ok("V2 headline AGI / FULL RSI not upgraded without independent replication",

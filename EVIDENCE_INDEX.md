@@ -117,6 +117,29 @@ Every artifact is pinned to a commit. Hashes are the SHA-256 of the file at that
 - **Authors:** multiple CAIN-42 sessions · **Provenance of mechanisms:** mixed; see atlas
 - **Result:** Program-wide index. First-order improvement partially supported (Stream V2 +0.150, re-executed); second-order NOT ESTABLISHED (RSI-SO-1 +0.020 [-0.025, +0.065]). Not RSI-X itself; linked, not copied.
 
+## E13: PS2 development pilot: 6 lineages, SINGLE vs RECHECK vs RANDOM_EDIT vs NONE with sequential gate and audit seeds
+
+- **Verification class:** PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED · **Outcome:** INCONCLUSIVE
+- **Where:** `cainstudio/cain43-rsi-improver-001` branch `la-dev-b731b1` commit [`00166bf3b39f`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/00166bf3b39f0fd2bf96efcd66a4687088d62756)
+- **Authors:** session b731b1 · **Provenance of mechanisms:** HUMAN-DESIGNED
+- **Result:** 1 promotion in 6 lineages (SINGLE, audit +0.033); RECHECK 0 promotions at about 1/4 of SINGLE's system compute; RANDOM_EDIT 0; no false promotions. Confirmatory PS2 not feasible on this host (hundreds of lineages needed); second-order testing moved to SO2.
+- [`studies/ps1/ps2_dev/PS2_DEV_PILOT_RESULTS.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/00166bf3b39f0fd2bf96efcd66a4687088d62756/studies/ps1/ps2_dev/PS2_DEV_PILOT_RESULTS.md) sha256 `e2c7c22ff759eabc…`
+- [`studies/ps1/ps2_dev/ANALYSIS_dev.json`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/00166bf3b39f0fd2bf96efcd66a4687088d62756/studies/ps1/ps2_dev/ANALYSIS_dev.json) sha256 `0892db2307ca35dd…`
+
+## E14: Audit of cain-42-rsi-x, G0-G5 re-execution, in-sample vs validated discovery yield, SO2 preregistration (research/b731b1)
+
+- **Verification class:** PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED · **Outcome:** PARTIAL
+- **Where:** `cainstudio/cain-42-rsi-x` branch `research/b731b1` commit [`1d79e9555eba`](https://github.com/cainstudio/cain-42-rsi-x/tree/1d79e9555eba4a4c04765d5da2c45fc6a90858aa)
+- **Authors:** session b731b1 · **Provenance of mechanisms:** HUMAN-DESIGNED
+- **Result:** Re-execution of the harness from its baseline snapshot: mechanism lineage reproduces, policy lineage diverges at G3 (snapshot code differs from its own manifest in 4 files). The harness's second-order metric is in-sample: about 0.19 in-sample vs 0.06 validated, correlation 0.15-0.21 (dev, 400 episodes). Dev lead: G5 policy - G0 validated yield +0.0133 [+0.0016, +0.0250]. SO2 confirmatory (N=2000, drand round 6740310) preregistered and pushed before the round.
+
+## E15: cainstudio/cain-42-rsi-x main: publication of the /root/RSI-X harness by another session
+
+- **Verification class:** UNVERIFIED / PROVENANCE UNKNOWN · **Outcome:** INCONCLUSIVE
+- **Where:** `cainstudio/cain-42-rsi-x` branch `main` commit [`4d443f3`](https://github.com/cainstudio/cain-42-rsi-x/tree/4d443f3)
+- **Authors:** unknown session (owner account) · **Provenance of mechanisms:** unknown
+- **Result:** Same package as E11, published at 00:08Z on 19 Dec with status labels (invention PARTIAL, inheritance REPRODUCED LOCALLY, autonomous research PARTIAL, transfer PARTIAL) that E14's audit finds unsupported; corrections proposed by pull request.
+
 ## Deliberately not published
 
 - private Miami RSI-X engine (no authorized access; not searched)

@@ -1,8 +1,8 @@
 {
  "schema": "rsix-status/1",
  "generated_from": "RSI-X/registry.json",
- "registry_sha256": "6c809dfd71744ca1275167349f5e224b7f982103394444cd41ef2fc9f925937e",
- "last_updated": "2026-12-19T00:10Z",
+ "registry_sha256": "a7ca09961b23d8db72039132011e82305a36e1b0ece16fd0d156403d378a7de3",
+ "last_updated": "2026-12-19T00:25Z",
  "kind": "last committed update (not a live feed)",
  "headline": {
   "AGI": "NOT ESTABLISHED",
@@ -17,7 +17,7 @@
  "current_generation": {
   "reported": "G10 (unverified harness, E11)",
   "verified": "G0",
-  "detail": "PS1 lineages ran G0->G3 but promoted no change (final improvers behaviourally identical to G0). LIB-1/ARX-1 ran 3 generations of library inheritance, re-executed byte-identically, without matched-compute benefit. /root/RSI-X reports G10: UNVERIFIED.",
+  "detail": "PS1 lineages ran G0->G3 but promoted no change (final improvers behaviourally identical to G0). LIB-1/ARX-1 ran 3 generations of library inheritance, re-executed byte-identically, without matched-compute benefit. The /root/RSI-X harness reports G10 (unverified); re-executing it diverges from the published policy lineage at G3.",
   "evidence": [
    "E06",
    "E03",
@@ -27,8 +27,9 @@
  "capabilities": {
   "lineage": {
    "name": "G0–G10 lineage (unverified harness)",
-   "status": "CONSISTENCY-CHECKED, NOT RE-EXECUTED",
+   "status": "NOT REPRODUCED (policy lineage diverges at G3)",
    "evidence": [
+    "E14",
     "E11"
    ]
   },
@@ -54,7 +55,8 @@
    "name": "Second-order RSI",
    "status": "INCONCLUSIVE / NOT ESTABLISHED",
    "evidence": [
-    "E09",
+    "E14",
+    "E13",
     "E05",
     "E11"
    ]
@@ -114,11 +116,11 @@
  },
  "independent_replications": 0,
  "latest_experiment": {
-  "when": "2026-12-19 00:10",
-  "evidence": "E11",
-  "text": "Published the unexplained /root/RSI-X folder as UNVERIFIED, with its file timeline and audit findings."
+  "when": "2026-12-19 00:21",
+  "evidence": "E14",
+  "text": "cain-42-rsi-x audit: G0-G5 policy lineage does not reproduce; the harness's second-order metric is in-sample; SO2 confirmatory preregistered before its seed round."
  },
- "latest_evidence_commit": "SELF",
+ "latest_evidence_commit": "1d79e9555eba4a4c04765d5da2c45fc6a90858aa",
  "blockers": [
   {
    "rank": 1,
@@ -266,6 +268,33 @@
    "commit": "49e8af28991c9b008252410cbde0a61838bb447c",
    "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
    "outcome": "PARTIAL"
+  },
+  {
+   "id": "E13",
+   "title": "PS2 development pilot: 6 lineages, SINGLE vs RECHECK vs RANDOM_EDIT vs NONE with sequential gate and audit seeds",
+   "repo": "cainstudio/cain43-rsi-improver-001",
+   "branch": "la-dev-b731b1",
+   "commit": "00166bf3b39f0fd2bf96efcd66a4687088d62756",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "INCONCLUSIVE"
+  },
+  {
+   "id": "E14",
+   "title": "Audit of cain-42-rsi-x, G0-G5 re-execution, in-sample vs validated discovery yield, SO2 preregistration (research/b731b1)",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "research/b731b1",
+   "commit": "1d79e9555eba4a4c04765d5da2c45fc6a90858aa",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL"
+  },
+  {
+   "id": "E15",
+   "title": "cainstudio/cain-42-rsi-x main: publication of the /root/RSI-X harness by another session",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "main",
+   "commit": "4d443f3",
+   "verification": "UNVERIFIED / PROVENANCE UNKNOWN",
+   "outcome": "INCONCLUSIVE"
   }
  ]
 }
