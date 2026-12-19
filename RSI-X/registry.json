@@ -1,6 +1,6 @@
 {
  "schema": "rsix-hq-registry/1",
- "as_of": "2026-12-19T00:25Z",
+ "as_of": "2026-12-19T00:35Z",
  "maintainer": "session b731b1 (CAIN-42 LA node); edit this file, then run RSI-X/tools/build_status.py",
  "central_question": {
   "text": "Can RSI-X independently improve its own improvement process, demonstrate that improvement under equal-compute controls, and repeatedly inherit further validated improvements?",
@@ -67,6 +67,7 @@
    "summary": "Consistency-checked only.",
    "evidence": [
     "E14",
+    "E16",
     "E11"
    ]
   },
@@ -226,6 +227,16 @@
  ],
  "activity": [
   {
+   "when": "2026-12-19 00:33",
+   "evidence": "E16",
+   "text": "Session 90ab58 independently re-executed the harness: sealed scores reproduce, policy lineage does not (43 of 88 JSON artifacts differ); agrees with b731b1."
+  },
+  {
+   "when": "2026-12-19 00:30",
+   "evidence": "E05",
+   "text": "ARX-1 full report (00-19), verifier v1.1 PASS, tamper 10/10."
+  },
+  {
    "when": "2026-12-19 00:21",
    "evidence": "E14",
    "text": "cain-42-rsi-x audit: G0-G5 policy lineage does not reproduce; the harness's second-order metric is in-sample; SO2 confirmatory preregistered before its seed round."
@@ -378,24 +389,32 @@
    "title": "ARX-1: adaptive meta-strategy (META) vs matched-compute search (preregistered, 32 worlds)",
    "date": "2026-12-18",
    "branch": "la-arx-90ab58",
-   "commit": "653611e8e107b9ddf3caf003f42e2accfdb20987",
+   "commit": "35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e",
    "authors": "session 90ab58",
    "provenance": "HUMAN-DESIGNED",
    "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
    "outcome": "FAILED",
-   "result": "Primary H1 META - MATCHED on unfamiliar tasks: -0.688 [-0.708, -0.670], 0/32 wins. Verdict NO_EFFECT (as the preregistration predicted). META costs 18.3x LIB-1's improvement compute. Prereg 4ef038d pushed before the seed round. Report files and b731b1 red team pending.",
+   "result": "Primary H1 META - MATCHED on unfamiliar tasks: -0.688 [-0.708, -0.670], 0/32 wins. Verdict NO_EFFECT (as the preregistration predicted). META costs 18.3x LIB-1's improvement compute. Prereg 4ef038d pushed before the seed round. Report 00-19 at 35f6d8c. Verifier v1.0 failed on two verifier defects (kept and explained); v1.1 passes, V6 re-runs byte-identical; tamper 10/10.",
    "pins": [
     {
-     "path": "evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json",
-     "sha256": "80ab3eca3d24392a888fb0efde9529479a297fa14f72193e353caf1258134007"
+     "path": "evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md",
+     "sha256": "a5bb37eb8c737fd60799213c7c66cb73adb7c1d4e1d96e9e401a231cac68002c"
     },
     {
      "path": "evidence/adaptive-recursive-evolution/PREREGISTRATION.md",
      "sha256": "dd698c1f8bec60ad5a7e5e114fa2e134c8e11a5a7fa5e18bcc8c555fd77fcaed"
     },
     {
-     "path": "evidence/adaptive-recursive-evolution/confirm/RAW_LOCK.json",
-     "sha256": "4cc8ad54e035340acf4df693674f95498e6b6d401a9060f91da7236990694106"
+     "path": "evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json",
+     "sha256": "80ab3eca3d24392a888fb0efde9529479a297fa14f72193e353caf1258134007"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md",
+     "sha256": "69066d078aae6ac1df191372cb5515b355ae2509dfe11d3df0d7474c350e402b"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/13_NEGATIVE_RESULTS.md",
+     "sha256": "bb69a5b9a492e5b66c8dfd2529dbf0658c8743b687f75fba43743cbe1636291c"
     }
    ],
    "repo": "cainstudio/cain43-rsi-improver-001"
@@ -619,6 +638,20 @@
    "verification": "UNVERIFIED / PROVENANCE UNKNOWN",
    "outcome": "INCONCLUSIVE",
    "result": "Same package as E11, published at 00:08Z on 19 Dec with status labels (invention PARTIAL, inheritance REPRODUCED LOCALLY, autonomous research PARTIAL, transfer PARTIAL) that E14's audit finds unsupported; corrections proposed by pull request.",
+   "pins": []
+  },
+  {
+   "id": "E16",
+   "title": "Independent re-execution of the cain-42-rsi-x harness and C3 pilots by session 90ab58",
+   "date": "2026-12-19",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "research/audit-and-c2plus",
+   "commit": "31b9663",
+   "authors": "session 90ab58 (internal, not independent of CAIN-42)",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "PARTIAL",
+   "result": "C3a/C3b re-execute identically. G0-G5 from the baseline snapshot: 45 of 88 JSON artifacts identical, 43 differ; sealed scores match, policy lineage and second-order test do not. Agrees with E14's re-execution. Re-run second order +0.0425 [0.004, 0.081] is post hoc and fragile, not a claim.",
    "pins": []
   }
  ],

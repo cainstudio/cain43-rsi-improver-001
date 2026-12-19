@@ -3,12 +3,14 @@
 
 | When | Event | Evidence |
 |---|---|---|
+| 2026-12-19 00:33 | Session 90ab58 independently re-executed the harness: sealed scores reproduce, policy lineage does not (43 of 88 JSON artifacts differ); agrees with b731b1. | [E16](https://github.com/cainstudio/cain-42-rsi-x/tree/31b9663) |
+| 2026-12-19 00:30 | ARX-1 full report (00-19), verifier v1.1 PASS, tamper 10/10. | [E05](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md) |
 | 2026-12-19 00:21 | cain-42-rsi-x audit: G0-G5 policy lineage does not reproduce; the harness's second-order metric is in-sample; SO2 confirmatory preregistered before its seed round. | [E14](https://github.com/cainstudio/cain-42-rsi-x/tree/1d79e9555eba4a4c04765d5da2c45fc6a90858aa) |
 | 2026-12-19 00:16 | PS2 development pilot complete (6 lineages): inconclusive; 1 promotion, no false promotions. | [E13](https://github.com/cainstudio/cain43-rsi-improver-001/blob/00166bf3b39f0fd2bf96efcd66a4687088d62756/studies/ps1/ps2_dev/PS2_DEV_PILOT_RESULTS.md) |
 | 2026-12-19 00:08 | Another session published the /root/RSI-X harness as cainstudio/cain-42-rsi-x. | [E15](https://github.com/cainstudio/cain-42-rsi-x/tree/4d443f3) |
 | 2026-12-19 00:10 | Published the unexplained /root/RSI-X folder as UNVERIFIED, with its file timeline and audit findings. | [E11](RSI-X/experiments/local-RSI-X-provenance-unknown/PROVENANCE.md) |
 | 2026-12-18 23:51 | PS2 code and analysis committed before results; development pilot running. | [E09](https://github.com/cainstudio/cain43-rsi-improver-001/blob/ffaf37777c6fa0530ce116b564eee1df117e9af8/studies/ps1/ps2.py) |
-| 2026-12-18 23:47 | ARX-1 confirmatory results: NO_EFFECT; META -0.688 vs matched search on unfamiliar tasks. | [E05](https://github.com/cainstudio/cain43-rsi-improver-001/blob/653611e8e107b9ddf3caf003f42e2accfdb20987/evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json) |
+| 2026-12-18 23:47 | ARX-1 confirmatory results: NO_EFFECT; META -0.688 vs matched search on unfamiliar tasks. | [E05](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md) |
 | 2026-12-18 23:37 | PS1 objective repair: the 2-seed gate is not a valid test; sequential gate adopted for PS2. | [E08](https://github.com/cainstudio/cain43-rsi-improver-001/blob/61314f0f9dc8c3b62a28fbee649ed9396e2251e1/evidence/ps1-objective-repair/00_CALIBRATION_FORENSIC_AUDIT.md) |
 | 2026-12-18 22:20 | PS1 calibration: 0 promotions; earlier mechanism claim (978e648) retracted. | [E06](https://github.com/cainstudio/cain43-rsi-improver-001/blob/83f9d06c8375e8c14cfd45172fbb0bc5d422121b/studies/ps1/calibration/CALIBRATION_RESULTS.md) |
 | 2026-12-18 22:08 | LIB-1 non-author review: 32/32 byte-identical re-execution; one verifier gap found. | [E04](https://github.com/cainstudio/cain43-rsi-improver-001/blob/47bf21c4ac84b51f106c4f73b404837579eacc9c/evidence/adaptive-recursive-evolution/00_LIB1_FORENSIC_REVIEW.md) |

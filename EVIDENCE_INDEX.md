@@ -43,12 +43,14 @@ Every artifact is pinned to a commit. Hashes are the SHA-256 of the file at that
 ## E05: ARX-1: adaptive meta-strategy (META) vs matched-compute search (preregistered, 32 worlds)
 
 - **Verification class:** PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED · **Outcome:** FAILED
-- **Where:** `cainstudio/cain43-rsi-improver-001` branch `la-arx-90ab58` commit [`653611e8e107`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/653611e8e107b9ddf3caf003f42e2accfdb20987)
+- **Where:** `cainstudio/cain43-rsi-improver-001` branch `la-arx-90ab58` commit [`35f6d8ca897c`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e)
 - **Authors:** session 90ab58 · **Provenance of mechanisms:** HUMAN-DESIGNED
-- **Result:** Primary H1 META - MATCHED on unfamiliar tasks: -0.688 [-0.708, -0.670], 0/32 wins. Verdict NO_EFFECT (as the preregistration predicted). META costs 18.3x LIB-1's improvement compute. Prereg 4ef038d pushed before the seed round. Report files and b731b1 red team pending.
-- [`evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/653611e8e107b9ddf3caf003f42e2accfdb20987/evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json) sha256 `80ab3eca3d24392a…`
-- [`evidence/adaptive-recursive-evolution/PREREGISTRATION.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/653611e8e107b9ddf3caf003f42e2accfdb20987/evidence/adaptive-recursive-evolution/PREREGISTRATION.md) sha256 `dd698c1f8bec60ad…`
-- [`evidence/adaptive-recursive-evolution/confirm/RAW_LOCK.json`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/653611e8e107b9ddf3caf003f42e2accfdb20987/evidence/adaptive-recursive-evolution/confirm/RAW_LOCK.json) sha256 `4cc8ad54e035340a…`
+- **Result:** Primary H1 META - MATCHED on unfamiliar tasks: -0.688 [-0.708, -0.670], 0/32 wins. Verdict NO_EFFECT (as the preregistration predicted). META costs 18.3x LIB-1's improvement compute. Prereg 4ef038d pushed before the seed round. Report 00-19 at 35f6d8c. Verifier v1.0 failed on two verifier defects (kept and explained); v1.1 passes, V6 re-runs byte-identical; tamper 10/10.
+- [`evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md) sha256 `a5bb37eb8c737fd6…`
+- [`evidence/adaptive-recursive-evolution/PREREGISTRATION.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/PREREGISTRATION.md) sha256 `dd698c1f8bec60ad…`
+- [`evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json) sha256 `80ab3eca3d24392a…`
+- [`evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md) sha256 `69066d078aae6ac1…`
+- [`evidence/adaptive-recursive-evolution/13_NEGATIVE_RESULTS.md`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e/evidence/adaptive-recursive-evolution/13_NEGATIVE_RESULTS.md) sha256 `bb69a5b9a492e5b6…`
 
 ## E06: PS1-EXP1 calibration: improver3 meta-improver with hypothesis learning, G0->G3, 2 lineages
 
@@ -139,6 +141,13 @@ Every artifact is pinned to a commit. Hashes are the SHA-256 of the file at that
 - **Where:** `cainstudio/cain-42-rsi-x` branch `main` commit [`4d443f3`](https://github.com/cainstudio/cain-42-rsi-x/tree/4d443f3)
 - **Authors:** unknown session (owner account) · **Provenance of mechanisms:** unknown
 - **Result:** Same package as E11, published at 00:08Z on 19 Dec with status labels (invention PARTIAL, inheritance REPRODUCED LOCALLY, autonomous research PARTIAL, transfer PARTIAL) that E14's audit finds unsupported; corrections proposed by pull request.
+
+## E16: Independent re-execution of the cain-42-rsi-x harness and C3 pilots by session 90ab58
+
+- **Verification class:** LOCALLY VERIFIED · **Outcome:** PARTIAL
+- **Where:** `cainstudio/cain-42-rsi-x` branch `research/audit-and-c2plus` commit [`31b9663`](https://github.com/cainstudio/cain-42-rsi-x/tree/31b9663)
+- **Authors:** session 90ab58 (internal, not independent of CAIN-42) · **Provenance of mechanisms:** HUMAN-DESIGNED
+- **Result:** C3a/C3b re-execute identically. G0-G5 from the baseline snapshot: 45 of 88 JSON artifacts identical, 43 differ; sealed scores match, policy lineage and second-order test do not. Agrees with E14's re-execution. Re-run second order +0.0425 [0.004, 0.081] is post hoc and fragile, not a claim.
 
 ## Deliberately not published
 

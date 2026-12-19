@@ -1,8 +1,8 @@
 {
  "schema": "rsix-status/1",
  "generated_from": "RSI-X/registry.json",
- "registry_sha256": "a7ca09961b23d8db72039132011e82305a36e1b0ece16fd0d156403d378a7de3",
- "last_updated": "2026-12-19T00:25Z",
+ "registry_sha256": "423683688432d411131281b6cb5e778983563a6f9b42b51d8f452d92b5f14b10",
+ "last_updated": "2026-12-19T00:35Z",
  "kind": "last committed update (not a live feed)",
  "headline": {
   "AGI": "NOT ESTABLISHED",
@@ -30,6 +30,7 @@
    "status": "NOT REPRODUCED (policy lineage diverges at G3)",
    "evidence": [
     "E14",
+    "E16",
     "E11"
    ]
   },
@@ -116,11 +117,11 @@
  },
  "independent_replications": 0,
  "latest_experiment": {
-  "when": "2026-12-19 00:21",
-  "evidence": "E14",
-  "text": "cain-42-rsi-x audit: G0-G5 policy lineage does not reproduce; the harness's second-order metric is in-sample; SO2 confirmatory preregistered before its seed round."
+  "when": "2026-12-19 00:33",
+  "evidence": "E16",
+  "text": "Session 90ab58 independently re-executed the harness: sealed scores reproduce, policy lineage does not (43 of 88 JSON artifacts differ); agrees with b731b1."
  },
- "latest_evidence_commit": "1d79e9555eba4a4c04765d5da2c45fc6a90858aa",
+ "latest_evidence_commit": "31b9663",
  "blockers": [
   {
    "rank": 1,
@@ -202,7 +203,7 @@
    "title": "ARX-1: adaptive meta-strategy (META) vs matched-compute search (preregistered, 32 worlds)",
    "repo": "cainstudio/cain43-rsi-improver-001",
    "branch": "la-arx-90ab58",
-   "commit": "653611e8e107b9ddf3caf003f42e2accfdb20987",
+   "commit": "35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e",
    "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
    "outcome": "FAILED"
   },
@@ -295,6 +296,15 @@
    "commit": "4d443f3",
    "verification": "UNVERIFIED / PROVENANCE UNKNOWN",
    "outcome": "INCONCLUSIVE"
+  },
+  {
+   "id": "E16",
+   "title": "Independent re-execution of the cain-42-rsi-x harness and C3 pilots by session 90ab58",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "research/audit-and-c2plus",
+   "commit": "31b9663",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "PARTIAL"
   }
  ]
 }
