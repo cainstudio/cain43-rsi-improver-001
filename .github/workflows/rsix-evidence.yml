@@ -1,0 +1,31 @@
+# RSI-X evidence checks. A green run means: the registry rules hold, pinned artifacts match their hashes at their commits,
+# generated status files match the registry, links resolve, and every forgery in the tamper suite is detected.
+# It does NOT mean any RSI hypothesis is supported, and it is not an independent replication.
+name: rsix-evidence
+on:
+  push:
+    branches: [rsix-hq-b731b1, main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch every branch (pinned evidence lives on several branches)
+        run: git fetch origin '+refs/heads/*:refs/remotes/origin/*'
+      - name: generated status files match the registry
+        run: python3 -I -B RSI-X/tools/build_status.py --check
+      - name: offline evidence verifier
+        run: python3 -I -B RSI-X/tools/verify_evidence.py
+      - name: tamper tests
+        run: python3 -I -B RSI-X/tools/tamper_test.py
+      - name: unverified /root/RSI-X copy - its own consistency checks (not a re-execution)
+        run: |
+          cp -r RSI-X/experiments/local-RSI-X-provenance-unknown /tmp/rsix && cd /tmp/rsix
+          python3 -I -B verification/offline_verifier.py
+          python3 -I -B verification/tamper_tests/tamper_test.py

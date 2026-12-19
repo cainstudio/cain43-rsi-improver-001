@@ -1,0 +1,144 @@
+{
+ "as_of": "2026-12-18",
+ "scope": "CAIN-42 Los Angeles node public research substrate; not the private Miami RSI-X engine",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "second_order_RSI": "NOT ESTABLISHED",
+  "multi_generational_compounding": "NOT ESTABLISHED",
+  "independent_external_replications": "none yet",
+  "note": "Reviews so far are by CAIN-42 Claude sessions (internal, non-author); none is an external replication."
+ },
+ "status_vocabulary": [
+  "IMPLEMENTED",
+  "EXPERIMENTAL",
+  "UNDER DEVELOPMENT",
+  "NOT IMPLEMENTED",
+  "NOT ESTABLISHED"
+ ],
+ "note": "implementation_status describes code; experimental_status describes evidence. They are not the same thing.",
+ "capabilities": [
+  {
+   "capability": "DISCOVER",
+   "existing_implementation": "LIB-1 compression library (code/lib1.py)",
+   "implementation_status": "IMPLEMENTED",
+   "experimental_status": "EXPERIMENTAL",
+   "supporting_evidence": [
+    "+0.23 vs random library (28/32)",
+    "+0.17 vs re-invention (26/32)",
+    "32/32 lineages re-ran byte-identically (independent review)"
+   ],
+   "negative_evidence": [
+    "-0.02 [-0.09,+0.06] vs plain search at equal compute",
+    "new shortcuts per generation 2.28 -> 0.53"
+   ],
+   "known_limitations": [
+    "small synthetic list DSL",
+    "2-3-step sub-chain candidates only",
+    "public substrate, not the private RSI-X engine"
+   ],
+   "next_experiment": "cost-aware discovery judged at matched compute (ARX-1)",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution"
+   ],
+   "last_verified_commit": "d5005f4"
+  },
+  {
+   "capability": "EVALUATE",
+   "existing_implementation": "LIB-1 batch gate; ARX-1 cost-aware gate",
+   "implementation_status": "IMPLEMENTED",
+   "experimental_status": "EXPERIMENTAL",
+   "supporting_evidence": [],
+   "negative_evidence": [
+    "LIB-1 gate rejected 9/210 candidates",
+    "118/201 (59%) promotions had zero dev gain",
+    "gate never saw unfamiliar tasks or compute cost"
+   ],
+   "known_limitations": [
+    "cost gate confirmatory result pending"
+   ],
+   "next_experiment": "ARX-1 H2b/H3b",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/47bf21c/evidence/adaptive-recursive-evolution",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution"
+   ],
+   "last_verified_commit": "47bf21c"
+  },
+  {
+   "capability": "SELECT",
+   "existing_implementation": "ARX-1 leave-one-out retirement and fallback-first activation",
+   "implementation_status": "UNDER DEVELOPMENT",
+   "experimental_status": "NOT ESTABLISHED",
+   "supporting_evidence": [],
+   "negative_evidence": [
+    "LIB-1 applied every shortcut to every task; 100% of unfamiliar losses are budget exhaustion"
+   ],
+   "known_limitations": [
+    "no task-aware routing yet"
+   ],
+   "next_experiment": "ARX-1 confirmatory, then task-aware routing",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution"
+   ],
+   "last_verified_commit": "4ef038d"
+  },
+  {
+   "capability": "IMPROVE_THE_IMPROVER",
+   "existing_implementation": "ARX-1 META/META_LITE strategy selection over a HUMAN_DESIGNED menu; PS1 meta-improver (b731b1)",
+   "implementation_status": "EXPERIMENTAL",
+   "experimental_status": "NOT ESTABLISHED",
+   "supporting_evidence": [],
+   "negative_evidence": [
+    "ARX-1 dev pilots (dev only): META ~20x LIB-1 improvement compute, -0.69 to -0.73 vs matched plain search on unfamiliar; META_LITE -0.68",
+    "PS1 calibration (dev, n=2): 0/18 gated decisions accepted; 0/11 judge approvals passed the outer gate; cause not yet separated"
+   ],
+   "known_limitations": [
+    "meta-objective is not the confirmatory estimand",
+    "meta-search cost dominates",
+    "LSD-ENGINE L2/L3 PARTIAL uses different controls; not compared here"
+   ],
+   "next_experiment": "estimand-aligned, cheap strategy evaluation",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/4ef038d/evidence/adaptive-recursive-evolution",
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/83f9d06/studies/ps1/calibration"
+   ],
+   "last_verified_commit": "4ef038d"
+  },
+  {
+   "capability": "INHERIT",
+   "existing_implementation": "LIB-1 generational library; ARX-1 capability registry with provenance",
+   "implementation_status": "IMPLEMENTED",
+   "experimental_status": "EXPERIMENTAL",
+   "supporting_evidence": [
+    "causal vs re-invention (+0.17)"
+   ],
+   "negative_evidence": [
+    "advantage vs compute shrinks G1->G3: -0.06 [-0.10,-0.02]",
+    "harmful transfer to unfamiliar tasks"
+   ],
+   "known_limitations": [],
+   "next_experiment": "selective inheritance at matched compute",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4"
+   ],
+   "last_verified_commit": "d5005f4"
+  },
+  {
+   "capability": "REPEAT_AND_COMPOUND",
+   "existing_implementation": "none validated",
+   "implementation_status": "NOT IMPLEMENTED",
+   "experimental_status": "NOT ESTABLISHED",
+   "supporting_evidence": [],
+   "negative_evidence": [
+    "LIB-1 generational gap shrinks"
+   ],
+   "known_limitations": [],
+   "next_experiment": "only after capabilities 2-4 pass matched-compute tests",
+   "evidence": [
+    "https://github.com/cainstudio/cain43-rsi-improver-001/tree/d5005f4"
+   ],
+   "last_verified_commit": "d5005f4"
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "schema": "rsix-hq-registry/1",
+ "as_of": "2026-12-19T00:35Z",
+ "maintainer": "session b731b1 (CAIN-42 LA node); edit this file, then run RSI-X/tools/build_status.py",
+ "central_question": {
+  "text": "Can RSI-X independently improve its own improvement process, demonstrate that improvement under equal-compute controls, and repeatedly inherit further validated improvements?",
+  "answer": "NOT ESTABLISHED"
+ },
+ "headline": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "FULL_RSI": "NOT ESTABLISHED"
+ },
+ "scope": "RSI-X on the CAIN-42 LA public research substrate. Not the private Miami engine (no authorized access).",
+ "verification_categories": [
+  "VERIFIED AND REPRODUCED",
+  "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+  "LOCALLY VERIFIED",
+  "HISTORICAL OR SUPERSEDED",
+  "UNVERIFIED / PROVENANCE UNKNOWN"
+ ],
+ "outcome_categories": [
+  "PASSED",
+  "EXPERIMENTAL",
+  "PARTIAL",
+  "INCONCLUSIVE",
+  "FAILED",
+  "HISTORICAL OR SUPERSEDED"
+ ],
+ "capability_statuses": [
+  "ESTABLISHED WITHIN TESTED SCOPE",
+  "DEMONSTRATED IN TESTED SYNTHETIC TASKS (first-order, author-measured)",
+  "REPRODUCED LOCALLY (mechanics only)",
+  "CONSISTENCY-CHECKED, NOT RE-EXECUTED",
+  "PARTIAL",
+  "PARTIAL UNTIL EXTERNAL REPLICATION",
+  "IMPLEMENTED, NOT VALIDATED",
+  "INCONCLUSIVE / NOT ESTABLISHED",
+  "NOT ESTABLISHED",
+  "FAILED",
+  "NOT TESTED",
+  "NOT REPRODUCED (policy lineage diverges at G3)"
+ ],
+ "definitions": {
+  "VERIFIED AND REPRODUCED": "re-executed or replicated by an operator independent of the authors (none yet)",
+  "LOCALLY VERIFIED": "re-executed or recomputed by a CAIN-42 Claude session other than the author; internal, not independent",
+  "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED": "public with code and raw data; only the author's own checks",
+  "UNVERIFIED / PROVENANCE UNKNOWN": "author and history unknown; supports no status"
+ },
+ "current_generation": {
+  "reported": "G10 (unverified harness, E11)",
+  "verified": "G0",
+  "detail": "PS1 lineages ran G0->G3 but promoted no change (final improvers behaviourally identical to G0). LIB-1/ARX-1 ran 3 generations of library inheritance, re-executed byte-identically, without matched-compute benefit. The /root/RSI-X harness reports G10 (unverified); re-executing it diverges from the published policy lineage at G3.",
+  "evidence": [
+   "E06",
+   "E03",
+   "E11"
+  ]
+ },
+ "capabilities": [
+  {
+   "id": "lineage",
+   "name": "G0–G10 lineage (unverified harness)",
+   "status": "NOT REPRODUCED (policy lineage diverges at G3)",
+   "owner_requested": "Reproduced locally",
+   "deviation": "Re-executed from the harness's baseline snapshot: the mechanism lineage reproduces (G1 adopts inv_e9aeaa4853; sealed scores match), the policy lineage diverges at G3 and ends at pol_91ff9b2a instead of pol_3f247f3d. The snapshot code differs from its own checksum manifest in 4 files, so the original G0-G5 code is not preserved.",
+   "summary": "Consistency-checked only.",
+   "evidence": [
+    "E14",
+    "E16",
+    "E11"
+   ]
+  },
+  {
+   "id": "solver",
+   "name": "Solver improvement",
+   "status": "DEMONSTRATED IN TESTED SYNTHETIC TASKS (first-order, author-measured)",
+   "owner_requested": "Demonstrated in tested synthetic tasks",
+   "summary": "The G0 improver beats no improvement by +0.113 [+0.076, +0.149] (32 paired seeds, synthetic list tasks). No improver change has yet produced a solver gain validated against an equal-compute control.",
+   "evidence": [
+    "E08",
+    "E03"
+   ]
+  },
+  {
+   "id": "improver",
+   "name": "Better improver / self-modifying policies",
+   "status": "IMPLEMENTED, NOT VALIDATED",
+   "owner_requested": "Implemented, not validated as second-order improvement",
+   "summary": "Meta-improvers are implemented (improver3, LIB-1, ARX-1 META). LIB-1 inconclusive; ARX-1 META far worse than matched search; PS1 promoted nothing. One exploratory lead (margin->0, +0.043) is untested in a confirmatory design.",
+   "evidence": [
+    "E03",
+    "E05",
+    "E06",
+    "E08"
+   ]
+  },
+  {
+   "id": "second_order",
+   "name": "Second-order RSI",
+   "status": "INCONCLUSIVE / NOT ESTABLISHED",
+   "owner_requested": "INCONCLUSIVE / NOT SUPPORTED",
+   "summary": "Every completed test is inconclusive or negative (harness in-sample metric +0.0052 [-0.0206, +0.0309]; ARX-1 negative; PS2 pilot inconclusive). The harness's metric is in-sample; on validated yield there is a development lead (G5 policy +0.013). Preregistered confirmatory SO2 is running.",
+   "evidence": [
+    "E14",
+    "E13",
+    "E05",
+    "E11"
+   ]
+  },
+  {
+   "id": "invention",
+   "name": "Autonomous invention",
+   "status": "NOT ESTABLISHED",
+   "owner_requested": "PARTIAL",
+   "deviation": "Every mechanism tested was designed by people or Claude sessions. Machine-generated instances exist only inside human-written templates (LIB-1 library entries; the /root/RSI-X 4-6 template grammar). That does not meet 'beyond human-authored templates'.",
+   "summary": "Machine-generated instances only inside human-written templates.",
+   "evidence": [
+    "E03",
+    "E11"
+   ]
+  },
+  {
+   "id": "inheritance",
+   "name": "Generational inheritance",
+   "status": "REPRODUCED LOCALLY (mechanics only)",
+   "owner_requested": "REPRODUCED LOCALLY",
+   "summary": "LIB-1 lineages (3 generations, 32 worlds) were re-executed byte-identically by a non-author session. No inherited change has been validated as beneficial: benefit NOT ESTABLISHED.",
+   "evidence": [
+    "E04",
+    "E03"
+   ]
+  },
+  {
+   "id": "compounding",
+   "name": "Sustained compounding",
+   "status": "NOT ESTABLISHED",
+   "owner_requested": "NOT ESTABLISHED",
+   "summary": "LIB-1 discoveries decline per generation (2.28 -> 0.53). /root/RSI-X plateaus after G1: G1-G9 0.5648, G10 0.5723 (unverified).",
+   "evidence": [
+    "E03",
+    "E11"
+   ]
+  },
+  {
+   "id": "transfer",
+   "name": "Synthetic transfer",
+   "status": "NOT ESTABLISHED",
+   "owner_requested": "Partial evidence",
+   "deviation": "The only positive transfer number (G5 0.7193 vs random 0.4999) comes from the unverified harness, on families from the same generator style. Verified evidence is negative: LIB-1 harms unseen motifs; ARX-1 META -0.688 on unfamiliar tasks.",
+   "summary": "Verified evidence negative; positive number only in the unverified harness.",
+   "evidence": [
+    "E03",
+    "E05",
+    "E11"
+   ]
+  },
+  {
+   "id": "real_transfer",
+   "name": "Real-world transfer",
+   "status": "NOT TESTED",
+   "owner_requested": "Not established",
+   "summary": "No real-world task has been tried.",
+   "evidence": []
+  },
+  {
+   "id": "research",
+   "name": "Autonomous research",
+   "status": "NOT TESTED",
+   "owner_requested": "PARTIAL",
+   "deviation": "All experiments are designed and orchestrated by Claude sessions following the owner's briefs. No system has been tested for choosing its own experiments.",
+   "summary": "Not tested; orchestration is human and Claude-session.",
+   "evidence": []
+  },
+  {
+   "id": "reproducibility",
+   "name": "Public reproducibility",
+   "status": "PARTIAL UNTIL EXTERNAL REPLICATION",
+   "owner_requested": "PARTIAL UNTIL EXTERNAL REPLICATION",
+   "summary": "Code, preregistrations, raw data and verifiers are public; internal re-executions exist; independent external replications: 0.",
+   "evidence": [
+    "E04",
+    "E03",
+    "E08"
+   ]
+  }
+ ],
+ "independent_replications": [],
+ "blockers": [
+  {
+   "rank": 1,
+   "text": "No valid, powered promotion gate had ever been used: the PS1 2-seed gate accepts 27.5% of null changes and detects a real +0.043 only 57% of the time. The sequential replacement costs 5-13x more evaluation; whether that produces more validated improvements per unit compute (PS2) is unknown.",
+   "evidence": [
+    "E08",
+    "E09"
+   ]
+  },
+  {
+   "rank": 2,
+   "text": "Every tested improver change so far is neutral or harmful at equal compute (LIB-1, ARX-1, PS1).",
+   "evidence": [
+    "E03",
+    "E05",
+    "E06"
+   ]
+  },
+  {
+   "rank": 3,
+   "text": "No mechanism beyond human-authored templates: the harness's G1 and G10 'inventions' are the human-written epsilon_decay template with different sampled numbers; LIB-1 library entries are found inside a human-written template.",
+   "evidence": [
+    "E11",
+    "E03"
+   ]
+  },
+  {
+   "rank": 4,
+   "text": "No genuinely different task environment for transfer.",
+   "evidence": [
+    "E05"
+   ]
+  },
+  {
+   "rank": 5,
+   "text": "Zero independent external replications.",
+   "evidence": []
+  }
+ ],
+ "activity": [
+  {
+   "when": "2026-12-19 00:33",
+   "evidence": "E16",
+   "text": "Session 90ab58 independently re-executed the harness: sealed scores reproduce, policy lineage does not (43 of 88 JSON artifacts differ); agrees with b731b1."
+  },
+  {
+   "when": "2026-12-19 00:30",
+   "evidence": "E05",
+   "text": "ARX-1 full report (00-19), verifier v1.1 PASS, tamper 10/10."
+  },
+  {
+   "when": "2026-12-19 00:21",
+   "evidence": "E14",
+   "text": "cain-42-rsi-x audit: G0-G5 policy lineage does not reproduce; the harness's second-order metric is in-sample; SO2 confirmatory preregistered before its seed round."
+  },
+  {
+   "when": "2026-12-19 00:16",
+   "evidence": "E13",
+   "text": "PS2 development pilot complete (6 lineages): inconclusive; 1 promotion, no false promotions."
+  },
+  {
+   "when": "2026-12-19 00:08",
+   "evidence": "E15",
+   "text": "Another session published the /root/RSI-X harness as cainstudio/cain-42-rsi-x."
+  },
+  {
+   "when": "2026-12-19 00:10",
+   "evidence": "E11",
+   "text": "Published the unexplained /root/RSI-X folder as UNVERIFIED, with its file timeline and audit findings."
+  },
+  {
+   "when": "2026-12-18 23:51",
+   "evidence": "E09",
+   "text": "PS2 code and analysis committed before results; development pilot running."
+  },
+  {
+   "when": "2026-12-18 23:47",
+   "evidence": "E05",
+   "text": "ARX-1 confirmatory results: NO_EFFECT; META -0.688 vs matched search on unfamiliar tasks."
+  },
+  {
+   "when": "2026-12-18 23:37",
+   "evidence": "E08",
+   "text": "PS1 objective repair: the 2-seed gate is not a valid test; sequential gate adopted for PS2."
+  },
+  {
+   "when": "2026-12-18 22:20",
+   "evidence": "E06",
+   "text": "PS1 calibration: 0 promotions; earlier mechanism claim (978e648) retracted."
+  },
+  {
+   "when": "2026-12-18 22:08",
+   "evidence": "E04",
+   "text": "LIB-1 non-author review: 32/32 byte-identical re-execution; one verifier gap found."
+  },
+  {
+   "when": "2026-12-18 21:40",
+   "evidence": "E03",
+   "text": "LIB-1 confirmatory: primary inconclusive, inheritance explained by compute."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E01",
+   "title": "RSI-X machinery, sealed-set commitments, verifier v2.2 (merged to main)",
+   "date": "2026-12-18",
+   "branch": "main",
+   "commit": "d5257ecbe901a4c3f872763bf72da210899dd246",
+   "authors": "sessions da6199 / 0aa395",
+   "provenance": "HUMAN-DESIGNED (Claude sessions)",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL",
+   "result": "Machinery built and tested; no ladder level of RSI-X was ever run on it (all NOT TESTED in its own index).",
+   "pins": [
+    {
+     "path": "RSI_X_EVIDENCE_INDEX.md",
+     "sha256": "ad1b983f0efb377bca8111249010577c2ad60150850b71d932b4d12dd61e8e6e"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E02",
+   "title": "LINEAGE-2 cross-host reproduction (preregistered)",
+   "date": "2026-12-18",
+   "branch": "la-dev-b731b1",
+   "commit": "640912a5378a8433e15c5e8a25db579c6da32168",
+   "authors": "session 90ab58 (run), b731b1 (publication)",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "FAILED",
+   "result": "Preregistered byte-match H-X1 FAILED on a timestamp field; 274/274 leaf paths matched post hoc. Same-code reproduction, not replication.",
+   "pins": [
+    {
+     "path": "reviews/LA_90ab58/lineage2_crosshost/COMPARISON.txt",
+     "sha256": "debd1a7f3cf612beb34901ca61d1320e18adba719a628f5a0ce45e76b8d3140c"
+    },
+    {
+     "path": "reviews/LA_90ab58/lineage2_crosshost/PREREG_LA_XHOST_LINEAGE2.md",
+     "sha256": "d5857bfb6bd8ba5b65c942719fde69aef3aa0fb975f1924e9a621486f8cc98bf"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E03",
+   "title": "LIB-1: inherited compression library vs equal-compute search (preregistered, drand seeds, 32 worlds)",
+   "date": "2026-12-18",
+   "branch": "la-lib1-90ab58",
+   "commit": "d5005f4452880581386997a28899a5b5712e7f28",
+   "authors": "session 90ab58",
+   "provenance": "HUMAN-DESIGNED mechanism; library entries are machine-discovered within a human-written template",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "INCONCLUSIVE",
+   "result": "Primary H1 LIB vs plain search at equal compute: -0.020 [-0.091, +0.056], 15/32 wins. Inherited library harms structural tasks (H5 -0.061 [-0.100, -0.023]). New shortcuts per generation fell 2.28 -> 0.53. Verdict INHERITANCE_SPECIFIC_BUT_COMPUTE_EXPLAINED.",
+   "pins": [
+    {
+     "path": "REPORT.md",
+     "sha256": "54ce7072f95a4c0c394778b069b6fd00282a9cb1d6a859080ba3e886710a4fb7"
+    },
+    {
+     "path": "PREREGISTRATION.md",
+     "sha256": "90eef4bb89e6b7d4bc746f04bc6dd41e8d34a1f962b925ca06c8ab619a257990"
+    },
+    {
+     "path": "confirm/ANALYSIS.json",
+     "sha256": "7982824c4f70c520203eae5a0908d73d6532f92a57a5e8de2337ea1d66f160ed"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E04",
+   "title": "LIB-1 non-author forensic review and verifier red team",
+   "date": "2026-12-18",
+   "branch": "la-arx-review-b731b1",
+   "commit": "47bf21c4ac84b51f106c4f73b404837579eacc9c",
+   "authors": "session b731b1 (internal, not independent)",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "PASSED",
+   "result": "32/32 worlds re-executed byte-identical; all contrasts recomputed and matched; drand round checked on 4 relays. Found a verifier gap: a coherent forgery of an unsampled world passes verify.py --rerun 4.",
+   "pins": [
+    {
+     "path": "evidence/adaptive-recursive-evolution/00_LIB1_FORENSIC_REVIEW.md",
+     "sha256": "bca5442510c84f3b37d3e91fce31c1ce48d7b50534888ad96d3a7791654563d2"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md",
+     "sha256": "3c35dff27eb1e3e2f6223a833afd47c28adaec86332f565006a2b63df8169056"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/review_b731b1/independent_check_full.json",
+     "sha256": "cc65aa2ed9e4772727ea3892c78dc03094c46e51f993a7ffd982b52fd5d9e9d4"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E05",
+   "title": "ARX-1: adaptive meta-strategy (META) vs matched-compute search (preregistered, 32 worlds)",
+   "date": "2026-12-18",
+   "branch": "la-arx-90ab58",
+   "commit": "35f6d8ca897c79c8cc247bbe5823ce9d5ffb6e8e",
+   "authors": "session 90ab58",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "FAILED",
+   "result": "Primary H1 META - MATCHED on unfamiliar tasks: -0.688 [-0.708, -0.670], 0/32 wins. Verdict NO_EFFECT (as the preregistration predicted). META costs 18.3x LIB-1's improvement compute. Prereg 4ef038d pushed before the seed round. Report 00-19 at 35f6d8c. Verifier v1.0 failed on two verifier defects (kept and explained); v1.1 passes, V6 re-runs byte-identical; tamper 10/10.",
+   "pins": [
+    {
+     "path": "evidence/adaptive-recursive-evolution/10_MATCHED_COMPUTE_RESULTS.md",
+     "sha256": "a5bb37eb8c737fd60799213c7c66cb73adb7c1d4e1d96e9e401a231cac68002c"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/PREREGISTRATION.md",
+     "sha256": "dd698c1f8bec60ad5a7e5e114fa2e134c8e11a5a7fa5e18bcc8c555fd77fcaed"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/confirm/ANALYSIS.json",
+     "sha256": "80ab3eca3d24392a888fb0efde9529479a297fa14f72193e353caf1258134007"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md",
+     "sha256": "69066d078aae6ac1df191372cb5515b355ae2509dfe11d3df0d7474c350e402b"
+    },
+    {
+     "path": "evidence/adaptive-recursive-evolution/13_NEGATIVE_RESULTS.md",
+     "sha256": "bb69a5b9a492e5b66c8dfd2529dbf0658c8743b687f75fba43743cbe1636291c"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E06",
+   "title": "PS1-EXP1 calibration: improver3 meta-improver with hypothesis learning, G0->G3, 2 lineages",
+   "date": "2026-12-18",
+   "branch": "la-dev-b731b1",
+   "commit": "83f9d06c8375e8c14cfd45172fbb0bc5d422121b",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED (hypotheses H1-H10 human-authored)",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "FAILED",
+   "result": "0 of 12 gate decisions accepted (6 more were no-change). Final improvers behaviourally identical to G0. Confirmatory campaign deliberately not run.",
+   "corrects": "E07",
+   "pins": [
+    {
+     "path": "studies/ps1/calibration/CALIBRATION_RESULTS.md",
+     "sha256": "a915b8ae0927f899e82dd9c5d4af460d2312b268478e32bccadf6114fcc65abb"
+    },
+    {
+     "path": "studies/ps1/calibration/CALIBRATION_SUMMARY.json",
+     "sha256": "bebc6cf8dfbefbe6b428b58df520039bd0786987aee4b8b26c876920ed0156dc"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E07",
+   "title": "PS1 calibration, first write-up (mechanism claim RETRACTED)",
+   "date": "2026-12-18",
+   "branch": "la-dev-b731b1",
+   "commit": "978e648e291652197671adc6709859d5da6b23b6",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "HISTORICAL OR SUPERSEDED",
+   "outcome": "HISTORICAL OR SUPERSEDED",
+   "result": "Claimed the inner judge rewards accepting more edits. Wrong: the judge scores the product on 12 instances. Superseded by E06 (83f9d06) and E08.",
+   "superseded_by": "E06",
+   "pins": [
+    {
+     "path": "studies/ps1/calibration/CALIBRATION_RESULTS.md",
+     "sha256": "1d3543667e4c039e6750ef6de1d66f70d70d9645b26062b713f5b7f1337f1dcf"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E08",
+   "title": "PS1 objective repair R1-R3: why calibration failed (re-judging, known-effect gate controls, gate operating characteristics)",
+   "date": "2026-12-18",
+   "branch": "la-dev-b731b1",
+   "commit": "61314f0f9dc8c3b62a28fbee649ed9396e2251e1",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL",
+   "result": "The judge's most-picked change (margin->0) is a real +0.043 [+0.006, +0.080] on 32 seeds (exploratory; not Holm-significant across 4 pairs); one pick was harmful (-0.059). The 2-seed gate accepts 27.5% of null changes and has 57% power at +0.043 (simulation on measured noise). A sequential 8/16/32 gate: 3.2% false acceptance, 76% power, 5-13x evaluation cost.",
+   "pins": [
+    {
+     "path": "evidence/ps1-objective-repair/00_CALIBRATION_FORENSIC_AUDIT.md",
+     "sha256": "66ad3b7bbb7a4dc0e336dd3016b0963309c7500ad41ceb8a40cf15d6df146d48"
+    },
+    {
+     "path": "evidence/ps1-objective-repair/01_OBJECTIVE_MISMATCH_ANALYSIS.md",
+     "sha256": "66766dea0766538ebc6e1aab1639660a73ce3723b939bdf1dd07e163c59c1027"
+    },
+    {
+     "path": "evidence/ps1-objective-repair/02_OUTER_GATE_POWER_ANALYSIS.md",
+     "sha256": "4a27e6df7c93695d807f9fd2f6c68dc227c574fa450f85e40030610953014835"
+    },
+    {
+     "path": "evidence/ps1-objective-repair/raw/R2_gate_controls.json",
+     "sha256": "c4ce565c7028603b9d540afd0f206421283b0813a6549891ea99e1527020fee6"
+    },
+    {
+     "path": "evidence/ps1-objective-repair/raw/R3_gate_oc_SIMULATION.json",
+     "sha256": "519f6077e9401d64afef3796caab2ddabeddd8ccbcada6b88548341e7354d028"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E09",
+   "title": "PS2: original vs two-stage RECHECK meta-judge at equal product runs, sequential promotion gate, independent audit seeds",
+   "date": "2026-12-18",
+   "branch": "la-dev-b731b1",
+   "commit": "ffaf37777c6fa0530ce116b564eee1df117e9af8",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "EXPERIMENTAL",
+   "result": "Code and analysis committed before results. Development pilot (6 lineages) running; no results yet. A pairing bug found in pilot v1 was fixed in b5744f6 and the v1 run discarded.",
+   "pins": [
+    {
+     "path": "studies/ps1/ps2.py",
+     "sha256": "4c219dab99178867d025be5653af696a315d7b79efc6ec21e2242d2aa5cd7b54"
+    },
+    {
+     "path": "studies/ps1/analyze_ps2.py",
+     "sha256": "6c69b9450c44b95ec0cf26bc783889cbbc5c21bc0900636f81ffd267f9ff29c4"
+    },
+    {
+     "path": "engine/improver3.py",
+     "sha256": "6576dd2f3f64030a602793bb83869529f06c8ac77b1b64f5003ce8ec05f26f65"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E10",
+   "title": "docs/RSI-X: mission, architecture, capability status (session 90ab58; reviewed by b731b1)",
+   "date": "2026-12-18",
+   "branch": "la-docs-rsix-90ab58",
+   "commit": "79bd03544f23a8e6fef2f10fc83bb0b34c892464",
+   "authors": "session 90ab58",
+   "provenance": "documentation",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL",
+   "result": "Documentation, not evidence. Corrections from review applied.",
+   "pins": [
+    {
+     "path": "docs/RSI-X/RSIX_STATUS.json",
+     "sha256": "eaea33433403e9418558a01e9c4fe24da681966f67b2246f8bb001fa5eb356a2"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E11",
+   "title": "/root/RSI-X G0-G10 harness, campaign 2 and its own 'PS1 objective repair' (author unknown)",
+   "date": "2026-12-18",
+   "branch": "rsix-hq-b731b1",
+   "commit": "SELF",
+   "authors": "unknown",
+   "provenance": "unknown; mechanisms in it are human-authored templates per its own docs",
+   "verification": "UNVERIFIED / PROVENANCE UNKNOWN",
+   "outcome": "INCONCLUSIVE",
+   "result": "Reports G0 0.4584 -> G1-G9 0.5648 (plateau) -> G10 0.5723; second order +0.0052 [-0.0206, +0.0309]. 5 eval seeds; G0-vs-G5 not compute-matched; 'preregistration' written 12 s before results by the same run; one result has no runner. Reproduction by 90ab58 pending.",
+   "pins": [
+    {
+     "path": "RSI-X/experiments/local-RSI-X-provenance-unknown/PROVENANCE.md",
+     "sha256": "1d83c0b6f034e5714c7199f04a0ca29f6241fada68a32f1c094a698d718f3fa6"
+    },
+    {
+     "path": "RSI-X/experiments/local-RSI-X-provenance-unknown/reports/CAMPAIGN2_REPORT.md",
+     "sha256": "c8a0d6c573d8e649533398ad0dba2591bae8e1bc854b18574adb4356bbffe860"
+    },
+    {
+     "path": "RSI-X/experiments/local-RSI-X-provenance-unknown/experiments/campaign2/second_order_campaign2.json",
+     "sha256": "3219cab9999d9cbb3c75e8d2268a9ce6e3d33decbe5e5c8db1436fb61d8e2cd2"
+    },
+    {
+     "path": "RSI-X/experiments/local-RSI-X-provenance-unknown/verification/SHA256SUMS.txt",
+     "sha256": "9664fabd745ba959c2c387e8876651835f9577f70441432d75466c39cc029b95"
+    }
+   ],
+   "repo": "cainstudio/cain43-rsi-improver-001"
+  },
+  {
+   "id": "E12",
+   "title": "CAIN-42 program-wide RSI evidence atlas (other studies, about 950 repositories)",
+   "date": "2026-12-18",
+   "repo": "cainstudio/cain42-rsi-evidence-atlas",
+   "branch": "main",
+   "commit": "49e8af28991c9b008252410cbde0a61838bb447c",
+   "authors": "multiple CAIN-42 sessions",
+   "provenance": "mixed; see atlas",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL",
+   "result": "Program-wide index. First-order improvement partially supported (Stream V2 +0.150, re-executed); second-order NOT ESTABLISHED (RSI-SO-1 +0.020 [-0.025, +0.065]). Not RSI-X itself; linked, not copied.",
+   "pins": []
+  },
+  {
+   "id": "E13",
+   "title": "PS2 development pilot: 6 lineages, SINGLE vs RECHECK vs RANDOM_EDIT vs NONE with sequential gate and audit seeds",
+   "date": "2026-12-19",
+   "repo": "cainstudio/cain43-rsi-improver-001",
+   "branch": "la-dev-b731b1",
+   "commit": "00166bf3b39f0fd2bf96efcd66a4687088d62756",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "INCONCLUSIVE",
+   "result": "1 promotion in 6 lineages (SINGLE, audit +0.033); RECHECK 0 promotions at about 1/4 of SINGLE's system compute; RANDOM_EDIT 0; no false promotions. Confirmatory PS2 not feasible on this host (hundreds of lineages needed); second-order testing moved to SO2.",
+   "pins": [
+    {
+     "path": "studies/ps1/ps2_dev/PS2_DEV_PILOT_RESULTS.md",
+     "sha256": "e2c7c22ff759eabc45f44bfa2b170c2543fb8c849553302ab7ae7645999e7825"
+    },
+    {
+     "path": "studies/ps1/ps2_dev/ANALYSIS_dev.json",
+     "sha256": "0892db2307ca35dd94301b310c30477d04599b730c9824993e35e8db6eefe254"
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "title": "Audit of cain-42-rsi-x, G0-G5 re-execution, in-sample vs validated discovery yield, SO2 preregistration (research/b731b1)",
+   "date": "2026-12-19",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "research/b731b1",
+   "commit": "1d79e9555eba4a4c04765d5da2c45fc6a90858aa",
+   "authors": "session b731b1",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "PUBLISHED BUT NOT INDEPENDENTLY REPRODUCED",
+   "outcome": "PARTIAL",
+   "result": "Re-execution of the harness from its baseline snapshot: mechanism lineage reproduces, policy lineage diverges at G3 (snapshot code differs from its own manifest in 4 files). The harness's second-order metric is in-sample: about 0.19 in-sample vs 0.06 validated, correlation 0.15-0.21 (dev, 400 episodes). Dev lead: G5 policy - G0 validated yield +0.0133 [+0.0016, +0.0250]. SO2 confirmatory (N=2000, drand round 6740310) preregistered and pushed before the round.",
+   "pins": []
+  },
+  {
+   "id": "E15",
+   "title": "cainstudio/cain-42-rsi-x main: publication of the /root/RSI-X harness by another session",
+   "date": "2026-12-19",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "main",
+   "commit": "4d443f3",
+   "authors": "unknown session (owner account)",
+   "provenance": "unknown",
+   "verification": "UNVERIFIED / PROVENANCE UNKNOWN",
+   "outcome": "INCONCLUSIVE",
+   "result": "Same package as E11, published at 00:08Z on 19 Dec with status labels (invention PARTIAL, inheritance REPRODUCED LOCALLY, autonomous research PARTIAL, transfer PARTIAL) that E14's audit finds unsupported; corrections proposed by pull request.",
+   "pins": []
+  },
+  {
+   "id": "E16",
+   "title": "Independent re-execution of the cain-42-rsi-x harness and C3 pilots by session 90ab58",
+   "date": "2026-12-19",
+   "repo": "cainstudio/cain-42-rsi-x",
+   "branch": "research/audit-and-c2plus",
+   "commit": "31b9663",
+   "authors": "session 90ab58 (internal, not independent of CAIN-42)",
+   "provenance": "HUMAN-DESIGNED",
+   "verification": "LOCALLY VERIFIED",
+   "outcome": "PARTIAL",
+   "result": "C3a/C3b re-execute identically. G0-G5 from the baseline snapshot: 45 of 88 JSON artifacts identical, 43 differ; sealed scores match, policy lineage and second-order test do not. Agrees with E14's re-execution. Re-run second order +0.0425 [0.004, 0.081] is post hoc and fragile, not a claim.",
+   "pins": []
+  }
+ ],
+ "excluded": [
+  "private Miami RSI-X engine (no authorized access; not searched)",
+  "PBFT/consensus source and live state, node identity and key files (security-sensitive infrastructure)",
+  "credentials of any kind",
+  "/root/cain-repo.git (private CAIN-42 engine repository; not RSI-X public evidence)",
+  "containerd image layers with product proof bundles (CAIN-42 product evidence, indexed by the atlas, not RSI-X)"
+ ],
+ "key_results": [
+  {
+   "text": "G0 improver vs no improvement (positive control), solve rate",
+   "value": "+0.113 [+0.076, +0.149]",
+   "n": "32 paired seeds",
+   "scope": "synthetic list tasks",
+   "class": "PUBLISHED",
+   "evidence": "E08"
+  },
+  {
+   "text": "Judge's most-picked improver change (margin->0) re-measured",
+   "value": "+0.043 [+0.006, +0.080]",
+   "n": "32 paired seeds",
+   "scope": "exploratory; not Holm-significant over 4 pairs",
+   "class": "PUBLISHED",
+   "evidence": "E08"
+  },
+  {
+   "text": "LIB-1 inherited library vs plain search at equal compute (primary)",
+   "value": "-0.020 [-0.091, +0.056]",
+   "n": "32 worlds",
+   "scope": "preregistered; inconclusive",
+   "class": "LOCALLY VERIFIED",
+   "evidence": "E03"
+  },
+  {
+   "text": "ARX-1 META vs matched-compute search, unfamiliar tasks (primary)",
+   "value": "-0.688 [-0.708, -0.670]",
+   "n": "32 worlds",
+   "scope": "preregistered; harmful",
+   "class": "PUBLISHED",
+   "evidence": "E05"
+  },
+  {
+   "text": "Harness: validated discovery yield, G5 policy vs G0 policy (equal budget)",
+   "value": "+0.0133 [+0.0016, +0.0250]",
+   "n": "400 episodes",
+   "scope": "development; metric chosen after looking; confirmatory SO2 running",
+   "class": "PUBLISHED",
+   "evidence": "E14"
+  },
+  {
+   "text": "Second order in the unverified harness (G7 vs frozen G0 discovery yield)",
+   "value": "+0.0052 [-0.0206, +0.0309]",
+   "n": "30 meta-episodes",
+   "scope": "unverified; selected-then-tested",
+   "class": "UNVERIFIED",
+   "evidence": "E11"
+  }
+ ]
+}
