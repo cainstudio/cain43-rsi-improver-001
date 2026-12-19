@@ -1,0 +1,20 @@
+{
+ "HUMAN_DESIGNED": [
+  "strategies S0-S4",
+  "cost gate",
+  "leave-one-out retirement",
+  "fallback-first activation",
+  "META argmax-over-menu rule",
+  "META_LITE regression trigger",
+  "meta-probe construction",
+  "LIB-1 substrate"
+ ],
+ "MACHINE_CHOSEN": [
+  "META/META_LITE strategy choice per world and generation (counts in CAPABILITY_SELECTION_RESULTS.json)"
+ ],
+ "MACHINE_GENERATED": [
+  "library entries (LIB-1 compression of solved programs), with ids and provenance in CAPABILITY_REGISTRY.json"
+ ],
+ "MACHINE_INVENTED_MECHANISMS": [],
+ "note": "No mechanism in ARX-1 was invented by the system. Strategy choice was a tie-break toward S0 in most generations (dev audit 8/8; confirm: S0 chosen 105/128)."
+}

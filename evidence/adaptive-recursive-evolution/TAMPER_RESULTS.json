@@ -1,0 +1,86 @@
+[
+ {
+  "case": "T0 CONTROL: untampered copy (must PASS)",
+  "detected": false,
+  "first_errors": []
+ },
+ {
+  "case": "T1 fabricated successful capability",
+  "detected": true,
+  "first_errors": [
+   "C2 world 59648807 g3 META: capability 0352f491a5a6 has no promote decision",
+   "C4 world 59648807 g3 META: test library != ACTIVE capabilities"
+  ]
+ },
+ {
+  "case": "T2 false provenance",
+  "detected": true,
+  "first_errors": [
+   "C1 world 59648807 g3 LIB1: bad provenance a1880bb92bfc",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ },
+ {
+  "case": "T3 edited promotion decision",
+  "detected": true,
+  "first_errors": [
+   "C2 world 59648807 g0 LIB1: promotion of a1880bb92bfc not supported by its gate",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ },
+ {
+  "case": "T4 omitted improvement/retrieval cost",
+  "detected": true,
+  "first_errors": [
+   "C5 world 59648807 g3: improvement ops decreased",
+   "C5 world 59648807 g3: MATCHED budget does not equal B + META improvement ops / n_test"
+  ]
+ },
+ {
+  "case": "T5 falsely reported fallback",
+  "detected": true,
+  "first_errors": [
+   "C8 world 59648807 g0 META: library not invoked although f == 0",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ },
+ {
+  "case": "T6 swapped task identity",
+  "detected": true,
+  "first_errors": [
+   "C7 world 59648807 g3 META unseen: task identity mismatch",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ },
+ {
+  "case": "T7 forged generation parent",
+  "detected": true,
+  "first_errors": [
+   "C4 world 59648807 g1 LIB1: capability record a1880bb92bfc (born g0) disappeared",
+   "V5 recomputed analysis differs from confirm/ANALYSIS.json"
+  ]
+ },
+ {
+  "case": "T8 modified raw result",
+  "detected": true,
+  "first_errors": [
+   "V5 recomputed analysis differs from confirm/ANALYSIS.json",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ },
+ {
+  "case": "T9 changed preregistration",
+  "detected": true,
+  "first_errors": [
+   "V2 PREREGISTRATION.md hash mismatch"
+  ]
+ },
+ {
+  "case": "T10 capability worse than declared baseline",
+  "detected": true,
+  "first_errors": [
+   "C2 world 59648807 g0 ADAPT_FIXED: promotion of 89e7be7e6354 not supported by its gate",
+   "V7 world_59648807.json differs from RAW_LOCK"
+  ]
+ }
+]

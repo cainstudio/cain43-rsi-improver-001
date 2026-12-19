@@ -1,0 +1,157 @@
+{
+ "seed": 2202,
+ "generations": [
+  {
+   "gen": 0,
+   "chosen": "S0_LIB1",
+   "per_strategy": {
+    "S0_LIB1": {
+     "improve_ops": 27749,
+     "meta_probe_ops": 7683,
+     "meta_probe_solved": 5,
+     "n_batch_calls": 4
+    },
+    "S1_COST": {
+     "improve_ops": 66185,
+     "meta_probe_ops": 8855,
+     "meta_probe_solved": 5,
+     "n_batch_calls": 5
+    },
+    "S2_COST_RETIRE": {
+     "improve_ops": 66185,
+     "meta_probe_ops": 8855,
+     "meta_probe_solved": 5,
+     "n_batch_calls": 5
+    },
+    "S3_LIB1_FALLBACK": {
+     "improve_ops": 27749,
+     "meta_probe_ops": 8931,
+     "meta_probe_solved": 5,
+     "n_batch_calls": 4
+    },
+    "S4_COST_RETIRE_FB": {
+     "improve_ops": 69621,
+     "meta_probe_ops": 8855,
+     "meta_probe_solved": 5,
+     "n_batch_calls": 5
+    }
+   },
+   "total_ops_cum": 300668,
+   "duplicate_ops_cum": 115694
+  },
+  {
+   "gen": 1,
+   "chosen": "S0_LIB1",
+   "per_strategy": {
+    "S0_LIB1": {
+     "improve_ops": 42402,
+     "meta_probe_ops": 9395,
+     "meta_probe_solved": 3,
+     "n_batch_calls": 4
+    },
+    "S1_COST": {
+     "improve_ops": 85142,
+     "meta_probe_ops": 9943,
+     "meta_probe_solved": 3,
+     "n_batch_calls": 5
+    },
+    "S2_COST_RETIRE": {
+     "improve_ops": 155787,
+     "meta_probe_ops": 9943,
+     "meta_probe_solved": 3,
+     "n_batch_calls": 8
+    },
+    "S3_LIB1_FALLBACK": {
+     "improve_ops": 46902,
+     "meta_probe_ops": 10895,
+     "meta_probe_solved": 3,
+     "n_batch_calls": 4
+    },
+    "S4_COST_RETIRE_FB": {
+     "improve_ops": 178580,
+     "meta_probe_ops": 11443,
+     "meta_probe_solved": 3,
+     "n_batch_calls": 8
+    }
+   },
+   "total_ops_cum": 861100,
+   "duplicate_ops_cum": 323212
+  },
+  {
+   "gen": 2,
+   "chosen": "S0_LIB1",
+   "per_strategy": {
+    "S0_LIB1": {
+     "improve_ops": 39647,
+     "meta_probe_ops": 10411,
+     "meta_probe_solved": 2,
+     "n_batch_calls": 4
+    },
+    "S1_COST": {
+     "improve_ops": 82211,
+     "meta_probe_ops": 10377,
+     "meta_probe_solved": 2,
+     "n_batch_calls": 5
+    },
+    "S2_COST_RETIRE": {
+     "improve_ops": 193668,
+     "meta_probe_ops": 10359,
+     "meta_probe_solved": 2,
+     "n_batch_calls": 10
+    },
+    "S3_LIB1_FALLBACK": {
+     "improve_ops": 44147,
+     "meta_probe_ops": 11411,
+     "meta_probe_solved": 2,
+     "n_batch_calls": 4
+    },
+    "S4_COST_RETIRE_FB": {
+     "improve_ops": 223876,
+     "meta_probe_ops": 11359,
+     "meta_probe_solved": 2,
+     "n_batch_calls": 10
+    }
+   },
+   "total_ops_cum": 1498566,
+   "duplicate_ops_cum": 513773
+  },
+  {
+   "gen": 3,
+   "chosen": "S0_LIB1",
+   "per_strategy": {
+    "S0_LIB1": {
+     "improve_ops": 46936,
+     "meta_probe_ops": 11149,
+     "meta_probe_solved": 1,
+     "n_batch_calls": 4
+    },
+    "S1_COST": {
+     "improve_ops": 118195,
+     "meta_probe_ops": 11220,
+     "meta_probe_solved": 1,
+     "n_batch_calls": 6
+    },
+    "S2_COST_RETIRE": {
+     "improve_ops": 299760,
+     "meta_probe_ops": 12000,
+     "meta_probe_solved": 0,
+     "n_batch_calls": 13
+    },
+    "S3_LIB1_FALLBACK": {
+     "improve_ops": 50936,
+     "meta_probe_ops": 11649,
+     "meta_probe_solved": 1,
+     "n_batch_calls": 4
+    },
+    "S4_COST_RETIRE_FB": {
+     "improve_ops": 315519,
+     "meta_probe_ops": 11690,
+     "meta_probe_solved": 1,
+     "n_batch_calls": 13
+    }
+   },
+   "total_ops_cum": 2387620,
+   "duplicate_ops_cum": 752756
+  }
+ ]
+}

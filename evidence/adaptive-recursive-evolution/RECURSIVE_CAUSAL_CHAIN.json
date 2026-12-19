@@ -1,0 +1,30 @@
+{
+ "claimed_chain": "better promotion strategy (META) -> better library -> better unfamiliar performance",
+ "links": [
+  {
+   "link": "META strategy selection beats fixed human combination (ALL tasks)",
+   "test": "H5",
+   "supported": true,
+   "mean": 0.05
+  },
+  {
+   "link": "META beats random strategy choice",
+   "test": "H6",
+   "supported": false,
+   "mean": 0.03020833333333333
+  },
+  {
+   "link": "META's library beats LIB-1's on unfamiliar tasks",
+   "test": "H2",
+   "supported": false,
+   "mean": 0.00546875
+  },
+  {
+   "link": "net gain at matched compute on unfamiliar tasks",
+   "test": "H1",
+   "supported": false,
+   "mean": -0.68828125
+  }
+ ],
+ "conclusion": "CHAIN BROKEN: no recursive causal improvement. H5 holds only because ADAPT_FIXED's near-empty library loses familiar-motif solves; META itself mostly reproduces LIB-1."
+}

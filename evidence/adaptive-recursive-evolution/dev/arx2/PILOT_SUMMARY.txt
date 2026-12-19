@@ -1,0 +1,18 @@
+worlds 4
+UNF BASE               [0.3, 0.3, 0.3, 0.3, 0.3, 0.3]
+UNF MATCHED            [0.581, 0.756, 0.756, 0.781, 0.781, 0.794]
+UNF LIB1               [0.275, 0.275, 0.275, 0.256, 0.244, 0.238]
+UNF GEN                [0.275, 0.275, 0.269, 0.275, 0.281, 0.306]
+UNF GEN_FIXED_SIGMA    [0.275, 0.275, 0.275, 0.269, 0.263, 0.256]
+UNF GEN_RANDOM         [0.263, 0.275, 0.231, 0.212, 0.219, 0.212]
+UNF THETA_FINAL_FRESH  [0.275, 0.263, 0.263, 0.269, 0.269, 0.3]
+theta GEN final [{'margin': -1, 'w_unf': 0.0, 'lam': 0.892, 'f': 0.0, 'cap': 0, 'k': 1}, {'margin': 0, 'w_unf': 1.0, 'lam': 0.939, 'f': 0.0, 'cap': 0, 'k': 4}, {'margin': -1, 'w_unf': 1.0, 'lam': 0.0, 'f': 0.0, 'cap': 2, 'k': 1}, {'margin': -1, 'w_unf': 0.0, 'lam': 0.119, 'f': 0.0, 'cap': 12, 'k': 1}]
+sigma GEN final [4.0, 4.0, 4.0, 4.0]
+improvement ops final {'LIB1': 226297.75, 'GEN': 623318.5, 'GEN_FIXED_SIGMA': 538832.5, 'GEN_RANDOM': 579865.75}
+MATCHED budget final 8791
+transplant THETA0                 unf 0.275 matched 0.662 ops 101604
+transplant GEN_FINAL              unf 0.294 matched 0.662 ops 104952
+transplant GEN_FIXED_SIGMA_FINAL  unf 0.250 matched 0.681 ops 115949
+transplant GEN_RANDOM_FINAL       unf 0.244 matched 0.681 ops 106738
+transplant BASE                   unf 0.306 matched 0.000 ops 0
+generations where GEN adopted a machine-generated mutant: 21 of 24

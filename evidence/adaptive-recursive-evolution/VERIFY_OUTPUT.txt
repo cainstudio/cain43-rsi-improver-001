@@ -1,0 +1,5 @@
+info: V7 lock commit time 1797637632 audit round time 1797637710
+info: V6 audit sample from round 6740223 : [1003008537, 2555217120]
+V6 world 1003008537 re-executed byte-identically
+V6 world 2555217120 re-executed byte-identically
+VERIFY PASS

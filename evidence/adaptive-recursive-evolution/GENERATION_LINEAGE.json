@@ -1,0 +1,7365 @@
+{
+"code_commit_frozen": "4ef038d",
+"lineage": [
+{
+"world": 1003008537,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 21840,
+"ADAPT_FIXED": 69409,
+"META": 315183,
+"RANDOM_STRATEGY": 69409,
+"META_LITE": 322189,
+"FRESH_META": 21840
+},
+"active": {
+"LIB1": [
+"03d0fc37e62c",
+"4b7bade70c83"
+],
+"ADAPT_FIXED": [],
+"META": [
+"03d0fc37e62c",
+"4b7bade70c83"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"03d0fc37e62c",
+"4b7bade70c83"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1003008537,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 42556,
+"ADAPT_FIXED": 276500,
+"META": 886198,
+"RANDOM_STRATEGY": 115703,
+"META_LITE": 911520,
+"FRESH_META": 68134
+},
+"active": {
+"LIB1": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a"
+],
+"ADAPT_FIXED": [],
+"META": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a"
+],
+"RANDOM_STRATEGY": [
+"1d3e79aa757d",
+"35abcc70b0e6",
+"f21990b97531"
+],
+"META_LITE": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1003008537,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 76665,
+"ADAPT_FIXED": 452310,
+"META": 1597196,
+"RANDOM_STRATEGY": 369267,
+"META_LITE": 958254,
+"FRESH_META": 115206
+},
+"active": {
+"LIB1": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696"
+],
+"ADAPT_FIXED": [],
+"META": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696"
+],
+"RANDOM_STRATEGY": [
+"35abcc70b0e6"
+],
+"META_LITE": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"1d3e79aa757d",
+"f21990b97531"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1003008537,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 113221,
+"ADAPT_FIXED": 527370,
+"META": 2473823,
+"RANDOM_STRATEGY": 523104,
+"META_LITE": 1852793,
+"FRESH_META": 165513
+},
+"active": {
+"LIB1": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696",
+"8f02a0bbb310",
+"75f1325424c0",
+"d6a49644a62c"
+],
+"ADAPT_FIXED": [],
+"META": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696",
+"8f02a0bbb310",
+"75f1325424c0",
+"d6a49644a62c"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"03d0fc37e62c",
+"4b7bade70c83",
+"73775364cde4",
+"2b2dae719fdd",
+"6af8cfdb645a",
+"8d4894e2091a",
+"f716ef51a2a8",
+"1964a9cf8696",
+"8f02a0bbb310",
+"75f1325424c0",
+"d6a49644a62c"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"1d3e79aa757d",
+"35abcc70b0e6",
+"f21990b97531"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1021512019,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 21192,
+"ADAPT_FIXED": 82801,
+"META": 342207,
+"RANDOM_STRATEGY": 21192,
+"META_LITE": 349761,
+"FRESH_META": 21192
+},
+"active": {
+"LIB1": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49"
+],
+"ADAPT_FIXED": [],
+"META": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49"
+],
+"RANDOM_STRATEGY": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49"
+],
+"META_LITE": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1021512019,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 54621,
+"ADAPT_FIXED": 129059,
+"META": 1038682,
+"RANDOM_STRATEGY": 234620,
+"META_LITE": 1065280,
+"FRESH_META": 42396
+},
+"active": {
+"LIB1": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451"
+],
+"ADAPT_FIXED": [],
+"META": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451"
+],
+"RANDOM_STRATEGY": [
+"26cdd0984b4a",
+"dc01db640f8c"
+],
+"META_LITE": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"8dd31ec49d65",
+"376d8848fd49"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1021512019,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 91024,
+"ADAPT_FIXED": 178512,
+"META": 1797595,
+"RANDOM_STRATEGY": 378171,
+"META_LITE": 1120429,
+"FRESH_META": 65454
+},
+"active": {
+"LIB1": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+],
+"ADAPT_FIXED": [],
+"META": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+],
+"RANDOM_STRATEGY": [
+"26cdd0984b4a",
+"dc01db640f8c"
+],
+"META_LITE": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"8dd31ec49d65",
+"376d8848fd49"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1021512019,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 136614,
+"ADAPT_FIXED": 228469,
+"META": 2711612,
+"RANDOM_STRATEGY": 427431,
+"META_LITE": 2053538,
+"FRESH_META": 89016
+},
+"active": {
+"LIB1": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+],
+"ADAPT_FIXED": [],
+"META": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+],
+"RANDOM_STRATEGY": [
+"26cdd0984b4a",
+"dc01db640f8c",
+"376d8848fd49",
+"86765a30b0ab",
+"838f17eb36e5"
+],
+"META_LITE": [
+"8dd31ec49d65",
+"26cdd0984b4a",
+"376d8848fd49",
+"dc01db640f8c",
+"86765a30b0ab",
+"a36d9e8c6451",
+"380c3df890a7",
+"850d668bb933"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"8dd31ec49d65",
+"376d8848fd49"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1146698594,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 22974,
+"ADAPT_FIXED": 82485,
+"META": 284917,
+"RANDOM_STRATEGY": 82485,
+"META_LITE": 292011,
+"FRESH_META": 22974
+},
+"active": {
+"LIB1": [
+"e447e042f8b2"
+],
+"ADAPT_FIXED": [
+"e447e042f8b2"
+],
+"META": [
+"e447e042f8b2"
+],
+"RANDOM_STRATEGY": [
+"e447e042f8b2"
+],
+"META_LITE": [
+"e447e042f8b2"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1146698594,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 63089,
+"ADAPT_FIXED": 306245,
+"META": 982550,
+"RANDOM_STRATEGY": 276566,
+"META_LITE": 1009300,
+"FRESH_META": 72466
+},
+"active": {
+"LIB1": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23"
+],
+"ADAPT_FIXED": [],
+"META": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23"
+],
+"RANDOM_STRATEGY": [
+"e447e042f8b2"
+],
+"META_LITE": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"e447e042f8b2"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1146698594,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 105660,
+"ADAPT_FIXED": 378781,
+"META": 1620462,
+"RANDOM_STRATEGY": 341358,
+"META_LITE": 1072279,
+"FRESH_META": 122575
+},
+"active": {
+"LIB1": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+],
+"ADAPT_FIXED": [],
+"META": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+],
+"RANDOM_STRATEGY": [
+"e447e042f8b2",
+"f21990b97531"
+],
+"META_LITE": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"e447e042f8b2"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1146698594,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 127094,
+"ADAPT_FIXED": 452724,
+"META": 2201542,
+"RANDOM_STRATEGY": 468510,
+"META_LITE": 1675529,
+"FRESH_META": 173718
+},
+"active": {
+"LIB1": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+],
+"ADAPT_FIXED": [],
+"META": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+],
+"RANDOM_STRATEGY": [
+"e447e042f8b2",
+"f21990b97531"
+],
+"META_LITE": [
+"e447e042f8b2",
+"8a92c08f0362",
+"d213f0bc138d",
+"6fcb4f195e23",
+"f21990b97531",
+"ab90a392c527"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"e447e042f8b2"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1298066455,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 24185,
+"ADAPT_FIXED": 192762,
+"META": 545307,
+"RANDOM_STRATEGY": 192762,
+"META_LITE": 552147,
+"FRESH_META": 108585
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"cb61770cf716"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"231e0bcecef9"
+],
+"META": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"231e0bcecef9"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1298066455,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 58822,
+"ADAPT_FIXED": 436775,
+"META": 1185325,
+"RANDOM_STRATEGY": 227546,
+"META_LITE": 1211769,
+"FRESH_META": 237648
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"cb61770cf716",
+"c00f8475ed3c",
+"93bcdc696233",
+"17e8a09a29ff"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"231e0bcecef9"
+],
+"META": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"231e0bcecef9",
+"d908cb05e212",
+"8f4e1c9d15e6",
+"c00f8475ed3c"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1298066455,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 103287,
+"ADAPT_FIXED": 709673,
+"META": 1909841,
+"RANDOM_STRATEGY": 574584,
+"META_LITE": 1958921,
+"FRESH_META": 286844
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"cb61770cf716",
+"c00f8475ed3c",
+"93bcdc696233",
+"17e8a09a29ff",
+"a82ab5428a3c",
+"f19a924ffa87",
+"1d1376079276"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"231e0bcecef9",
+"f19a924ffa87"
+],
+"META": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+],
+"RANDOM_STRATEGY": [
+"5ff9183dbd63",
+"231e0bcecef9",
+"8f4e1c9d15e6",
+"f19a924ffa87"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"d908cb05e212",
+"c00f8475ed3c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1298066455,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S4_COST_RETIRE_FB",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S4_COST_RETIRE_FB"
+},
+"improvement_ops_cum": {
+"LIB1": 152862,
+"ADAPT_FIXED": 910792,
+"META": 2309475,
+"RANDOM_STRATEGY": 826554,
+"META_LITE": 2381260,
+"FRESH_META": 336506
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"5ff9183dbd63",
+"cb61770cf716",
+"c00f8475ed3c",
+"93bcdc696233",
+"17e8a09a29ff",
+"a82ab5428a3c",
+"f19a924ffa87",
+"1d1376079276",
+"37da3cf9db0e",
+"93a9adc1448a"
+],
+"ADAPT_FIXED": [
+"5ff9183dbd63",
+"231e0bcecef9",
+"f19a924ffa87"
+],
+"META": [],
+"RANDOM_STRATEGY": [
+"5ff9183dbd63",
+"231e0bcecef9",
+"f19a924ffa87"
+],
+"META_LITE": []
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"4e9b2a456a9d"
+],
+"META": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"d908cb05e212",
+"8f4e1c9d15e6",
+"c00f8475ed3c"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"231e0bcecef9"
+]
+}
+},
+{
+"world": 1446694155,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 22982,
+"ADAPT_FIXED": 124789,
+"META": 485126,
+"RANDOM_STRATEGY": 22982,
+"META_LITE": 493179,
+"FRESH_META": 22982
+},
+"active": {
+"LIB1": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"ADAPT_FIXED": [],
+"META": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"RANDOM_STRATEGY": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"META_LITE": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1446694155,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 59636,
+"ADAPT_FIXED": 302635,
+"META": 1168694,
+"RANDOM_STRATEGY": 242372,
+"META_LITE": 1198272,
+"FRESH_META": 69688
+},
+"active": {
+"LIB1": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e"
+],
+"ADAPT_FIXED": [],
+"META": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e"
+],
+"RANDOM_STRATEGY": [
+"40b25c53ce2f"
+],
+"META_LITE": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1446694155,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 99415,
+"ADAPT_FIXED": 380259,
+"META": 1919613,
+"RANDOM_STRATEGY": 316485,
+"META_LITE": 1971549,
+"FRESH_META": 124516
+},
+"active": {
+"LIB1": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+],
+"ADAPT_FIXED": [],
+"META": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+],
+"RANDOM_STRATEGY": [
+"40b25c53ce2f",
+"95fafbefe948"
+],
+"META_LITE": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1446694155,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 122044,
+"ADAPT_FIXED": 431261,
+"META": 2613738,
+"RANDOM_STRATEGY": 339646,
+"META_LITE": 2016204,
+"FRESH_META": 148516
+},
+"active": {
+"LIB1": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+],
+"ADAPT_FIXED": [],
+"META": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+],
+"RANDOM_STRATEGY": [
+"40b25c53ce2f",
+"95fafbefe948"
+],
+"META_LITE": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948",
+"f771860441f1",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d089bdcb4bda",
+"238c74d3daf1"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"a6fbc7d7087a",
+"89e7be7e6354",
+"95fafbefe948"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1453931853,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 19610,
+"ADAPT_FIXED": 120209,
+"META": 441764,
+"RANDOM_STRATEGY": 19610,
+"META_LITE": 447510,
+"FRESH_META": 19610
+},
+"active": {
+"LIB1": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c"
+],
+"ADAPT_FIXED": [],
+"META": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c"
+],
+"RANDOM_STRATEGY": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c"
+],
+"META_LITE": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1453931853,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 51832,
+"ADAPT_FIXED": 269395,
+"META": 992263,
+"RANDOM_STRATEGY": 182821,
+"META_LITE": 1013539,
+"FRESH_META": 64146
+},
+"active": {
+"LIB1": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490"
+],
+"ADAPT_FIXED": [],
+"META": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490"
+],
+"RANDOM_STRATEGY": [
+"7fba0b30e4d3"
+],
+"META_LITE": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"08e0004351d9",
+"893568f0ac0c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1453931853,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 94881,
+"ADAPT_FIXED": 320156,
+"META": 1797109,
+"RANDOM_STRATEGY": 206821,
+"META_LITE": 1838204,
+"FRESH_META": 88110
+},
+"active": {
+"LIB1": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4"
+],
+"ADAPT_FIXED": [],
+"META": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4"
+],
+"RANDOM_STRATEGY": [
+"7fba0b30e4d3"
+],
+"META_LITE": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"08e0004351d9",
+"893568f0ac0c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1453931853,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 143993,
+"ADAPT_FIXED": 370318,
+"META": 2737461,
+"RANDOM_STRATEGY": 229341,
+"META_LITE": 1906827,
+"FRESH_META": 111189
+},
+"active": {
+"LIB1": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4",
+"4be4cf1b17d8",
+"3f913d1c320e"
+],
+"ADAPT_FIXED": [],
+"META": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4",
+"4be4cf1b17d8",
+"3f913d1c320e"
+],
+"RANDOM_STRATEGY": [
+"7fba0b30e4d3"
+],
+"META_LITE": [
+"7fba0b30e4d3",
+"08e0004351d9",
+"893568f0ac0c",
+"1964a9cf8696",
+"9c7c6d100490",
+"3a108453cc80",
+"774f0223009e",
+"67f75dbdc7e4",
+"4be4cf1b17d8",
+"3f913d1c320e"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"08e0004351d9",
+"893568f0ac0c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1887338058,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 25977,
+"ADAPT_FIXED": 69056,
+"META": 334114,
+"RANDOM_STRATEGY": 66113,
+"META_LITE": 343152,
+"FRESH_META": 25977
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"bd3b0410020c"
+],
+"ADAPT_FIXED": [],
+"META": [
+"416cfb9279f3",
+"bd3b0410020c"
+],
+"RANDOM_STRATEGY": [
+"bd3b0410020c"
+],
+"META_LITE": [
+"416cfb9279f3",
+"bd3b0410020c"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1887338058,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 70747,
+"ADAPT_FIXED": 117785,
+"META": 991756,
+"RANDOM_STRATEGY": 234020,
+"META_LITE": 1022666,
+"FRESH_META": 49106
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847"
+],
+"ADAPT_FIXED": [],
+"META": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847"
+],
+"RANDOM_STRATEGY": [
+"bd3b0410020c"
+],
+"META_LITE": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1887338058,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 118904,
+"ADAPT_FIXED": 245449,
+"META": 1668944,
+"RANDOM_STRATEGY": 433073,
+"META_LITE": 1721957,
+"FRESH_META": 101416
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847",
+"66839a6b8177"
+],
+"ADAPT_FIXED": [],
+"META": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847",
+"66839a6b8177"
+],
+"RANDOM_STRATEGY": [
+"416cfb9279f3"
+],
+"META_LITE": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847",
+"66839a6b8177"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"bd3b0410020c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1887338058,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 141624,
+"ADAPT_FIXED": 295655,
+"META": 2287173,
+"RANDOM_STRATEGY": 457073,
+"META_LITE": 1767331,
+"FRESH_META": 151622
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847",
+"66839a6b8177"
+],
+"ADAPT_FIXED": [],
+"META": [
+"98e480506847"
+],
+"RANDOM_STRATEGY": [
+"416cfb9279f3"
+],
+"META_LITE": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"98e480506847",
+"66839a6b8177"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"416cfb9279f3",
+"bd3b0410020c",
+"66cac303ee98",
+"0352f491a5a6",
+"66839a6b8177"
+],
+"RANDOM_STRATEGY": [
+"bd3b0410020c"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1888609591,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S4_COST_RETIRE_FB",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S4_COST_RETIRE_FB"
+},
+"improvement_ops_cum": {
+"LIB1": 23935,
+"ADAPT_FIXED": 130692,
+"META": 491332,
+"RANDOM_STRATEGY": 130692,
+"META_LITE": 499508,
+"FRESH_META": 130692
+},
+"active": {
+"LIB1": [
+"f50bfa88ddde",
+"bfb38e365419",
+"5ff9183dbd63"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1888609591,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 51903,
+"ADAPT_FIXED": 261157,
+"META": 1023838,
+"RANDOM_STRATEGY": 181951,
+"META_LITE": 1050577,
+"FRESH_META": 181951
+},
+"active": {
+"LIB1": [
+"f50bfa88ddde",
+"bfb38e365419",
+"5ff9183dbd63",
+"c55da8d501d7",
+"5c21d4232264",
+"e02c65284da9"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7"
+],
+"RANDOM_STRATEGY": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7"
+],
+"META_LITE": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 1888609591,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 94040,
+"ADAPT_FIXED": 312035,
+"META": 1714774,
+"RANDOM_STRATEGY": 397027,
+"META_LITE": 1121202,
+"FRESH_META": 205951
+},
+"active": {
+"LIB1": [
+"f50bfa88ddde",
+"bfb38e365419",
+"5ff9183dbd63",
+"c55da8d501d7",
+"5c21d4232264",
+"e02c65284da9",
+"ced8a7868806",
+"ba0e52f1638f"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7",
+"ced8a7868806",
+"6ce9bed2c055"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7",
+"ced8a7868806",
+"6ce9bed2c055"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7"
+],
+"META_LITE": []
+}
+},
+{
+"world": 1888609591,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 141412,
+"ADAPT_FIXED": 363658,
+"META": 2275538,
+"RANDOM_STRATEGY": 448650,
+"META_LITE": 1158097,
+"FRESH_META": 229951
+},
+"active": {
+"LIB1": [
+"f50bfa88ddde",
+"bfb38e365419",
+"5ff9183dbd63",
+"c55da8d501d7",
+"5c21d4232264",
+"e02c65284da9",
+"ced8a7868806",
+"ba0e52f1638f",
+"6ce9bed2c055"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7",
+"ced8a7868806",
+"6ce9bed2c055"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7",
+"ced8a7868806",
+"6ce9bed2c055"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"f50bfa88ddde",
+"5ff9183dbd63",
+"c55da8d501d7"
+],
+"META_LITE": []
+}
+},
+{
+"world": 2199835658,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 24459,
+"ADAPT_FIXED": 87480,
+"META": 341056,
+"RANDOM_STRATEGY": 86908,
+"META_LITE": 346794,
+"FRESH_META": 24459
+},
+"active": {
+"LIB1": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+],
+"ADAPT_FIXED": [],
+"META": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2199835658,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 44527,
+"ADAPT_FIXED": 263786,
+"META": 768938,
+"RANDOM_STRATEGY": 263214,
+"META_LITE": 793200,
+"FRESH_META": 72016
+},
+"active": {
+"LIB1": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+],
+"ADAPT_FIXED": [
+"ab90a392c527"
+],
+"META": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+],
+"RANDOM_STRATEGY": [
+"ab90a392c527"
+],
+"META_LITE": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2199835658,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 87355,
+"ADAPT_FIXED": 466762,
+"META": 1388562,
+"RANDOM_STRATEGY": 308041,
+"META_LITE": 1434106,
+"FRESH_META": 95309
+},
+"active": {
+"LIB1": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca"
+],
+"ADAPT_FIXED": [
+"ab90a392c527"
+],
+"META": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca"
+],
+"RANDOM_STRATEGY": [
+"ab90a392c527",
+"6fd4eedf4c01",
+"03c59d7d72bb",
+"b6afc54b3d48"
+],
+"META_LITE": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2199835658,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 132814,
+"ADAPT_FIXED": 648055,
+"META": 2178364,
+"RANDOM_STRATEGY": 417926,
+"META_LITE": 1500029,
+"FRESH_META": 118606
+},
+"active": {
+"LIB1": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca",
+"41ecff080c49",
+"67b060a79f33"
+],
+"ADAPT_FIXED": [
+"ab90a392c527",
+"67b060a79f33"
+],
+"META": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca",
+"41ecff080c49",
+"67b060a79f33"
+],
+"RANDOM_STRATEGY": [
+"ab90a392c527",
+"6fd4eedf4c01",
+"03c59d7d72bb",
+"b6afc54b3d48",
+"67b060a79f33"
+],
+"META_LITE": [
+"6fcb4f195e23",
+"8a92c08f0362",
+"ab90a392c527",
+"48c79ef32ef6",
+"3f581618b4ca",
+"41ecff080c49",
+"67b060a79f33"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2245151530,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 25066,
+"ADAPT_FIXED": 71426,
+"META": 341732,
+"RANDOM_STRATEGY": 71426,
+"META_LITE": 349763,
+"FRESH_META": 25066
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"eaaf80baca79"
+],
+"ADAPT_FIXED": [],
+"META": [
+"416cfb9279f3",
+"eaaf80baca79"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"416cfb9279f3",
+"eaaf80baca79"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2245151530,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 59965,
+"ADAPT_FIXED": 283110,
+"META": 1032946,
+"RANDOM_STRATEGY": 268356,
+"META_LITE": 1061117,
+"FRESH_META": 77783
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60"
+],
+"ADAPT_FIXED": [
+"416cfb9279f3",
+"74baca06d6ee"
+],
+"META": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60"
+],
+"RANDOM_STRATEGY": [
+"416cfb9279f3",
+"74baca06d6ee"
+],
+"META_LITE": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2245151530,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 96005,
+"ADAPT_FIXED": 487279,
+"META": 1860180,
+"RANDOM_STRATEGY": 472525,
+"META_LITE": 1910509,
+"FRESH_META": 128265
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea"
+],
+"ADAPT_FIXED": [
+"416cfb9279f3",
+"74baca06d6ee",
+"a677050a22ee"
+],
+"META": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea"
+],
+"RANDOM_STRATEGY": [
+"416cfb9279f3",
+"74baca06d6ee",
+"a677050a22ee"
+],
+"META_LITE": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2245151530,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 143507,
+"ADAPT_FIXED": 647452,
+"META": 2859440,
+"RANDOM_STRATEGY": 520420,
+"META_LITE": 1977746,
+"FRESH_META": 152265
+},
+"active": {
+"LIB1": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea",
+"0a69299c1f79",
+"57ee8e7135fe",
+"e4dd3ddd8870"
+],
+"ADAPT_FIXED": [
+"416cfb9279f3",
+"74baca06d6ee",
+"a677050a22ee"
+],
+"META": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea",
+"0a69299c1f79",
+"57ee8e7135fe",
+"e4dd3ddd8870"
+],
+"RANDOM_STRATEGY": [
+"416cfb9279f3",
+"74baca06d6ee",
+"a677050a22ee"
+],
+"META_LITE": [
+"416cfb9279f3",
+"eaaf80baca79",
+"2910bdb684cd",
+"6981e5bbd4ec",
+"9885530a7a60",
+"a677050a22ee",
+"9de53fad98aa",
+"02f2e41adaea",
+"0a69299c1f79",
+"57ee8e7135fe",
+"e4dd3ddd8870"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2330332090,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 26741,
+"ADAPT_FIXED": 87407,
+"META": 322988,
+"RANDOM_STRATEGY": 87407,
+"META_LITE": 332134,
+"FRESH_META": 26741
+},
+"active": {
+"LIB1": [
+"329c25b74958"
+],
+"ADAPT_FIXED": [
+"329c25b74958"
+],
+"META": [
+"329c25b74958"
+],
+"RANDOM_STRATEGY": [
+"329c25b74958"
+],
+"META_LITE": [
+"329c25b74958"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2330332090,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 76243,
+"ADAPT_FIXED": 326995,
+"META": 1157382,
+"RANDOM_STRATEGY": 140127,
+"META_LITE": 1188106,
+"FRESH_META": 81687
+},
+"active": {
+"LIB1": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+],
+"ADAPT_FIXED": [
+"329c25b74958",
+"6798b7e76ed6"
+],
+"META": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+],
+"RANDOM_STRATEGY": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"485c80a32dbc"
+],
+"META_LITE": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2330332090,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 96258,
+"ADAPT_FIXED": 454732,
+"META": 1618309,
+"RANDOM_STRATEGY": 307126,
+"META_LITE": 1227847,
+"FRESH_META": 132343
+},
+"active": {
+"LIB1": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+],
+"ADAPT_FIXED": [
+"329c25b74958",
+"6798b7e76ed6"
+],
+"META": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+],
+"RANDOM_STRATEGY": [
+"d1f356032c35",
+"485c80a32dbc"
+],
+"META_LITE": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"329c25b74958",
+"0d96de96d354"
+],
+"META_LITE": []
+}
+},
+{
+"world": 2330332090,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 138011,
+"ADAPT_FIXED": 655593,
+"META": 2437456,
+"RANDOM_STRATEGY": 352636,
+"META_LITE": 1290522,
+"FRESH_META": 183082
+},
+"active": {
+"LIB1": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914",
+"975bf501fde0",
+"d35fce080c08",
+"ad901ce8dc8e"
+],
+"ADAPT_FIXED": [
+"329c25b74958",
+"6798b7e76ed6"
+],
+"META": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914",
+"975bf501fde0",
+"d35fce080c08",
+"ad901ce8dc8e"
+],
+"RANDOM_STRATEGY": [
+"d1f356032c35",
+"485c80a32dbc",
+"ad901ce8dc8e",
+"3d3403644054",
+"37da3cf9db0e"
+],
+"META_LITE": [
+"329c25b74958",
+"0d96de96d354",
+"d1f356032c35",
+"a8252d97e914",
+"975bf501fde0",
+"d35fce080c08",
+"ad901ce8dc8e"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"329c25b74958",
+"0d96de96d354"
+],
+"META_LITE": []
+}
+},
+{
+"world": 2555217120,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 23001,
+"ADAPT_FIXED": 70307,
+"META": 324227,
+"RANDOM_STRATEGY": 102252,
+"META_LITE": 332280,
+"FRESH_META": 66199
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"4dcd01b44c89"
+],
+"ADAPT_FIXED": [],
+"META": [
+"4dcd01b44c89"
+],
+"RANDOM_STRATEGY": [
+"4dcd01b44c89"
+],
+"META_LITE": [
+"4dcd01b44c89"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2555217120,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 52213,
+"ADAPT_FIXED": 147471,
+"META": 1040454,
+"RANDOM_STRATEGY": 135340,
+"META_LITE": 1068971,
+"FRESH_META": 117800
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"4dcd01b44c89",
+"0ba6593e01f3",
+"b353cd091aa6",
+"d7de42f55c3e"
+],
+"ADAPT_FIXED": [],
+"META": [
+"4dcd01b44c89"
+],
+"RANDOM_STRATEGY": [
+"4dcd01b44c89"
+],
+"META_LITE": [
+"4dcd01b44c89"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2555217120,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 88631,
+"ADAPT_FIXED": 253897,
+"META": 1590050,
+"RANDOM_STRATEGY": 176225,
+"META_LITE": 1640877,
+"FRESH_META": 222521
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"4dcd01b44c89",
+"0ba6593e01f3",
+"b353cd091aa6",
+"d7de42f55c3e",
+"071235c7a408",
+"500d1781e8b1",
+"bfb38e365419"
+],
+"ADAPT_FIXED": [],
+"META": [
+"4dcd01b44c89"
+],
+"RANDOM_STRATEGY": [
+"4dcd01b44c89",
+"071235c7a408",
+"204d76b6b25d",
+"500d1781e8b1"
+],
+"META_LITE": [
+"4dcd01b44c89"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2555217120,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S4_COST_RETIRE_FB",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 135916,
+"ADAPT_FIXED": 416260,
+"META": 2183005,
+"RANDOM_STRATEGY": 227617,
+"META_LITE": 1797947,
+"FRESH_META": 384884
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"4dcd01b44c89",
+"0ba6593e01f3",
+"b353cd091aa6",
+"d7de42f55c3e",
+"071235c7a408",
+"500d1781e8b1",
+"bfb38e365419",
+"e4a7c3de7c46"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"4dcd01b44c89",
+"071235c7a408",
+"204d76b6b25d",
+"500d1781e8b1"
+],
+"META_LITE": [
+"4dcd01b44c89",
+"d7dc15a818ca"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"4dcd01b44c89"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2624048764,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 17292,
+"ADAPT_FIXED": 155335,
+"META": 478589,
+"RANDOM_STRATEGY": 155335,
+"META_LITE": 485175,
+"FRESH_META": 17292
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"ADAPT_FIXED": [
+"6ce9bed2c055"
+],
+"META": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"RANDOM_STRATEGY": [
+"6ce9bed2c055"
+],
+"META_LITE": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2624048764,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 34416,
+"ADAPT_FIXED": 379341,
+"META": 965543,
+"RANDOM_STRATEGY": 379341,
+"META_LITE": 517556,
+"FRESH_META": 60830
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd"
+],
+"ADAPT_FIXED": [
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"META": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd"
+],
+"RANDOM_STRATEGY": [
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"META_LITE": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2624048764,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 58633,
+"ADAPT_FIXED": 604726,
+"META": 1575593,
+"RANDOM_STRATEGY": 604726,
+"META_LITE": 558274,
+"FRESH_META": 112911
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61"
+],
+"ADAPT_FIXED": [
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"META": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61"
+],
+"RANDOM_STRATEGY": [
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"META_LITE": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2624048764,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 99292,
+"ADAPT_FIXED": 839884,
+"META": 2439653,
+"RANDOM_STRATEGY": 653283,
+"META_LITE": 1439510,
+"FRESH_META": 167629
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61",
+"c4da2ca594e6",
+"204d76b6b25d"
+],
+"ADAPT_FIXED": [
+"6ce9bed2c055",
+"a8f50116c494"
+],
+"META": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61",
+"c4da2ca594e6",
+"204d76b6b25d"
+],
+"RANDOM_STRATEGY": [
+"6ce9bed2c055",
+"a8f50116c494",
+"583711f588a3",
+"c4da2ca594e6",
+"380c3df890a7"
+],
+"META_LITE": [
+"cbd593807b95",
+"6ce9bed2c055",
+"a8f50116c494",
+"86565c243f33",
+"21395105ca6a",
+"0f123a0f45cd",
+"aac193c433e6",
+"e05ee4bb4e61",
+"c4da2ca594e6",
+"204d76b6b25d"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 270813527,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 21670,
+"ADAPT_FIXED": 147237,
+"META": 529952,
+"RANDOM_STRATEGY": 21670,
+"META_LITE": 537081,
+"FRESH_META": 133342
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"b8aa000843a9",
+"70e4d5ea6496"
+],
+"ADAPT_FIXED": [],
+"META": [
+"b8aa000843a9"
+],
+"RANDOM_STRATEGY": [
+"204d76b6b25d",
+"b8aa000843a9",
+"70e4d5ea6496"
+],
+"META_LITE": [
+"b8aa000843a9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 270813527,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 47223,
+"ADAPT_FIXED": 341673,
+"META": 1177460,
+"RANDOM_STRATEGY": 206738,
+"META_LITE": 697548,
+"FRESH_META": 311794
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"b8aa000843a9",
+"70e4d5ea6496",
+"fd3a65191ac0",
+"1554c52649ca",
+"0e430b480895"
+],
+"ADAPT_FIXED": [],
+"META": [
+"b8aa000843a9"
+],
+"RANDOM_STRATEGY": [
+"b8aa000843a9"
+],
+"META_LITE": [
+"b8aa000843a9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"204d76b6b25d",
+"70e4d5ea6496"
+],
+"META_LITE": []
+}
+},
+{
+"world": 270813527,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 85271,
+"ADAPT_FIXED": 495054,
+"META": 1936054,
+"RANDOM_STRATEGY": 250302,
+"META_LITE": 1475051,
+"FRESH_META": 361909
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"b8aa000843a9",
+"70e4d5ea6496",
+"fd3a65191ac0",
+"1554c52649ca",
+"0e430b480895",
+"5edde59a5c0c",
+"74b2916e33d7"
+],
+"ADAPT_FIXED": [],
+"META": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+],
+"RANDOM_STRATEGY": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+],
+"META_LITE": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"204d76b6b25d",
+"70e4d5ea6496"
+],
+"META_LITE": []
+}
+},
+{
+"world": 270813527,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S2_COST_RETIRE"
+},
+"improvement_ops_cum": {
+"LIB1": 107235,
+"ADAPT_FIXED": 545927,
+"META": 2470882,
+"RANDOM_STRATEGY": 273693,
+"META_LITE": 2032972,
+"FRESH_META": 412782
+},
+"active": {
+"LIB1": [
+"204d76b6b25d",
+"b8aa000843a9",
+"70e4d5ea6496",
+"fd3a65191ac0",
+"1554c52649ca",
+"0e430b480895",
+"5edde59a5c0c",
+"74b2916e33d7"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+],
+"META_LITE": []
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+],
+"RANDOM_STRATEGY": [
+"204d76b6b25d",
+"70e4d5ea6496"
+],
+"META_LITE": [
+"b8aa000843a9",
+"1609cf2f1e6f",
+"70e4d5ea6496",
+"b8244fcd83a9"
+]
+}
+},
+{
+"world": 2843635099,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 21264,
+"ADAPT_FIXED": 140125,
+"META": 485306,
+"RANDOM_STRATEGY": 140125,
+"META_LITE": 494030,
+"FRESH_META": 130441
+},
+"active": {
+"LIB1": [
+"989140566490",
+"cdea9b193de6",
+"66a6e2c44928"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2843635099,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 52107,
+"ADAPT_FIXED": 350740,
+"META": 1276504,
+"RANDOM_STRATEGY": 187913,
+"META_LITE": 1306223,
+"FRESH_META": 322244
+},
+"active": {
+"LIB1": [
+"989140566490",
+"cdea9b193de6",
+"66a6e2c44928",
+"65dd49db1caf",
+"a6073eacb47b",
+"7fba0b30e4d3"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cdea9b193de6"
+],
+"RANDOM_STRATEGY": [
+"66a6e2c44928",
+"65dd49db1caf",
+"cdea9b193de6"
+],
+"META_LITE": [
+"cdea9b193de6"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2843635099,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 91321,
+"ADAPT_FIXED": 483027,
+"META": 1983030,
+"RANDOM_STRATEGY": 256066,
+"META_LITE": 2035008,
+"FRESH_META": 448581
+},
+"active": {
+"LIB1": [
+"989140566490",
+"cdea9b193de6",
+"66a6e2c44928",
+"65dd49db1caf",
+"a6073eacb47b",
+"7fba0b30e4d3",
+"5ddc13df766b",
+"6f82032b890e"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cdea9b193de6",
+"66a6e2c44928"
+],
+"RANDOM_STRATEGY": [
+"66a6e2c44928",
+"65dd49db1caf",
+"cdea9b193de6"
+],
+"META_LITE": [
+"cdea9b193de6",
+"66a6e2c44928"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 2843635099,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S2_COST_RETIRE"
+},
+"improvement_ops_cum": {
+"LIB1": 139129,
+"ADAPT_FIXED": 533909,
+"META": 2406247,
+"RANDOM_STRATEGY": 411578,
+"META_LITE": 2482057,
+"FRESH_META": 499463
+},
+"active": {
+"LIB1": [
+"989140566490",
+"cdea9b193de6",
+"66a6e2c44928",
+"65dd49db1caf",
+"a6073eacb47b",
+"7fba0b30e4d3",
+"5ddc13df766b",
+"6f82032b890e",
+"f121c7656f42",
+"613976f3b003"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"cdea9b193de6"
+],
+"META_LITE": []
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"cdea9b193de6",
+"66a6e2c44928"
+],
+"RANDOM_STRATEGY": [
+"66a6e2c44928",
+"65dd49db1caf"
+],
+"META_LITE": [
+"cdea9b193de6",
+"66a6e2c44928"
+]
+}
+},
+{
+"world": 311777376,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 25281,
+"ADAPT_FIXED": 128305,
+"META": 464281,
+"RANDOM_STRATEGY": 120486,
+"META_LITE": 472026,
+"FRESH_META": 25281
+},
+"active": {
+"LIB1": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d"
+],
+"ADAPT_FIXED": [],
+"META": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 311777376,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 57744,
+"ADAPT_FIXED": 285762,
+"META": 1156122,
+"RANDOM_STRATEGY": 172921,
+"META_LITE": 1184841,
+"FRESH_META": 77716
+},
+"active": {
+"LIB1": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa"
+],
+"ADAPT_FIXED": [],
+"META": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 311777376,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 100977,
+"ADAPT_FIXED": 336192,
+"META": 1961417,
+"RANDOM_STRATEGY": 196921,
+"META_LITE": 1249578,
+"FRESH_META": 101716
+},
+"active": {
+"LIB1": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5"
+],
+"ADAPT_FIXED": [],
+"META": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 311777376,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 150363,
+"ADAPT_FIXED": 386488,
+"META": 2974108,
+"RANDOM_STRATEGY": 220921,
+"META_LITE": 2285274,
+"FRESH_META": 125716
+},
+"active": {
+"LIB1": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5",
+"7677b812773f",
+"6978ffcb44b9",
+"b84398602cc6"
+],
+"ADAPT_FIXED": [],
+"META": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5",
+"7677b812773f",
+"6978ffcb44b9",
+"b84398602cc6"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"74baca06d6ee",
+"0ef032f9f7f6",
+"15c7b85e2b5d",
+"f716ef51a2a8",
+"18ecbd78951c",
+"4d0fbb2fe7fa",
+"27b2e353e17c",
+"f7818b9a6ad5",
+"7677b812773f",
+"6978ffcb44b9",
+"b84398602cc6"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 31191048,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 27723,
+"ADAPT_FIXED": 70373,
+"META": 342349,
+"RANDOM_STRATEGY": 67703,
+"META_LITE": 350709,
+"FRESH_META": 27723
+},
+"active": {
+"LIB1": [
+"48bb60710ef7",
+"b5a61f8b20f6"
+],
+"ADAPT_FIXED": [],
+"META": [
+"48bb60710ef7",
+"b5a61f8b20f6"
+],
+"RANDOM_STRATEGY": [
+"b5a61f8b20f6"
+],
+"META_LITE": [
+"48bb60710ef7",
+"b5a61f8b20f6"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 31191048,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 69186,
+"ADAPT_FIXED": 242678,
+"META": 872250,
+"RANDOM_STRATEGY": 177371,
+"META_LITE": 407032,
+"FRESH_META": 75332
+},
+"active": {
+"LIB1": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e"
+],
+"ADAPT_FIXED": [
+"a45198ed19bb"
+],
+"META": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e"
+],
+"RANDOM_STRATEGY": [
+"b5a61f8b20f6",
+"a45198ed19bb"
+],
+"META_LITE": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 31191048,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 107919,
+"ADAPT_FIXED": 475382,
+"META": 1506389,
+"RANDOM_STRATEGY": 224678,
+"META_LITE": 1062370,
+"FRESH_META": 127996
+},
+"active": {
+"LIB1": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9"
+],
+"ADAPT_FIXED": [
+"a45198ed19bb",
+"8dd31ec49d65"
+],
+"META": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9"
+],
+"RANDOM_STRATEGY": [
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"57ee8e7135fe"
+],
+"META_LITE": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 31191048,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 154402,
+"ADAPT_FIXED": 755129,
+"META": 2405287,
+"RANDOM_STRATEGY": 275865,
+"META_LITE": 1130100,
+"FRESH_META": 179018
+},
+"active": {
+"LIB1": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9",
+"1b27e5f6a96a",
+"57ee8e7135fe",
+"416cfb9279f3"
+],
+"ADAPT_FIXED": [
+"4b9aba20e867",
+"416cfb9279f3"
+],
+"META": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9",
+"1b27e5f6a96a",
+"57ee8e7135fe",
+"416cfb9279f3"
+],
+"RANDOM_STRATEGY": [
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"57ee8e7135fe",
+"1b27e5f6a96a",
+"416cfb9279f3"
+],
+"META_LITE": [
+"48bb60710ef7",
+"b5a61f8b20f6",
+"a45198ed19bb",
+"8dd31ec49d65",
+"37da3cf9db0e",
+"58f8e8bd30a9",
+"1b27e5f6a96a",
+"57ee8e7135fe",
+"416cfb9279f3"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"a45198ed19bb",
+"8dd31ec49d65"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3230680106,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 26073,
+"ADAPT_FIXED": 168776,
+"META": 497938,
+"RANDOM_STRATEGY": 26073,
+"META_LITE": 506259,
+"FRESH_META": 26073
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"META": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3230680106,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 52507,
+"ADAPT_FIXED": 431465,
+"META": 1131735,
+"RANDOM_STRATEGY": 205341,
+"META_LITE": 549037,
+"FRESH_META": 73984
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"4453dfa07bd6",
+"93bcdc696233"
+],
+"META": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"93bcdc696233"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3230680106,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 89537,
+"ADAPT_FIXED": 679128,
+"META": 1862496,
+"RANDOM_STRATEGY": 324051,
+"META_LITE": 1301806,
+"FRESH_META": 97208
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"93bcdc696233"
+],
+"META": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"93bcdc696233"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"4453dfa07bd6"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3230680106,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 140889,
+"ADAPT_FIXED": 940287,
+"META": 2532092,
+"RANDOM_STRATEGY": 375344,
+"META_LITE": 1374257,
+"FRESH_META": 148220
+},
+"active": {
+"LIB1": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"67fcdadeb84a",
+"485c80a32dbc"
+],
+"ADAPT_FIXED": [
+"4e9b2a456a9d",
+"93bcdc696233",
+"2da3577d3488"
+],
+"META": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"67fcdadeb84a"
+],
+"RANDOM_STRATEGY": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"93bcdc696233",
+"2da3577d3488",
+"485c80a32dbc"
+],
+"META_LITE": [
+"4e9b2a456a9d",
+"4b9aba20e867",
+"329c25b74958",
+"67fcdadeb84a",
+"485c80a32dbc"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"4b9aba20e867",
+"329c25b74958",
+"4453dfa07bd6"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3348973540,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 20379,
+"ADAPT_FIXED": 125479,
+"META": 410708,
+"RANDOM_STRATEGY": 117876,
+"META_LITE": 417980,
+"FRESH_META": 20379
+},
+"active": {
+"LIB1": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+],
+"ADAPT_FIXED": [
+"275fe383418f"
+],
+"META": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+],
+"RANDOM_STRATEGY": [
+"275fe383418f"
+],
+"META_LITE": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3348973540,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 38758,
+"ADAPT_FIXED": 299029,
+"META": 782959,
+"RANDOM_STRATEGY": 291426,
+"META_LITE": 808227,
+"FRESH_META": 62601
+},
+"active": {
+"LIB1": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+],
+"ADAPT_FIXED": [
+"275fe383418f",
+"1daa60d83800"
+],
+"META": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+],
+"RANDOM_STRATEGY": [
+"275fe383418f",
+"1daa60d83800"
+],
+"META_LITE": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3348973540,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 72719,
+"ADAPT_FIXED": 519793,
+"META": 1385892,
+"RANDOM_STRATEGY": 491080,
+"META_LITE": 1430403,
+"FRESH_META": 102145
+},
+"active": {
+"LIB1": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+],
+"ADAPT_FIXED": [
+"275fe383418f",
+"1daa60d83800"
+],
+"META": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+],
+"RANDOM_STRATEGY": [
+"275fe383418f",
+"1daa60d83800"
+],
+"META_LITE": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3348973540,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 91812,
+"ADAPT_FIXED": 770951,
+"META": 1972978,
+"RANDOM_STRATEGY": 539151,
+"META_LITE": 1467962,
+"FRESH_META": 153320
+},
+"active": {
+"LIB1": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+],
+"ADAPT_FIXED": [
+"275fe383418f",
+"1daa60d83800",
+"c3d156a495d6"
+],
+"META": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+],
+"RANDOM_STRATEGY": [
+"275fe383418f",
+"1daa60d83800",
+"e3baed44974d",
+"c3d156a495d6",
+"65dd49db1caf"
+],
+"META_LITE": [
+"1daa60d83800",
+"65dd49db1caf",
+"c407c85d3349",
+"380c3df890a7",
+"e3baed44974d",
+"a1880bb92bfc"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3732311733,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 23693,
+"ADAPT_FIXED": 160814,
+"META": 518788,
+"RANDOM_STRATEGY": 23693,
+"META_LITE": 526689,
+"FRESH_META": 23693
+},
+"active": {
+"LIB1": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"ADAPT_FIXED": [
+"dece1ade01fc"
+],
+"META": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"RANDOM_STRATEGY": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"META_LITE": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3732311733,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 43189,
+"ADAPT_FIXED": 376076,
+"META": 985351,
+"RANDOM_STRATEGY": 45565,
+"META_LITE": 1017252,
+"FRESH_META": 78420
+},
+"active": {
+"LIB1": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"ADAPT_FIXED": [
+"dece1ade01fc"
+],
+"META": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"RANDOM_STRATEGY": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+],
+"META_LITE": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3732311733,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 93013,
+"ADAPT_FIXED": 584164,
+"META": 1658871,
+"RANDOM_STRATEGY": 95389,
+"META_LITE": 1089864,
+"FRESH_META": 131014
+},
+"active": {
+"LIB1": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0"
+],
+"ADAPT_FIXED": [
+"dece1ade01fc",
+"380c3df890a7"
+],
+"META": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0"
+],
+"RANDOM_STRATEGY": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0"
+],
+"META_LITE": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3732311733,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 142041,
+"ADAPT_FIXED": 715180,
+"META": 2489213,
+"RANDOM_STRATEGY": 194454,
+"META_LITE": 1161208,
+"FRESH_META": 154330
+},
+"active": {
+"LIB1": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0",
+"2fab79470f43",
+"b5a61f8b20f6"
+],
+"ADAPT_FIXED": [
+"380c3df890a7"
+],
+"META": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0",
+"2fab79470f43",
+"b5a61f8b20f6"
+],
+"RANDOM_STRATEGY": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0",
+"b5a61f8b20f6"
+],
+"META_LITE": [
+"3cdc1b476814",
+"380c3df890a7",
+"9f452cb093a7",
+"fd4f0210a99a",
+"a1852b0bdee0",
+"2fab79470f43",
+"b5a61f8b20f6"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"dece1ade01fc"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3757220602,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 26329,
+"ADAPT_FIXED": 131062,
+"META": 391180,
+"RANDOM_STRATEGY": 26329,
+"META_LITE": 399535,
+"FRESH_META": 26329
+},
+"active": {
+"LIB1": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"ADAPT_FIXED": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"META": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"RANDOM_STRATEGY": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"META_LITE": [
+"af75dde42266",
+"6978ffcb44b9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3757220602,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 51776,
+"ADAPT_FIXED": 347694,
+"META": 971456,
+"RANDOM_STRATEGY": 242961,
+"META_LITE": 443417,
+"FRESH_META": 50321
+},
+"active": {
+"LIB1": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f"
+],
+"ADAPT_FIXED": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"META": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f"
+],
+"RANDOM_STRATEGY": [
+"af75dde42266",
+"6978ffcb44b9"
+],
+"META_LITE": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3757220602,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 91452,
+"ADAPT_FIXED": 656307,
+"META": 1825826,
+"RANDOM_STRATEGY": 551574,
+"META_LITE": 1317429,
+"FRESH_META": 105604
+},
+"active": {
+"LIB1": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769"
+],
+"ADAPT_FIXED": [
+"af75dde42266",
+"6978ffcb44b9",
+"6715e2166769",
+"a33648325e28"
+],
+"META": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769"
+],
+"RANDOM_STRATEGY": [
+"af75dde42266",
+"6978ffcb44b9",
+"6715e2166769",
+"a33648325e28"
+],
+"META_LITE": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"8787c77d4a90"
+],
+"META": [],
+"RANDOM_STRATEGY": [
+"8787c77d4a90"
+],
+"META_LITE": []
+}
+},
+{
+"world": 3757220602,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 141235,
+"ADAPT_FIXED": 921233,
+"META": 2840556,
+"RANDOM_STRATEGY": 673575,
+"META_LITE": 1386848,
+"FRESH_META": 129505
+},
+"active": {
+"LIB1": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769",
+"66b105a5b228",
+"5eab8331e80c",
+"376d8848fd49"
+],
+"ADAPT_FIXED": [
+"af75dde42266",
+"a33648325e28"
+],
+"META": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769",
+"66b105a5b228",
+"5eab8331e80c",
+"376d8848fd49"
+],
+"RANDOM_STRATEGY": [
+"af75dde42266",
+"6978ffcb44b9",
+"6715e2166769",
+"a33648325e28"
+],
+"META_LITE": [
+"af75dde42266",
+"6978ffcb44b9",
+"9561e2343dd2",
+"498317a69f5a",
+"6a3c7910046f",
+"8787c77d4a90",
+"67f31cf74dcd",
+"6715e2166769",
+"66b105a5b228",
+"5eab8331e80c",
+"376d8848fd49"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"6978ffcb44b9",
+"8787c77d4a90",
+"6715e2166769"
+],
+"META": [],
+"RANDOM_STRATEGY": [
+"8787c77d4a90"
+],
+"META_LITE": []
+}
+},
+{
+"world": 3978603832,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 28330,
+"ADAPT_FIXED": 88594,
+"META": 327292,
+"RANDOM_STRATEGY": 86904,
+"META_LITE": 336332,
+"FRESH_META": 28330
+},
+"active": {
+"LIB1": [
+"89e7be7e6354"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"89e7be7e6354"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": [
+"89e7be7e6354"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3978603832,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 67059,
+"ADAPT_FIXED": 312783,
+"META": 1055399,
+"RANDOM_STRATEGY": 125633,
+"META_LITE": 1086024,
+"FRESH_META": 121568
+},
+"active": {
+"LIB1": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354",
+"1be2b12d772e"
+],
+"META": [
+"89e7be7e6354",
+"1be2b12d772e",
+"fd3eaf7a1bd0"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33"
+],
+"META_LITE": [
+"89e7be7e6354",
+"1be2b12d772e",
+"fd3eaf7a1bd0"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3978603832,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 109064,
+"ADAPT_FIXED": 511177,
+"META": 1780262,
+"RANDOM_STRATEGY": 210070,
+"META_LITE": 1833097,
+"FRESH_META": 145568
+},
+"active": {
+"LIB1": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33",
+"abb7ba0f98e2",
+"dece1ade01fc"
+],
+"ADAPT_FIXED": [
+"1be2b12d772e"
+],
+"META": [
+"89e7be7e6354",
+"1be2b12d772e",
+"fd3eaf7a1bd0",
+"abb7ba0f98e2",
+"40b25c53ce2f",
+"dece1ade01fc"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33"
+],
+"META_LITE": [
+"89e7be7e6354",
+"1be2b12d772e",
+"fd3eaf7a1bd0",
+"abb7ba0f98e2",
+"40b25c53ce2f",
+"dece1ade01fc"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 3978603832,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 158147,
+"ADAPT_FIXED": 744232,
+"META": 2620583,
+"RANDOM_STRATEGY": 305923,
+"META_LITE": 1904506,
+"FRESH_META": 195632
+},
+"active": {
+"LIB1": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33",
+"abb7ba0f98e2",
+"dece1ade01fc",
+"930862633207",
+"b6afc54b3d48"
+],
+"ADAPT_FIXED": [
+"1be2b12d772e",
+"89e7be7e6354"
+],
+"META": [
+"1be2b12d772e",
+"abb7ba0f98e2"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354",
+"40b25c53ce2f",
+"1be2b12d772e",
+"d0542f526e33"
+],
+"META_LITE": [
+"89e7be7e6354",
+"1be2b12d772e",
+"fd3eaf7a1bd0",
+"abb7ba0f98e2",
+"40b25c53ce2f",
+"dece1ade01fc",
+"930862633207",
+"b6afc54b3d48",
+"8eb24b963940"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"89e7be7e6354",
+"fd3eaf7a1bd0",
+"40b25c53ce2f",
+"dece1ade01fc"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4019840874,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 22590,
+"ADAPT_FIXED": 64749,
+"META": 292353,
+"RANDOM_STRATEGY": 22590,
+"META_LITE": 298183,
+"FRESH_META": 22590
+},
+"active": {
+"LIB1": [
+"2bab99a798a7",
+"9c7c6d100490"
+],
+"ADAPT_FIXED": [],
+"META": [
+"2bab99a798a7",
+"9c7c6d100490"
+],
+"RANDOM_STRATEGY": [
+"2bab99a798a7",
+"9c7c6d100490"
+],
+"META_LITE": [
+"2bab99a798a7",
+"9c7c6d100490"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4019840874,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 55189,
+"ADAPT_FIXED": 216838,
+"META": 853793,
+"RANDOM_STRATEGY": 189701,
+"META_LITE": 878073,
+"FRESH_META": 74742
+},
+"active": {
+"LIB1": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed"
+],
+"ADAPT_FIXED": [],
+"META": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed"
+],
+"RANDOM_STRATEGY": [
+"2bab99a798a7",
+"9c7c6d100490"
+],
+"META_LITE": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4019840874,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 90105,
+"ADAPT_FIXED": 290827,
+"META": 1542705,
+"RANDOM_STRATEGY": 439701,
+"META_LITE": 1585994,
+"FRESH_META": 125996
+},
+"active": {
+"LIB1": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1"
+],
+"ADAPT_FIXED": [],
+"META": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1"
+],
+"RANDOM_STRATEGY": [
+"2bab99a798a7",
+"9c7c6d100490",
+"94238b4a58c2"
+],
+"META_LITE": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4019840874,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 140101,
+"ADAPT_FIXED": 340127,
+"META": 2267998,
+"RANDOM_STRATEGY": 511116,
+"META_LITE": 2333376,
+"FRESH_META": 149536
+},
+"active": {
+"LIB1": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1",
+"b189e5bf97a2"
+],
+"ADAPT_FIXED": [],
+"META": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1",
+"b189e5bf97a2"
+],
+"RANDOM_STRATEGY": [
+"2bab99a798a7",
+"9c7c6d100490",
+"94238b4a58c2"
+],
+"META_LITE": [
+"2bab99a798a7",
+"9c7c6d100490",
+"893568f0ac0c",
+"a196429ae0c8",
+"a4ce8d87c2ed",
+"94238b4a58c2",
+"ac2f1c44eaa1",
+"b189e5bf97a2"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4125408328,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 19452,
+"ADAPT_FIXED": 134488,
+"META": 432118,
+"RANDOM_STRATEGY": 134488,
+"META_LITE": 439851,
+"FRESH_META": 19452
+},
+"active": {
+"LIB1": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83"
+],
+"ADAPT_FIXED": [
+"4b7bade70c83"
+],
+"META": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83"
+],
+"RANDOM_STRATEGY": [
+"4b7bade70c83"
+],
+"META_LITE": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4125408328,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 43268,
+"ADAPT_FIXED": 339925,
+"META": 1026876,
+"RANDOM_STRATEGY": 311583,
+"META_LITE": 1057978,
+"FRESH_META": 55128
+},
+"active": {
+"LIB1": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242"
+],
+"ADAPT_FIXED": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242"
+],
+"RANDOM_STRATEGY": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META_LITE": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4125408328,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 75029,
+"ADAPT_FIXED": 559991,
+"META": 1710178,
+"RANDOM_STRATEGY": 500025,
+"META_LITE": 1108664,
+"FRESH_META": 103532
+},
+"active": {
+"LIB1": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724"
+],
+"ADAPT_FIXED": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724"
+],
+"RANDOM_STRATEGY": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META_LITE": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4125408328,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 120100,
+"ADAPT_FIXED": 689270,
+"META": 2640657,
+"RANDOM_STRATEGY": 546050,
+"META_LITE": 2060495,
+"FRESH_META": 126221
+},
+"active": {
+"LIB1": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724",
+"a5cd45ff09b8",
+"42b2e7e133e5"
+],
+"ADAPT_FIXED": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724",
+"a5cd45ff09b8",
+"42b2e7e133e5"
+],
+"RANDOM_STRATEGY": [
+"4b7bade70c83",
+"443b1032866e"
+],
+"META_LITE": [
+"443b1032866e",
+"f0ca92c9f48d",
+"4b7bade70c83",
+"fabe06156057",
+"cc3f2f9e6066",
+"17b72ae8d242",
+"4957ac6fe5ca",
+"780fe726b724",
+"a5cd45ff09b8",
+"42b2e7e133e5"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4199708448,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 27485,
+"ADAPT_FIXED": 93820,
+"META": 331311,
+"RANDOM_STRATEGY": 50744,
+"META_LITE": 339770,
+"FRESH_META": 27485
+},
+"active": {
+"LIB1": [
+"61dc84f23729"
+],
+"ADAPT_FIXED": [
+"61dc84f23729"
+],
+"META": [
+"61dc84f23729"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729"
+],
+"META_LITE": [
+"61dc84f23729"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4199708448,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 77664,
+"ADAPT_FIXED": 254967,
+"META": 905746,
+"RANDOM_STRATEGY": 103923,
+"META_LITE": 935609,
+"FRESH_META": 51485
+},
+"active": {
+"LIB1": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78"
+],
+"ADAPT_FIXED": [],
+"META": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78"
+],
+"META_LITE": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"61dc84f23729"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4199708448,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 124608,
+"ADAPT_FIXED": 306561,
+"META": 1736460,
+"RANDOM_STRATEGY": 150867,
+"META_LITE": 1001397,
+"FRESH_META": 75485
+},
+"active": {
+"LIB1": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"ADAPT_FIXED": [],
+"META": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"META_LITE": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"61dc84f23729"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4199708448,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 147892,
+"ADAPT_FIXED": 358155,
+"META": 2340866,
+"RANDOM_STRATEGY": 174151,
+"META_LITE": 1628773,
+"FRESH_META": 99485
+},
+"active": {
+"LIB1": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"ADAPT_FIXED": [],
+"META": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+],
+"META_LITE": [
+"61dc84f23729",
+"0511734f2eb5",
+"59243a44ad78",
+"50017d90adb6",
+"c16f5c49033d",
+"4e9b2a456a9d"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [
+"61dc84f23729"
+],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4203616068,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 25804,
+"ADAPT_FIXED": 221369,
+"META": 607516,
+"RANDOM_STRATEGY": 127288,
+"META_LITE": 615828,
+"FRESH_META": 25804
+},
+"active": {
+"LIB1": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95"
+],
+"ADAPT_FIXED": [
+"f771860441f1",
+"cbd593807b95",
+"166b37d80032"
+],
+"META": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95"
+],
+"RANDOM_STRATEGY": [
+"f771860441f1"
+],
+"META_LITE": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4203616068,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 61899,
+"ADAPT_FIXED": 486384,
+"META": 1220515,
+"RANDOM_STRATEGY": 265851,
+"META_LITE": 1249403,
+"FRESH_META": 74163
+},
+"active": {
+"LIB1": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+],
+"ADAPT_FIXED": [
+"f771860441f1",
+"cbd593807b95",
+"166b37d80032",
+"87e85113eb8d"
+],
+"META": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+],
+"RANDOM_STRATEGY": [
+"f771860441f1",
+"87e85113eb8d",
+"cbd593807b95"
+],
+"META_LITE": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4203616068,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 84321,
+"ADAPT_FIXED": 762072,
+"META": 1765808,
+"RANDOM_STRATEGY": 399125,
+"META_LITE": 1289371,
+"FRESH_META": 97932
+},
+"active": {
+"LIB1": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+],
+"ADAPT_FIXED": [
+"f771860441f1",
+"cbd593807b95",
+"166b37d80032",
+"87e85113eb8d"
+],
+"META": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+],
+"RANDOM_STRATEGY": [
+"f771860441f1",
+"87e85113eb8d",
+"cbd593807b95"
+],
+"META_LITE": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4203616068,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 129173,
+"ADAPT_FIXED": 1015881,
+"META": 2612959,
+"RANDOM_STRATEGY": 443737,
+"META_LITE": 2157771,
+"FRESH_META": 121932
+},
+"active": {
+"LIB1": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002",
+"2c671b4937b2",
+"166b37d80032"
+],
+"ADAPT_FIXED": [
+"f771860441f1",
+"cbd593807b95",
+"166b37d80032",
+"87e85113eb8d",
+"2c671b4937b2"
+],
+"META": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002",
+"2c671b4937b2",
+"166b37d80032"
+],
+"RANDOM_STRATEGY": [
+"f771860441f1",
+"87e85113eb8d",
+"cbd593807b95"
+],
+"META_LITE": [
+"87e85113eb8d",
+"f771860441f1",
+"cbd593807b95",
+"0583804f721f",
+"26cdd0984b4a",
+"07977b767002",
+"2c671b4937b2",
+"166b37d80032"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4235854533,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 25614,
+"ADAPT_FIXED": 93601,
+"META": 406316,
+"RANDOM_STRATEGY": 83810,
+"META_LITE": 414661,
+"FRESH_META": 25614
+},
+"active": {
+"LIB1": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70"
+],
+"ADAPT_FIXED": [],
+"META": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70"
+],
+"RANDOM_STRATEGY": [
+"58c0925c0fb8",
+"2d2aed47fd70"
+],
+"META_LITE": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4235854533,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 60690,
+"ADAPT_FIXED": 144056,
+"META": 1106490,
+"RANDOM_STRATEGY": 301288,
+"META_LITE": 1133249,
+"FRESH_META": 49182
+},
+"active": {
+"LIB1": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff"
+],
+"ADAPT_FIXED": [],
+"META": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff"
+],
+"RANDOM_STRATEGY": [
+"58c0925c0fb8",
+"2d2aed47fd70"
+],
+"META_LITE": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4235854533,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 101714,
+"ADAPT_FIXED": 194683,
+"META": 1963242,
+"RANDOM_STRATEGY": 547473,
+"META_LITE": 2011025,
+"FRESH_META": 72738
+},
+"active": {
+"LIB1": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040"
+],
+"ADAPT_FIXED": [],
+"META": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040"
+],
+"RANDOM_STRATEGY": [
+"58c0925c0fb8",
+"d24e9db690a6"
+],
+"META_LITE": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"2d2aed47fd70"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4235854533,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 148733,
+"ADAPT_FIXED": 245754,
+"META": 2826633,
+"RANDOM_STRATEGY": 792236,
+"META_LITE": 2078605,
+"FRESH_META": 96738
+},
+"active": {
+"LIB1": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040",
+"36dc1b2d60d8"
+],
+"ADAPT_FIXED": [],
+"META": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040",
+"36dc1b2d60d8"
+],
+"RANDOM_STRATEGY": [
+"d24e9db690a6",
+"2d2aed47fd70",
+"61dc84f23729"
+],
+"META_LITE": [
+"58c0925c0fb8",
+"ab90a392c527",
+"2d2aed47fd70",
+"333dae1b6a5a",
+"d24e9db690a6",
+"eadc9d04c7ff",
+"61dc84f23729",
+"78ac15c28be9",
+"5d9760a2a040",
+"36dc1b2d60d8"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"58c0925c0fb8",
+"2d2aed47fd70"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4295319088,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 23493,
+"ADAPT_FIXED": 143127,
+"META": 530586,
+"RANDOM_STRATEGY": 143127,
+"META_LITE": 538457,
+"FRESH_META": 133243
+},
+"active": {
+"LIB1": [
+"18ecbd78951c",
+"c4f1829ba2b0",
+"f4c8ae7d84ab"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f5ffb50335f5"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"f5ffb50335f5"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4295319088,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 68974,
+"ADAPT_FIXED": 266054,
+"META": 1182560,
+"RANDOM_STRATEGY": 266054,
+"META_LITE": 1209597,
+"FRESH_META": 180891
+},
+"active": {
+"LIB1": [
+"18ecbd78951c",
+"c4f1829ba2b0",
+"f4c8ae7d84ab",
+"d0671be4a6c0",
+"1964a9cf8696"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4295319088,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 117323,
+"ADAPT_FIXED": 393873,
+"META": 1977295,
+"RANDOM_STRATEGY": 316226,
+"META_LITE": 2024492,
+"FRESH_META": 231063
+},
+"active": {
+"LIB1": [
+"18ecbd78951c",
+"c4f1829ba2b0",
+"f4c8ae7d84ab",
+"d0671be4a6c0",
+"1964a9cf8696"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+],
+"RANDOM_STRATEGY": [
+"b346ffdfc0bb",
+"18ecbd78951c",
+"bcfc06e1b347"
+],
+"META_LITE": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 4295319088,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 140665,
+"ADAPT_FIXED": 443285,
+"META": 2496635,
+"RANDOM_STRATEGY": 469472,
+"META_LITE": 2067332,
+"FRESH_META": 254218
+},
+"active": {
+"LIB1": [
+"18ecbd78951c",
+"c4f1829ba2b0",
+"f4c8ae7d84ab",
+"d0671be4a6c0",
+"1964a9cf8696"
+],
+"ADAPT_FIXED": [],
+"META": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"f5ffb50335f5",
+"18ecbd78951c",
+"a6205b292778",
+"d0671be4a6c0"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"b346ffdfc0bb",
+"18ecbd78951c",
+"bcfc06e1b347"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4300618218,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 24220,
+"ADAPT_FIXED": 103652,
+"META": 429744,
+"RANDOM_STRATEGY": 142786,
+"META_LITE": 437742,
+"FRESH_META": 24220
+},
+"active": {
+"LIB1": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+],
+"ADAPT_FIXED": [],
+"META": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729"
+],
+"META_LITE": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4300618218,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 45271,
+"ADAPT_FIXED": 231329,
+"META": 852611,
+"RANDOM_STRATEGY": 308392,
+"META_LITE": 881691,
+"FRESH_META": 75160
+},
+"active": {
+"LIB1": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+],
+"ADAPT_FIXED": [],
+"META": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+],
+"RANDOM_STRATEGY": [
+"61dc84f23729"
+],
+"META_LITE": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4300618218,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 91638,
+"ADAPT_FIXED": 281851,
+"META": 1480401,
+"RANDOM_STRATEGY": 465769,
+"META_LITE": 1531895,
+"FRESH_META": 98956
+},
+"active": {
+"LIB1": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354",
+"edbeddfd5f6f",
+"98e480506847"
+],
+"ADAPT_FIXED": [],
+"META": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354",
+"edbeddfd5f6f",
+"98e480506847"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354",
+"edbeddfd5f6f",
+"98e480506847"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"89e7be7e6354",
+"61dc84f23729"
+],
+"META_LITE": []
+}
+},
+{
+"world": 4300618218,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 111725,
+"ADAPT_FIXED": 332765,
+"META": 2026322,
+"RANDOM_STRATEGY": 516683,
+"META_LITE": 1574020,
+"FRESH_META": 149870
+},
+"active": {
+"LIB1": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354",
+"edbeddfd5f6f",
+"98e480506847"
+],
+"ADAPT_FIXED": [],
+"META": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"bbdb6f52df6d",
+"fd3eaf7a1bd0",
+"89e7be7e6354",
+"edbeddfd5f6f",
+"98e480506847"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"edbeddfd5f6f",
+"98e480506847"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354",
+"61dc84f23729"
+],
+"META_LITE": []
+}
+},
+{
+"world": 59648807,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 27389,
+"ADAPT_FIXED": 112042,
+"META": 400207,
+"RANDOM_STRATEGY": 112042,
+"META_LITE": 408969,
+"FRESH_META": 27389
+},
+"active": {
+"LIB1": [
+"a1880bb92bfc",
+"89e7be7e6354"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"a1880bb92bfc",
+"89e7be7e6354"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": [
+"a1880bb92bfc",
+"89e7be7e6354"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 59648807,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 60454,
+"ADAPT_FIXED": 215459,
+"META": 1067377,
+"RANDOM_STRATEGY": 157708,
+"META_LITE": 1095288,
+"FRESH_META": 50728
+},
+"active": {
+"LIB1": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 59648807,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S1_COST",
+"RANDOM_STRATEGY": "S2_COST_RETIRE",
+"META_LITE": "S1_COST"
+},
+"improvement_ops_cum": {
+"LIB1": 98253,
+"ADAPT_FIXED": 320231,
+"META": 1975272,
+"RANDOM_STRATEGY": 279913,
+"META_LITE": 2024687,
+"FRESH_META": 127393
+},
+"active": {
+"LIB1": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f",
+"bbdb6f52df6d",
+"6b31664cb451",
+"cd958f09790a"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 59648807,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 136097,
+"ADAPT_FIXED": 424342,
+"META": 2779085,
+"RANDOM_STRATEGY": 301262,
+"META_LITE": 2850750,
+"FRESH_META": 151393
+},
+"active": {
+"LIB1": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f",
+"bbdb6f52df6d",
+"6b31664cb451",
+"cd958f09790a",
+"b5e98e0c8c38"
+],
+"ADAPT_FIXED": [
+"89e7be7e6354"
+],
+"META": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f",
+"f19a924ffa87",
+"1073ca492813",
+"6b9ee016bbde"
+],
+"RANDOM_STRATEGY": [
+"89e7be7e6354"
+],
+"META_LITE": [
+"a1880bb92bfc",
+"89e7be7e6354",
+"cb1e79f600cc",
+"37da3cf9db0e",
+"29604adc527f",
+"f19a924ffa87",
+"1073ca492813",
+"6b9ee016bbde"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 685506382,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S1_COST",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 29207,
+"ADAPT_FIXED": 72815,
+"META": 314568,
+"RANDOM_STRATEGY": 71748,
+"META_LITE": 321612,
+"FRESH_META": 29207
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"4b9aba20e867"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cbd593807b95",
+"4b9aba20e867"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"cbd593807b95",
+"4b9aba20e867"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 685506382,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 72735,
+"ADAPT_FIXED": 123483,
+"META": 934512,
+"RANDOM_STRATEGY": 95525,
+"META_LITE": 960526,
+"FRESH_META": 52984
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 685506382,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 116574,
+"ADAPT_FIXED": 252720,
+"META": 1683892,
+"RANDOM_STRATEGY": 147924,
+"META_LITE": 1021105,
+"FRESH_META": 105383
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e"
+],
+"RANDOM_STRATEGY": [
+"70ca39324eaa",
+"443b1032866e",
+"2b27166e28a7"
+],
+"META_LITE": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 685506382,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 159667,
+"ADAPT_FIXED": 300814,
+"META": 2487190,
+"RANDOM_STRATEGY": 171132,
+"META_LITE": 1843077,
+"FRESH_META": 128761
+},
+"active": {
+"LIB1": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e",
+"0a8b9743ea7b",
+"c5e6501f38bc",
+"9f9e72a1bb4c"
+],
+"ADAPT_FIXED": [],
+"META": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e",
+"0a8b9743ea7b",
+"c5e6501f38bc",
+"9f9e72a1bb4c"
+],
+"RANDOM_STRATEGY": [
+"70ca39324eaa",
+"443b1032866e",
+"2b27166e28a7"
+],
+"META_LITE": [
+"cbd593807b95",
+"4b9aba20e867",
+"cdb2ed68598d",
+"dece1ade01fc",
+"70ca39324eaa",
+"310d306900ae",
+"443b1032866e",
+"0a8b9743ea7b",
+"c5e6501f38bc",
+"9f9e72a1bb4c"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 971394575,
+"gen": 0,
+"parent": null,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S0_LIB1",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 30231,
+"ADAPT_FIXED": 54207,
+"META": 264157,
+"RANDOM_STRATEGY": 30231,
+"META_LITE": 272804,
+"FRESH_META": 30231
+},
+"active": {
+"LIB1": [
+"52fe741d533c"
+],
+"ADAPT_FIXED": [],
+"META": [
+"52fe741d533c"
+],
+"RANDOM_STRATEGY": [
+"52fe741d533c"
+],
+"META_LITE": [
+"52fe741d533c"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 971394575,
+"gen": 1,
+"parent": 0,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 78206,
+"ADAPT_FIXED": 105532,
+"META": 828060,
+"RANDOM_STRATEGY": 81206,
+"META_LITE": 860055,
+"FRESH_META": 54231
+},
+"active": {
+"LIB1": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"ADAPT_FIXED": [],
+"META": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"RANDOM_STRATEGY": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"META_LITE": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": []
+}
+},
+{
+"world": 971394575,
+"gen": 2,
+"parent": 1,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S0_LIB1",
+"RANDOM_STRATEGY": "S4_COST_RETIRE_FB",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 99468,
+"ADAPT_FIXED": 156857,
+"META": 1298978,
+"RANDOM_STRATEGY": 243293,
+"META_LITE": 902435,
+"FRESH_META": 78231
+},
+"active": {
+"LIB1": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"ADAPT_FIXED": [],
+"META": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"META_LITE": []
+}
+},
+{
+"world": 971394575,
+"gen": 3,
+"parent": 2,
+"strategy": {
+"LIB1": "S0_LIB1",
+"ADAPT_FIXED": "S4_COST_RETIRE_FB",
+"META": "S2_COST_RETIRE",
+"RANDOM_STRATEGY": "S3_LIB1_FALLBACK",
+"META_LITE": "S0_LIB1"
+},
+"improvement_ops_cum": {
+"LIB1": 122043,
+"ADAPT_FIXED": 208182,
+"META": 1775592,
+"RANDOM_STRATEGY": 267293,
+"META_LITE": 947926,
+"FRESH_META": 129556
+},
+"active": {
+"LIB1": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"ADAPT_FIXED": [],
+"META": [],
+"RANDOM_STRATEGY": [],
+"META_LITE": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+]
+},
+"retired": {
+"LIB1": [],
+"ADAPT_FIXED": [],
+"META": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"RANDOM_STRATEGY": [
+"52fe741d533c",
+"a540e7288a26",
+"01ca7fa63bf9"
+],
+"META_LITE": []
+}
+}
+]
+}

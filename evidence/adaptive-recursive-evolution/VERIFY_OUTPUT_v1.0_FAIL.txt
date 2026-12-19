@@ -1,0 +1,12 @@
+info: V7 lock commit time 1797637632 audit round time 1797637710
+info: V6 audit sample from round 6740223 : [1003008537, 2555217120]
+V6 world 1003008537 re-executed byte-identically
+V6 world 2555217120 re-executed byte-identically
+V3 seeds do not re-derive from the preregistered round
+V3 drand online check failed (0 relays)
+C4 world 1021512019 g3 RANDOM_STRATEGY: retired capability 376d8848fd49 returned to ACTIVE
+C4 world 1446694155 g2 RANDOM_STRATEGY: retired capability 95fafbefe948 returned to ACTIVE
+C4 world 4235854533 g3 RANDOM_STRATEGY: retired capability 2d2aed47fd70 returned to ACTIVE
+C4 world 270813527 g2 RANDOM_STRATEGY: retired capability 70e4d5ea6496 returned to ACTIVE
+C4 world 3978603832 g3 ADAPT_FIXED: retired capability 89e7be7e6354 returned to ACTIVE
+VERIFY FAIL (7 errors)

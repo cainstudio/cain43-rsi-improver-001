@@ -1,0 +1,12 @@
+CONTROL PASS  T0 CONTROL: untampered copy (must PASS) []
+DETECTED      T1 fabricated successful capability ['C2 world 59648807 g3 META: capability 0352f491a5a6 has no promote decision']
+DETECTED      T2 false provenance ['C1 world 59648807 g3 LIB1: bad provenance a1880bb92bfc']
+DETECTED      T3 edited promotion decision ['C2 world 59648807 g0 LIB1: promotion of a1880bb92bfc not supported by its gate']
+DETECTED      T4 omitted improvement/retrieval cost ['C5 world 59648807 g3: improvement ops decreased']
+DETECTED      T5 falsely reported fallback ['C8 world 59648807 g0 META: library not invoked although f == 0']
+DETECTED      T6 swapped task identity ['C7 world 59648807 g3 META unseen: task identity mismatch']
+DETECTED      T7 forged generation parent ['C4 world 59648807 g1 LIB1: capability record a1880bb92bfc (born g0) disappeared']
+DETECTED      T8 modified raw result ['V5 recomputed analysis differs from confirm/ANALYSIS.json']
+DETECTED      T9 changed preregistration ['V2 PREREGISTRATION.md hash mismatch']
+DETECTED      T10 capability worse than declared baseline ['C2 world 59648807 g0 ADAPT_FIXED: promotion of 89e7be7e6354 not supported by its gate']
+TAMPER ALL DETECTED, CONTROL PASSES (10/10 forgeries detected; control passed)

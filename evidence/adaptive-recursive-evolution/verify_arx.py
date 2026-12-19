@@ -35,6 +35,7 @@ It does NOT mean any hypothesis is true (scientific validity) and is NOT an inde
 import hashlib, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+VERSION = "1.1"  # 1.0 (as committed at 4ef038d) failed on two verifier defects; see 15_VERIFIER_RED_TEAM.md
 H = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 
 
@@ -65,14 +66,14 @@ def check_world(w, A, L, cfg, errs):
             errs.append(f"C5 {tag} g{g}: improvement ops decreased")
         prev_inv = inv
         for arm, caps in row["capabilities"].items():
-            ids = {}
+            ids = {}; recs = {}
             for c in caps:
                 if c["id"] != A.cap_id(c["chain"]):
                     errs.append(f"C1 {tag} g{g} {arm}: id/chain mismatch {c['id']}")
                 b = c["born"]
                 if b["world"] != s or b["gen"] > g or b["strategy"] not in A.STRATEGIES:
                     errs.append(f"C1 {tag} g{g} {arm}: bad provenance {c['id']}")
-                ids[c["id"]] = c
+                ids[c["id"]] = c; recs[(c["id"], c["born"]["gen"])] = c
                 if b["gen"] == g:
                     log = row["decision_logs"].get(arm, [])
                     pr = [e for e in log if e["op"] == "promote" and e["cand"] == c["chain"]]
@@ -87,12 +88,15 @@ def check_world(w, A, L, cfg, errs):
                     loo = [e for e in c["evidence"] if e.get("gen") == rg and "loo_without" in e]
                     if rg is None or not loo or loo[-1]["loo_without"] < loo[-1]["loo_with"]:
                         errs.append(f"C3 {tag} g{g} {arm}: retirement of {c['id']} lacks supporting evidence")
-            for cid, c in prev.get(arm, {}).items():
-                if cid not in ids:
-                    errs.append(f"C4 {tag} g{g} {arm}: capability record {cid} disappeared")
-                elif c["status"] == "RETIRED" and ids[cid]["status"] == "ACTIVE":
-                    errs.append(f"C4 {tag} g{g} {arm}: retired capability {cid} returned to ACTIVE")
-            prev[arm] = ids
+            # v1.1: records are keyed by (id, born gen). Re-discovery of a retired chain legitimately creates a NEW record
+            # with the same id (it needs its own promote decision, checked by C2); an existing record must never vanish
+            # and a RETIRED record must never become ACTIVE again.
+            for rk, c in prev.get(arm, {}).items():
+                if rk not in recs:
+                    errs.append(f"C4 {tag} g{g} {arm}: capability record {rk[0]} (born g{rk[1]}) disappeared")
+                elif c["status"] == "RETIRED" and recs[rk]["status"] == "ACTIVE":
+                    errs.append(f"C4 {tag} g{g} {arm}: retired record {rk[0]} (born g{rk[1]}) returned to ACTIVE")
+            prev[arm] = recs
         arms = row["arms"]; B = cfg["B"]
         for arm in ("LIB1", "ADAPT_FIXED", "META", "RANDOM_STRATEGY", "META_LITE"):
             if arms[arm]["lib"] != [c["chain"] for c in row["capabilities"][arm] if c["status"] == "ACTIVE"]:
@@ -132,7 +136,8 @@ def verify(root, rerun=0, online=True):
             errs.append(f"V1 {f} differs from frozen hash")
     if H(os.path.join(root, "PREREGISTRATION.md")) != open(os.path.join(root, "PREREGISTRATION.sha256")).read().split()[0]:
         errs.append("V2 PREREGISTRATION.md hash mismatch")
-    m = re.search(r"drand round (\d+)", pre); R = int(m.group(1)) if m else None
+    # v1.1: the ARX-1 preregistration writes the round as "round **N**"; v1.0 only matched "drand round N" (the dry-run wording)
+    m = re.search(r"drand round (\d+)", pre) or re.search(r"round \*\*(\d+)\*\*", pre); R = int(m.group(1)) if m else None
     S = json.load(open(os.path.join(root, "confirm/SEEDS.json")))
     sys.path.insert(0, os.path.join(root, "code"))
     import derive_seeds_arx as D

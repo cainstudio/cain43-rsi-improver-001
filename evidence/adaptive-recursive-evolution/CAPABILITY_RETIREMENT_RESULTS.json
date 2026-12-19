@@ -1,0 +1,1619 @@
+{
+"retired_per_gen": {
+"LIB1": [
+0,
+0,
+0,
+0
+],
+"ADAPT_FIXED": [
+0,
+0.0625,
+0.09375,
+0.25
+],
+"META": [
+0,
+0,
+0,
+0.71875
+],
+"META_LITE": [
+0,
+0,
+0,
+0.25
+]
+},
+"active_size_per_gen": {
+"LIB1": [
+2.40625,
+4.78125,
+6.75,
+8.1875
+],
+"ADAPT_FIXED": [
+0.625,
+0.9375,
+1.0625,
+1.03125
+],
+"META": [
+2.03125,
+4.0625,
+5.78125,
+6.28125
+],
+"META_LITE": [
+2.03125,
+4.0625,
+5.78125,
+6.90625
+]
+},
+"promoted_per_gen": {
+"LIB1": [
+2.40625,
+2.375,
+1.96875,
+1.4375
+],
+"ADAPT_FIXED": [
+0.625,
+0.375,
+0.21875,
+0.21875
+],
+"META": [
+2.03125,
+2.03125,
+1.71875,
+1.21875
+],
+"META_LITE": [
+2.03125,
+2.03125,
+1.71875,
+1.375
+]
+},
+"retirements": [
+{
+"world": 1003008537,
+"arm": "RANDOM_STRATEGY",
+"id": "1d3e79aa757d",
+"chain": [
+"cs",
+"dbl",
+"tl"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1003008537,
+"arm": "RANDOM_STRATEGY",
+"id": "35abcc70b0e6",
+"chain": [
+"cs",
+"dec",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 3
+},
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 6
+}
+]
+},
+{
+"world": 1003008537,
+"arm": "RANDOM_STRATEGY",
+"id": "f21990b97531",
+"chain": [
+"cs",
+"dbl"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1021512019,
+"arm": "RANDOM_STRATEGY",
+"id": "8dd31ec49d65",
+"chain": [
+"cs",
+"evn"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 16,
+"loo_without": 16
+}
+]
+},
+{
+"world": 1021512019,
+"arm": "RANDOM_STRATEGY",
+"id": "376d8848fd49",
+"chain": [
+"dif",
+"dif"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 16,
+"loo_without": 16
+}
+]
+},
+{
+"world": 1146698594,
+"arm": "ADAPT_FIXED",
+"id": "e447e042f8b2",
+"chain": [
+"dif",
+"neg"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 0,
+"loo_with": 16,
+"loo_without": 13
+},
+{
+"gen": 1,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "ADAPT_FIXED",
+"id": "4e9b2a456a9d",
+"chain": [
+"dif",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 0,
+"loo_with": 17,
+"loo_without": 13
+},
+{
+"gen": 1,
+"loo_with": 15,
+"loo_without": 7
+},
+{
+"gen": 2,
+"loo_with": 11,
+"loo_without": 10
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "META",
+"id": "4e9b2a456a9d",
+"chain": [
+"dif",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "META",
+"id": "231e0bcecef9",
+"chain": [
+"inc",
+"half"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "RANDOM_STRATEGY",
+"id": "4e9b2a456a9d",
+"chain": [
+"dif",
+"evn"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 0,
+"loo_with": 17,
+"loo_without": 13
+},
+{
+"gen": 2,
+"loo_with": 11,
+"loo_without": 11
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "RANDOM_STRATEGY",
+"id": "d908cb05e212",
+"chain": [
+"half",
+"dif",
+"evn"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 11,
+"loo_without": 11
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "RANDOM_STRATEGY",
+"id": "8f4e1c9d15e6",
+"chain": [
+"inc",
+"half",
+"dif"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 2,
+"loo_with": 11,
+"loo_without": 10
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "RANDOM_STRATEGY",
+"id": "c00f8475ed3c",
+"chain": [
+"dbl",
+"sq",
+"dif"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 11,
+"loo_without": 11
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "META_LITE",
+"id": "4e9b2a456a9d",
+"chain": [
+"dif",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1298066455,
+"arm": "META_LITE",
+"id": "231e0bcecef9",
+"chain": [
+"inc",
+"half"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 1446694155,
+"arm": "RANDOM_STRATEGY",
+"id": "a6fbc7d7087a",
+"chain": [
+"cs",
+"odd",
+"init"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 1446694155,
+"arm": "RANDOM_STRATEGY",
+"id": "89e7be7e6354",
+"chain": [
+"init",
+"pos"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 1446694155,
+"arm": "RANDOM_STRATEGY",
+"id": "95fafbefe948",
+"chain": [
+"cs",
+"odd"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 1453931853,
+"arm": "RANDOM_STRATEGY",
+"id": "08e0004351d9",
+"chain": [
+"abs",
+"neg",
+"tl"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 11,
+"loo_without": 11
+}
+]
+},
+{
+"world": 1453931853,
+"arm": "RANDOM_STRATEGY",
+"id": "893568f0ac0c",
+"chain": [
+"cs",
+"init"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 11,
+"loo_without": 11
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "META",
+"id": "416cfb9279f3",
+"chain": [
+"dbl",
+"pos"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "META",
+"id": "bd3b0410020c",
+"chain": [
+"inc",
+"pos"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 7
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "META",
+"id": "66cac303ee98",
+"chain": [
+"inc",
+"dbl",
+"pos"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "META",
+"id": "0352f491a5a6",
+"chain": [
+"inc",
+"dbl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 8
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "META",
+"id": "66839a6b8177",
+"chain": [
+"dbl",
+"pos",
+"inc"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 8,
+"loo_without": 8
+}
+]
+},
+{
+"world": 1887338058,
+"arm": "RANDOM_STRATEGY",
+"id": "bd3b0410020c",
+"chain": [
+"inc",
+"pos"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 1,
+"loo_with": 9,
+"loo_without": 7
+},
+{
+"gen": 2,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 1888609591,
+"arm": "RANDOM_STRATEGY",
+"id": "f50bfa88ddde",
+"chain": [
+"dbl",
+"sq",
+"dec"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 1,
+"loo_without": 1
+}
+]
+},
+{
+"world": 1888609591,
+"arm": "RANDOM_STRATEGY",
+"id": "5ff9183dbd63",
+"chain": [
+"dbl",
+"sq"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 1,
+"loo_without": 1
+}
+]
+},
+{
+"world": 1888609591,
+"arm": "RANDOM_STRATEGY",
+"id": "c55da8d501d7",
+"chain": [
+"sq",
+"dec"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 1,
+"loo_without": 4
+}
+]
+},
+{
+"world": 2330332090,
+"arm": "RANDOM_STRATEGY",
+"id": "329c25b74958",
+"chain": [
+"evn",
+"sq"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 0,
+"loo_with": 11,
+"loo_without": 10
+},
+{
+"gen": 2,
+"loo_with": 6,
+"loo_without": 7
+}
+]
+},
+{
+"world": 2330332090,
+"arm": "RANDOM_STRATEGY",
+"id": "0d96de96d354",
+"chain": [
+"evn",
+"sq",
+"tl"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 7,
+"loo_without": 9
+}
+]
+},
+{
+"world": 2555217120,
+"arm": "META",
+"id": "4dcd01b44c89",
+"chain": [
+"dif",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 0,
+"loo_without": 1
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META",
+"id": "b8aa000843a9",
+"chain": [
+"tl",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META",
+"id": "1609cf2f1e6f",
+"chain": [
+"tl",
+"evn",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META",
+"id": "70e4d5ea6496",
+"chain": [
+"abs",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 3
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META",
+"id": "b8244fcd83a9",
+"chain": [
+"abs",
+"tl",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 3
+}
+]
+},
+{
+"world": 270813527,
+"arm": "RANDOM_STRATEGY",
+"id": "204d76b6b25d",
+"chain": [
+"cs",
+"half"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 16,
+"loo_without": 16
+}
+]
+},
+{
+"world": 270813527,
+"arm": "RANDOM_STRATEGY",
+"id": "70e4d5ea6496",
+"chain": [
+"abs",
+"tl"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 1,
+"loo_with": 16,
+"loo_without": 16
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META_LITE",
+"id": "b8aa000843a9",
+"chain": [
+"tl",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META_LITE",
+"id": "1609cf2f1e6f",
+"chain": [
+"tl",
+"evn",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META_LITE",
+"id": "70e4d5ea6496",
+"chain": [
+"abs",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 3
+}
+]
+},
+{
+"world": 270813527,
+"arm": "META_LITE",
+"id": "b8244fcd83a9",
+"chain": [
+"abs",
+"tl",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 3
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "META",
+"id": "cdea9b193de6",
+"chain": [
+"dec",
+"evn",
+"dbl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "META",
+"id": "66a6e2c44928",
+"chain": [
+"abs",
+"odd",
+"half"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "RANDOM_STRATEGY",
+"id": "66a6e2c44928",
+"chain": [
+"abs",
+"odd",
+"half"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 4
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "RANDOM_STRATEGY",
+"id": "65dd49db1caf",
+"chain": [
+"abs",
+"odd"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 5
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "META_LITE",
+"id": "cdea9b193de6",
+"chain": [
+"dec",
+"evn",
+"dbl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 2843635099,
+"arm": "META_LITE",
+"id": "66a6e2c44928",
+"chain": [
+"abs",
+"odd",
+"half"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 31191048,
+"arm": "ADAPT_FIXED",
+"id": "a45198ed19bb",
+"chain": [
+"cs",
+"evn",
+"dbl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 1,
+"loo_with": 7,
+"loo_without": 5
+},
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 3
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 31191048,
+"arm": "ADAPT_FIXED",
+"id": "8dd31ec49d65",
+"chain": [
+"cs",
+"evn"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 4
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 3230680106,
+"arm": "ADAPT_FIXED",
+"id": "4b9aba20e867",
+"chain": [
+"evn",
+"pos"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 0,
+"loo_with": 15,
+"loo_without": 13
+},
+{
+"gen": 1,
+"loo_with": 14,
+"loo_without": 13
+},
+{
+"gen": 2,
+"loo_with": 10,
+"loo_without": 9
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 3230680106,
+"arm": "ADAPT_FIXED",
+"id": "329c25b74958",
+"chain": [
+"evn",
+"sq"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 0,
+"loo_with": 15,
+"loo_without": 13
+},
+{
+"gen": 1,
+"loo_with": 14,
+"loo_without": 12
+},
+{
+"gen": 2,
+"loo_with": 10,
+"loo_without": 9
+},
+{
+"gen": 3,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 3230680106,
+"arm": "ADAPT_FIXED",
+"id": "4453dfa07bd6",
+"chain": [
+"cs",
+"evn",
+"pos"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 1,
+"loo_with": 14,
+"loo_without": 13
+},
+{
+"gen": 2,
+"loo_with": 10,
+"loo_without": 10
+}
+]
+},
+{
+"world": 3732311733,
+"arm": "ADAPT_FIXED",
+"id": "dece1ade01fc",
+"chain": [
+"pos",
+"sq"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 0,
+"loo_with": 14,
+"loo_without": 11
+},
+{
+"gen": 1,
+"loo_with": 2,
+"loo_without": 0
+},
+{
+"gen": 2,
+"loo_with": 5,
+"loo_without": 2
+},
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 3757220602,
+"arm": "ADAPT_FIXED",
+"id": "6978ffcb44b9",
+"chain": [
+"dec",
+"tl"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 0,
+"loo_with": 15,
+"loo_without": 14
+},
+{
+"gen": 1,
+"loo_with": 15,
+"loo_without": 12
+},
+{
+"gen": 2,
+"loo_with": 9,
+"loo_without": 7
+},
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 3757220602,
+"arm": "ADAPT_FIXED",
+"id": "8787c77d4a90",
+"chain": [
+"init",
+"srt",
+"dif"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 3757220602,
+"arm": "ADAPT_FIXED",
+"id": "6715e2166769",
+"chain": [
+"init",
+"srt"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 2,
+"loo_with": 9,
+"loo_without": 8
+},
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 3757220602,
+"arm": "RANDOM_STRATEGY",
+"id": "8787c77d4a90",
+"chain": [
+"init",
+"srt",
+"dif"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 9,
+"loo_without": 9
+}
+]
+},
+{
+"world": 3978603832,
+"arm": "ADAPT_FIXED",
+"id": "89e7be7e6354",
+"chain": [
+"init",
+"pos"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 0,
+"loo_with": 11,
+"loo_without": 10
+},
+{
+"gen": 1,
+"loo_with": 9,
+"loo_without": 3
+},
+{
+"gen": 2,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 3978603832,
+"arm": "META",
+"id": "89e7be7e6354",
+"chain": [
+"init",
+"pos"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 6,
+"loo_without": 6
+}
+]
+},
+{
+"world": 3978603832,
+"arm": "META",
+"id": "fd3eaf7a1bd0",
+"chain": [
+"dbl",
+"init"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 6,
+"loo_without": 6
+}
+]
+},
+{
+"world": 3978603832,
+"arm": "META",
+"id": "40b25c53ce2f",
+"chain": [
+"init",
+"pos",
+"init"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 6,
+"loo_without": 6
+}
+]
+},
+{
+"world": 3978603832,
+"arm": "META",
+"id": "dece1ade01fc",
+"chain": [
+"pos",
+"sq"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 6,
+"loo_without": 6
+}
+]
+},
+{
+"world": 4199708448,
+"arm": "ADAPT_FIXED",
+"id": "61dc84f23729",
+"chain": [
+"init",
+"evn"
+],
+"retired_gen": 1,
+"loo": [
+{
+"gen": 0,
+"loo_with": 12,
+"loo_without": 9
+},
+{
+"gen": 1,
+"loo_with": 1,
+"loo_without": 1
+}
+]
+},
+{
+"world": 4235854533,
+"arm": "RANDOM_STRATEGY",
+"id": "58c0925c0fb8",
+"chain": [
+"half",
+"inc"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 1,
+"loo_with": 7,
+"loo_without": 6
+},
+{
+"gen": 2,
+"loo_with": 7,
+"loo_without": 6
+},
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 3
+}
+]
+},
+{
+"world": 4235854533,
+"arm": "RANDOM_STRATEGY",
+"id": "2d2aed47fd70",
+"chain": [
+"half",
+"init"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 1,
+"loo_with": 7,
+"loo_without": 6
+},
+{
+"gen": 2,
+"loo_with": 7,
+"loo_without": 7
+}
+]
+},
+{
+"world": 4295319088,
+"arm": "RANDOM_STRATEGY",
+"id": "b346ffdfc0bb",
+"chain": [
+"cs",
+"abs",
+"dif"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 3
+}
+]
+},
+{
+"world": 4295319088,
+"arm": "RANDOM_STRATEGY",
+"id": "18ecbd78951c",
+"chain": [
+"cs",
+"abs"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 3,
+"loo_without": 4
+}
+]
+},
+{
+"world": 4295319088,
+"arm": "RANDOM_STRATEGY",
+"id": "bcfc06e1b347",
+"chain": [
+"abs",
+"dif"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 4,
+"loo_without": 4
+}
+]
+},
+{
+"world": 4300618218,
+"arm": "META",
+"id": "edbeddfd5f6f",
+"chain": [
+"init",
+"pos",
+"inc"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 4300618218,
+"arm": "META",
+"id": "98e480506847",
+"chain": [
+"pos",
+"inc"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 5,
+"loo_without": 5
+}
+]
+},
+{
+"world": 4300618218,
+"arm": "RANDOM_STRATEGY",
+"id": "89e7be7e6354",
+"chain": [
+"init",
+"pos"
+],
+"retired_gen": 0,
+"loo": [
+{
+"gen": 0,
+"loo_with": 16,
+"loo_without": 17
+}
+]
+},
+{
+"world": 4300618218,
+"arm": "RANDOM_STRATEGY",
+"id": "61dc84f23729",
+"chain": [
+"init",
+"evn"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 0,
+"loo_with": 17,
+"loo_without": 14
+},
+{
+"gen": 2,
+"loo_with": 3,
+"loo_without": 5
+}
+]
+},
+{
+"world": 971394575,
+"arm": "META",
+"id": "52fe741d533c",
+"chain": [
+"sq",
+"neg"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 971394575,
+"arm": "META",
+"id": "a540e7288a26",
+"chain": [
+"sq",
+"sq",
+"neg"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 971394575,
+"arm": "META",
+"id": "01ca7fa63bf9",
+"chain": [
+"sq",
+"sq"
+],
+"retired_gen": 3,
+"loo": [
+{
+"gen": 3,
+"loo_with": 2,
+"loo_without": 2
+}
+]
+},
+{
+"world": 971394575,
+"arm": "RANDOM_STRATEGY",
+"id": "52fe741d533c",
+"chain": [
+"sq",
+"neg"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 0,
+"loo_without": 0
+}
+]
+},
+{
+"world": 971394575,
+"arm": "RANDOM_STRATEGY",
+"id": "a540e7288a26",
+"chain": [
+"sq",
+"sq",
+"neg"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 0,
+"loo_without": 0
+}
+]
+},
+{
+"world": 971394575,
+"arm": "RANDOM_STRATEGY",
+"id": "01ca7fa63bf9",
+"chain": [
+"sq",
+"sq"
+],
+"retired_gen": 2,
+"loo": [
+{
+"gen": 2,
+"loo_with": 0,
+"loo_without": 2
+}
+]
+}
+]
+}
